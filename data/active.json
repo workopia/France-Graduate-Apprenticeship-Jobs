@@ -1,18 +1,84 @@
 {
- "asOf": "2026-11-28",
- "count": 885,
+ "asOf": "2026-11-29",
+ "count": 888,
  "jobs": {
+  "beaef627f0eee7c8eb3f95f4272089b6": {
+   "id": "beaef627f0eee7c8eb3f95f4272089b6",
+   "company": "OTB S.p.A",
+   "role": "Assistant Showroom Presse Intern",
+   "location": "Paris"
+  },
+  "7c93a563fb0ca89c4eeafc1692fbff00": {
+   "id": "7c93a563fb0ca89c4eeafc1692fbff00",
+   "company": "Reckitt",
+   "role": "Customer Service Intern",
+   "location": "Paris"
+  },
+  "2853b3ebed22f3ea149880145b7e2334": {
+   "id": "2853b3ebed22f3ea149880145b7e2334",
+   "company": "Reckitt",
+   "role": "Nps Intern",
+   "location": "Paris"
+  },
+  "0462830877da4bcabb6df34228d9ab76": {
+   "id": "0462830877da4bcabb6df34228d9ab76",
+   "company": "Reckitt",
+   "role": "Mkt Intern Gaviscon Fr Bnl",
+   "location": "Paris"
+  },
+  "5eccd268fa7d3d3b51b12cc46048810b": {
+   "id": "5eccd268fa7d3d3b51b12cc46048810b",
+   "company": "Reckitt",
+   "role": "Mkt Intern Veet Fr Bnl",
+   "location": "Paris"
+  },
+  "6f1e6429d4fce31c70acfbf05c2b48f7": {
+   "id": "6f1e6429d4fce31c70acfbf05c2b48f7",
+   "company": "EDF Trading",
+   "role": "Short-term Analyst Intern",
+   "location": "Paris"
+  },
+  "2f8731b3763a0413cdd46b2436aa5d3c": {
+   "id": "2f8731b3763a0413cdd46b2436aa5d3c",
+   "company": "EDF Trading",
+   "role": "Battery Optimisation Analysis Intern",
+   "location": "Paris"
+  },
+  "d2934185f0c8cc99d1b75edb4e277c33": {
+   "id": "d2934185f0c8cc99d1b75edb4e277c33",
+   "company": "dacia",
+   "role": "Cs27 Bac+5 - Stage Développement D'outils D'analyse Acoustique (h/f)",
+   "location": "Lardy"
+  },
+  "f5038828f111811de61bcc9b45d51e4c": {
+   "id": "f5038828f111811de61bcc9b45d51e4c",
+   "company": "Charles River Associates",
+   "role": "Intern (european Competition Practice)",
+   "location": "Paris"
+  },
   "a5ee9b6de03657fc0aac6efa19402cd6": {
    "id": "a5ee9b6de03657fc0aac6efa19402cd6",
    "company": "Sanofi UK",
    "role": "Stage 6 Mois Assurance Qualité Opérationnelle Conditionnement",
    "location": "Val"
   },
+  "5e7a10fb0cca244ff75874ad4d5526b4": {
+   "id": "5e7a10fb0cca244ff75874ad4d5526b4",
+   "company": "Sia Partners",
+   "role": "Final Year Internship - Marketing Data Scientist",
+   "location": "Paris"
+  },
   "f530a61d1a490f8bbc1b97109a207986": {
    "id": "f530a61d1a490f8bbc1b97109a207986",
    "company": "Centumtns",
    "role": "Stage Logiciel : Interfaçage De Microphones Mems Sur Stm32 H/f",
    "location": "Lyon"
+  },
+  "08fbcd2a9d234ad309335e236058d26c": {
+   "id": "08fbcd2a9d234ad309335e236058d26c",
+   "company": "SAP SE",
+   "role": "Internship – Research Intern & Machine Learning Scientist",
+   "location": "Paris"
   },
   "e6bfd93884abf94fafe4cccebb024a32": {
    "id": "e6bfd93884abf94fafe4cccebb024a32",
@@ -416,72 +482,6 @@
    "role": "Stage Agent Ops - F/h/n",
    "location": "Paris"
   },
-  "fbefded414a0e3e708d125ae3af70528": {
-   "id": "fbefded414a0e3e708d125ae3af70528",
-   "company": "Adikteev",
-   "role": "Campaign Management Intern",
-   "location": "Paris"
-  },
-  "232bce1e9c001a0dcb8f2730c2c2ca44": {
-   "id": "232bce1e9c001a0dcb8f2730c2c2ca44",
-   "company": "Sopra Steria",
-   "role": "Stage - Développement D’agents Ia Pour La Vérification Et Validation De Logiciels Critiques - Industrie - Toulouse",
-   "location": "Toulouse"
-  },
-  "fd751875f01983272614564f67fa1c5e": {
-   "id": "fd751875f01983272614564f67fa1c5e",
-   "company": "Adobe",
-   "role": "2027 Intern - Business Development Representative (adobe Sales Academy)",
-   "location": "Paris"
-  },
-  "28fedc9742dbd8769c7436955bb19758": {
-   "id": "28fedc9742dbd8769c7436955bb19758",
-   "company": "Linklaters LLP",
-   "role": "Département Bancaire - Stage Janvier/juin 2027",
-   "location": "Paris"
-  },
-  "813a435a148bbeaf31434b91214cd262": {
-   "id": "813a435a148bbeaf31434b91214cd262",
-   "company": "SALESFORCE",
-   "role": "Data Strategy Analytics Intern - February 2027",
-   "location": "Paris"
-  },
-  "40538620907294e1dcbc582f964c8994": {
-   "id": "40538620907294e1dcbc582f964c8994",
-   "company": "Allianz Technology SE",
-   "role": "Internship - Business Analyst Intern (w/m)",
-   "location": "Paris +1"
-  },
-  "4b1900080d4e81ebddde06199474b1fb": {
-   "id": "4b1900080d4e81ebddde06199474b1fb",
-   "company": "STMicroelectronics",
-   "role": "Stage - Développement Logiciel Open Source Pour Le Flot Rtl-to-gds – F/h",
-   "location": "Grenoble"
-  },
-  "002c56d61c3d3036de2934c636d04f82": {
-   "id": "002c56d61c3d3036de2934c636d04f82",
-   "company": "STMicroelectronics",
-   "role": "Stage - Ia Pour La Modélisation Spice De Transistors - F/h",
-   "location": "Grenoble"
-  },
-  "d36e2191276c02648f764feac4d313e4": {
-   "id": "d36e2191276c02648f764feac4d313e4",
-   "company": "STMicroelectronics",
-   "role": "Stage - Amélioration Des Flux De Développement (stm32) F/h",
-   "location": "Grenoble"
-  },
-  "ff9348b016d9c1d53f12f48d72b6b755": {
-   "id": "ff9348b016d9c1d53f12f48d72b6b755",
-   "company": "Brevo",
-   "role": "Inbound Sdr Intern",
-   "location": "Paris"
-  },
-  "1778a001970a28b5ed4ff74d01e26465": {
-   "id": "1778a001970a28b5ed4ff74d01e26465",
-   "company": "Schneider Electric",
-   "role": "Stage – Communication & Outils Digitaux – Service Financement - F/h",
-   "location": "Grenoble(Isere)"
-  },
   "7b40add72c9cc82316236cc48df2f584": {
    "id": "7b40add72c9cc82316236cc48df2f584",
    "company": "Richemont Australia Pty Ltd",
@@ -734,6 +734,12 @@
    "role": "Data Protection And Compliance Legal - Apprenticeship",
    "location": "Paris"
   },
+  "1a79cf3cff77857522df4793e9489ecb": {
+   "id": "1a79cf3cff77857522df4793e9489ecb",
+   "company": "SAP SE",
+   "role": "Apprenticeship - Sales Executive Associate F/m",
+   "location": "Paris"
+  },
   "c7da50b97a10b085c8a10c849b6c8226": {
    "id": "c7da50b97a10b085c8a10c849b6c8226",
    "company": "Dyson",
@@ -954,12 +960,6 @@
    "id": "7623e3d06ecf79f4bd1cbd83844c04e6",
    "company": "Mercure Paris Centre Tour Eiffel",
    "role": "Apprenti(e) Comptabilité",
-   "location": "Paris"
-  },
-  "2e71b50b11363a0f81c638e73cbd59da": {
-   "id": "2e71b50b11363a0f81c638e73cbd59da",
-   "company": "RATP Group",
-   "role": "Apprenti Mainteneur Titre Pro Tmi H/f (infras)",
    "location": "Paris"
   },
   "3615d29b5b49a49f4991e4e575ae43cf": {
@@ -1496,6 +1496,18 @@
    "role": "Alternance support de proximite IT (H/F)",
    "location": "Paris"
   },
+  "dd2cba855634923a74b08c7e9f1b3cfa": {
+   "id": "dd2cba855634923a74b08c7e9f1b3cfa",
+   "company": "Murex",
+   "role": "Software Engineer Java",
+   "location": "Paris"
+  },
+  "495eee909bf0043b7ca78d46c9c3ad72": {
+   "id": "495eee909bf0043b7ca78d46c9c3ad72",
+   "company": "Sopra Steria",
+   "role": "Ingénieur Études Et Développement .net C#",
+   "location": "Paris"
+  },
   "9f9559d25475c67312f94b65f7af5b21": {
    "id": "9f9559d25475c67312f94b65f7af5b21",
    "company": "Seppic Inc",
@@ -1964,17 +1976,17 @@
    "role": "Forward Deployed Agile Software Engineer",
    "location": "France"
   },
-  "a55da8558f7d51075bbb00d2aa73a9ff": {
-   "id": "a55da8558f7d51075bbb00d2aa73a9ff",
-   "company": "THALES",
-   "role": "Développeur Java F/h",
+  "bb0c293b830768b812966f7274646a14": {
+   "id": "bb0c293b830768b812966f7274646a14",
+   "company": "Egis in ANZ",
+   "role": "Internship / Ai & Automation Engineer – Innovation",
    "location": "Paris"
   },
-  "f41d6363dc0256750887d5863ce31829": {
-   "id": "f41d6363dc0256750887d5863ce31829",
-   "company": "Accenture Australia",
-   "role": "Développeur Expérimenté C# – Environnement Industriel - F/h",
-   "location": "Saint"
+  "1c9a1b1e9f62260016215572b2dee9cd": {
+   "id": "1c9a1b1e9f62260016215572b2dee9cd",
+   "company": "Egis Group",
+   "role": "Internship / Ai & Automation Engineer – Innovation",
+   "location": "Paris"
   },
   "1f55b3882bae4c897521839bc8daf923": {
    "id": "1f55b3882bae4c897521839bc8daf923",
@@ -2330,10 +2342,34 @@
    "role": "Niq Early Career Program: Stage – Assistant Analyste Market Data - Livre F/h",
    "location": "Paris"
   },
-  "a0fdec610eeadac79064e3c977955add": {
-   "id": "a0fdec610eeadac79064e3c977955add",
-   "company": "IBM",
-   "role": "Apprenti(e) AI Engineer – Client Engineering, IBM Technology France - IBM France H/F",
+  "946c02d385749972205cb41b806d464b": {
+   "id": "946c02d385749972205cb41b806d464b",
+   "company": "Onepoint",
+   "role": "Stage De Fin D'études - Ingénieur Ia Agentique F/h",
+   "location": "Paris"
+  },
+  "54cb31798db312df0a1fc51349f8e1fc": {
+   "id": "54cb31798db312df0a1fc51349f8e1fc",
+   "company": "Thales Group",
+   "role": "Stage – Ingénieur Robustesse De L’explicabilité (xai) Face Aux Attaques Adversariales En Vision Par Ordinateur (h/f) - 6 Mois",
+   "location": "Paris"
+  },
+  "e9d4c6a0e9a99a7a90625ed59a5c8b63": {
+   "id": "e9d4c6a0e9a99a7a90625ed59a5c8b63",
+   "company": "Philips Healthcare",
+   "role": "Stage Ai Scientist – Medical Synthetic Data Generation",
+   "location": "Paris"
+  },
+  "29522a5a72487718e825f7350a6db431": {
+   "id": "29522a5a72487718e825f7350a6db431",
+   "company": "Safran",
+   "role": "Junior Deep Learning Scientist (h/f)",
+   "location": "Paris"
+  },
+  "ea773c4959daa75a9a154f27ed753469": {
+   "id": "ea773c4959daa75a9a154f27ed753469",
+   "company": "Harmattan AI",
+   "role": "Gnc Engineer - Reinforcement Learning",
    "location": "Paris"
   },
   "74eee9df5a32c96266aa3265374ef2af": {
@@ -2353,6 +2389,18 @@
    "company": "Hitachi Rail GTS France SAS",
    "role": "Stage – Ingénieur Agentic Ai Optimisation Trafic Ferroviaire H/f",
    "location": "Paris"
+  },
+  "a2d8db976eaca78b13235c1f1d6f6e14": {
+   "id": "a2d8db976eaca78b13235c1f1d6f6e14",
+   "company": "Harmattan AI",
+   "role": "Radar Algorithm Engineer – Data Fusion",
+   "location": "Paris"
+  },
+  "8d74ea400a9f0b14a0cfc7c1053f6f09": {
+   "id": "8d74ea400a9f0b14a0cfc7c1053f6f09",
+   "company": "Talan",
+   "role": "Ingénieur De Développement Nlp/llm F/h",
+   "location": "Lyon +1"
   },
   "f44affb63c0f883516fde1ee8f3837be": {
    "id": "f44affb63c0f883516fde1ee8f3837be",
@@ -2425,6 +2473,12 @@
    "company": "Artefact",
    "role": "Ai Designer Motion & Génératif - Artefact 3000",
    "location": "9th Arrondissement Of Paris"
+  },
+  "eab6aa5622f46e2f1cd0da7b91f11dbd": {
+   "id": "eab6aa5622f46e2f1cd0da7b91f11dbd",
+   "company": "Amazon",
+   "role": "Forward Deployed Engineer, AWS Forward Deployed Engineering",
+   "location": "Paris"
   },
   "2f68a3646e5cc296caa2cf7a25981d87": {
    "id": "2f68a3646e5cc296caa2cf7a25981d87",
@@ -2768,53 +2822,17 @@
    "role": "Stage – Ingénieur En Développement Et Démonstration D’une Ia De Confiance Pour Drones (h/f) – 6 Mois",
    "location": "Paris"
   },
-  "85c53e380186ccc62008e30a87c290e6": {
-   "id": "85c53e380186ccc62008e30a87c290e6",
-   "company": "GEHC",
-   "role": "Stage - Ingénieur(e) Techniques Avancées En Deep Learning / Ia En Imagerie 3d",
+  "de349cb99f1012de4ab6258129454c18": {
+   "id": "de349cb99f1012de4ab6258129454c18",
+   "company": "Forvis Mazars UK",
+   "role": "Stagiaire De Fin D'études Auditeur Financier Assurance - Paris - À Partir De Janvier 2027 H/f",
    "location": "Paris"
   },
-  "2e88b5cbd26bb3ab866bdfcb33fa34a8": {
-   "id": "2e88b5cbd26bb3ab866bdfcb33fa34a8",
-   "company": "Sia Partners",
-   "role": "Applied Ai Engineer",
+  "3d254a021c28368368eb1fbfd079571f": {
+   "id": "3d254a021c28368368eb1fbfd079571f",
+   "company": "Artefact",
+   "role": "Intern - Financial Controller - Paris",
    "location": "Paris"
-  },
-  "4ab7b33e35d03fe68ea2cc567ea22341": {
-   "id": "4ab7b33e35d03fe68ea2cc567ea22341",
-   "company": "Schneider Electric",
-   "role": "Stage Bac+5 – Ingénieur Ia / Data – Développement D’un Assistant Ia Pour Le Chiffrage De Projets Industriels",
-   "location": "Paris"
-  },
-  "2fcd54e8837176786f11511c271734bb": {
-   "id": "2fcd54e8837176786f11511c271734bb",
-   "company": "Orange",
-   "role": "Stage Ingénieur Logiciel En Genai Pour Le Contrôle Iot F/h",
-   "location": "Paris"
-  },
-  "e767b9cfa850b868e8d41843807c3e91": {
-   "id": "e767b9cfa850b868e8d41843807c3e91",
-   "company": "Accenture",
-   "role": "Ingénieur Ia - Finance",
-   "location": "Paris"
-  },
-  "94c10c65a0436aefe0183127c1805531": {
-   "id": "94c10c65a0436aefe0183127c1805531",
-   "company": "dacia",
-   "role": "Cs26 Bac+5 Data Analyst (h/f)",
-   "location": "Paris"
-  },
-  "7a4a8ad0be3509290c2378e2cd306a5b": {
-   "id": "7a4a8ad0be3509290c2378e2cd306a5b",
-   "company": "Bertrandt Group",
-   "role": "Stage Ingénieur Ia - Computer Vision Et Estimation De Pose 3d/6d H/f",
-   "location": "Paris"
-  },
-  "72bc54678faf65b7eea18d6d1ff1d62f": {
-   "id": "72bc54678faf65b7eea18d6d1ff1d62f",
-   "company": "Thales Group",
-   "role": "Ingénieur Algorithmes Traitement Du Signal F/h",
-   "location": "Sophia Antipolis"
   },
   "9d6452542177c9b7feff050ca488c33b": {
    "id": "9d6452542177c9b7feff050ca488c33b",
@@ -3080,18 +3098,6 @@
    "role": "Hr Business Analyst Intern - March 2027",
    "location": "Paris"
   },
-  "bc068076ef830b8ea257fdb045f5dde7": {
-   "id": "bc068076ef830b8ea257fdb045f5dde7",
-   "company": "Pernod Ricard",
-   "role": "Financial Analyst Intern",
-   "location": "Paris"
-  },
-  "d7022e5f75c157afb2708dfc86aec1b6": {
-   "id": "d7022e5f75c157afb2708dfc86aec1b6",
-   "company": "Ipsen",
-   "role": "Stagiaire Business Analysis & Data Mining",
-   "location": "Paris"
-  },
   "84023ad1e442646887e01094e766feb4": {
    "id": "84023ad1e442646887e01094e766feb4",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -3108,6 +3114,12 @@
    "id": "2a3e76864e5b195d8b9e7af2c958a7b7",
    "company": "Amazon Commercial Services Pty Ltd - F47",
    "role": "Business Analyst Intern (6 months) - 2027",
+   "location": "Paris"
+  },
+  "27de66cb96063ef80d2b5d4e75f46c65": {
+   "id": "27de66cb96063ef80d2b5d4e75f46c65",
+   "company": "IBM",
+   "role": "Consultant(e) Stagiaire - Transformation des Systèmes d'Information - Finance - Supply Chain - IBM France - H/F",
    "location": "Paris"
   },
   "749cef944e81e111c26bf9ead4066807": {
@@ -3253,6 +3265,24 @@
    "company": "IBM",
    "role": "Apprenti(e) Consultant - Transformation des Systèmes d'Information - Finance - Supply Chain - IBM France - H/F",
    "location": "Paris"
+  },
+  "cd2b4ffceea1bcbd3417de35d7729ae3": {
+   "id": "cd2b4ffceea1bcbd3417de35d7729ae3",
+   "company": "International SOS",
+   "role": "Crisis & Resilience Practice Leader, Consulting International",
+   "location": "Paris"
+  },
+  "78d5c85581a39aa1197ae57337510869": {
+   "id": "78d5c85581a39aa1197ae57337510869",
+   "company": "DHL Group",
+   "role": "Business Analyst Sales Performance & Business Support (h/f)",
+   "location": "Paris"
+  },
+  "1cd66aaa96581a0fb9e203250ddf81bf": {
+   "id": "1cd66aaa96581a0fb9e203250ddf81bf",
+   "company": "Hermès",
+   "role": "Cdd - Business Analyst (h/f)",
+   "location": "ÎLe"
   },
   "1777255fb89dd9b820772cc04abe4e18": {
    "id": "1777255fb89dd9b820772cc04abe4e18",
@@ -3716,22 +3746,10 @@
    "role": "Comptable F/h",
    "location": "Paris"
   },
-  "d021b54028cce30381f1eccd131df3ef": {
-   "id": "d021b54028cce30381f1eccd131df3ef",
-   "company": "Nestle Ltd",
-   "role": "Stage Business Analyst Marketing F/h",
-   "location": "Paris"
-  },
-  "2bb8dc6e110daa986dd8cb80cc0a92a4": {
-   "id": "2bb8dc6e110daa986dd8cb80cc0a92a4",
-   "company": "Nestle Ltd",
-   "role": "Stage Business Analyste Web F/h",
-   "location": "Paris"
-  },
-  "3173b283a3303c872922718ee26ae8cc": {
-   "id": "3173b283a3303c872922718ee26ae8cc",
-   "company": "EY",
-   "role": "Auditeur Financier Expérimenté - Trésorerie - Paris H/f",
+  "5d670f3a44d1fed1c6c1b489e582471b": {
+   "id": "5d670f3a44d1fed1c6c1b489e582471b",
+   "company": "ICON",
+   "role": "Clinical Research Associate",
    "location": "Paris"
   },
   "b26aff6b794c9b3405be904bb4e74c26": {
@@ -3878,6 +3896,24 @@
    "role": "Cra Ii In Immunology - Sponsor Dedicated - Home Based Paris",
    "location": "Paris"
   },
+  "a67674cf7349c69da0c2f88450916c74": {
+   "id": "a67674cf7349c69da0c2f88450916c74",
+   "company": "Lactalis Group",
+   "role": "Technicien De Maintenance (h/f) Orbec (14) Cdd",
+   "location": "Orbec +3"
+  },
+  "7b9ab054f6531854933b535278c35e05": {
+   "id": "7b9ab054f6531854933b535278c35e05",
+   "company": "Astreya",
+   "role": "Field Services Technician I",
+   "location": "Paris"
+  },
+  "337bcf402f2456aafb61e3cf3886589e": {
+   "id": "337bcf402f2456aafb61e3cf3886589e",
+   "company": "Otis",
+   "role": "Technicien De Maintenance (h/f)",
+   "location": "Ensheim"
+  },
   "c4f4927b3a0de75e25c530196c8f2a38": {
    "id": "c4f4927b3a0de75e25c530196c8f2a38",
    "company": "Veolia Environnement SA",
@@ -3889,6 +3925,12 @@
    "company": "Veolia Environnement SA",
    "role": "Technicien Méthodes",
    "location": "Blayais"
+  },
+  "f1fab64d0830c8d940c0e1230356d1c5": {
+   "id": "f1fab64d0830c8d940c0e1230356d1c5",
+   "company": "Groupe Berto",
+   "role": "Mécanicien Itinérant Élévation Et Tp - Carriescopic - H/f",
+   "location": "Bourg-De-PéAge +1"
   },
   "12bf8f9a012f51c4893738ef4102da94": {
    "id": "12bf8f9a012f51c4893738ef4102da94",
@@ -3912,12 +3954,6 @@
    "id": "9c577eb7b2a471eb7c94f107f4c39b91",
    "company": "Murfy",
    "role": "Techncien·ne Installateur Chauffage - Ile-de-france - Permis B Obligatoire",
-   "location": "Paris"
-  },
-  "0f8086a9310d65467947beb2e5e5de73": {
-   "id": "0f8086a9310d65467947beb2e5e5de73",
-   "company": "Otis",
-   "role": "Technicien De Maintenance (h/f)",
    "location": "Paris"
   },
   "07ecd4960834cbf68fe91216b72aca10": {
@@ -4334,23 +4370,29 @@
    "role": "Fr - Agent/technicien De Maintenance (h/f/x)",
    "location": "Paris"
   },
-  "b7e998afc58f17ffd898a473e70be358": {
-   "id": "b7e998afc58f17ffd898a473e70be358",
-   "company": "Veolia Environnement SA",
-   "role": "Electrotechnicien (h/f)",
+  "39172fba06e7bc9e4f807e11eb973595": {
+   "id": "39172fba06e7bc9e4f807e11eb973595",
+   "company": "PROSOL",
+   "role": "Vendeur h/f",
+   "location": "Toulouse"
+  },
+  "fe97326fbbfa433506ee52e9a55d7d36": {
+   "id": "fe97326fbbfa433506ee52e9a55d7d36",
+   "company": "External Career Site PROSOL",
+   "role": "Vendeur h/f",
    "location": "Paris"
   },
-  "117d1f9214c4ba41def1e4aa3398aa24": {
-   "id": "117d1f9214c4ba41def1e4aa3398aa24",
-   "company": "Veolia Environnement SA",
-   "role": "Electromécanicien (h/f)",
-   "location": "Morillon"
+  "44078c39233a472b2af20e2f825ef201": {
+   "id": "44078c39233a472b2af20e2f825ef201",
+   "company": "Grand Frais",
+   "role": "Vendeur h/f",
+   "location": "Annecy"
   },
-  "ff051fb6b399f5d06c11301f8d3bd478": {
-   "id": "ff051fb6b399f5d06c11301f8d3bd478",
-   "company": "Veolia Environnement SA",
-   "role": "Technicien(ne) D'exploitation Et Maintenance Expérimenté(e) Dansl E Traitement D’eau - Rennes (35)",
-   "location": "Domagné"
+  "ac2bec3c5c249fc130ced357719b7b6d": {
+   "id": "ac2bec3c5c249fc130ced357719b7b6d",
+   "company": "Boulanger",
+   "role": "Vendeur Conseil - Cdd Temps Partiel H/f",
+   "location": "Toulouse"
   },
   "9e018dfe22807f898e5a53fbfa176a53": {
    "id": "9e018dfe22807f898e5a53fbfa176a53",
@@ -4375,18 +4417,6 @@
    "company": "Skechers",
    "role": "Conseiller De Vente H/f",
    "location": "Paris"
-  },
-  "704c3b028977b158f07125ee4887a3d8": {
-   "id": "704c3b028977b158f07125ee4887a3d8",
-   "company": "Grand Frais",
-   "role": "Vendeur h/f",
-   "location": "Nice"
-  },
-  "7ce1cd61de6dcbc83104998ac9e87744": {
-   "id": "7ce1cd61de6dcbc83104998ac9e87744",
-   "company": "External Career Site PROSOL",
-   "role": "Vendeur h/f",
-   "location": "Nice"
   },
   "3732252f015428b48bfd47322e543b74": {
    "id": "3732252f015428b48bfd47322e543b74",
@@ -4724,12 +4754,6 @@
    "role": "Vendeurs (f/h) - Cdi 35h/cdd 35h - La Defense",
    "location": "Paris"
   },
-  "6125a92f817d7e0e80474f6e684460e1": {
-   "id": "6125a92f817d7e0e80474f6e684460e1",
-   "company": "Boulanger",
-   "role": "Vendeur Conseil - Cdd Temps Partiel H/f",
-   "location": "Annecy"
-  },
   "e54aada488b7c5e1a87391803aa89ca3": {
    "id": "e54aada488b7c5e1a87391803aa89ca3",
    "company": "Kiabi",
@@ -4826,11 +4850,23 @@
    "role": "Conseiller(e) De Vente H/f 35h En Cdd Rivoli",
    "location": "Paris"
   },
-  "678330ec4441edac3266f4100fa659d5": {
-   "id": "678330ec4441edac3266f4100fa659d5",
-   "company": "UNIQLO",
-   "role": "Vendeur Polyvalent (h/f) - Cdd Temps Plein - Uniqlo Lyon",
-   "location": "Lyon"
+  "04f3be2172f03e2c80a51dbd5cd011ec": {
+   "id": "04f3be2172f03e2c80a51dbd5cd011ec",
+   "company": "Emerald Global Education GmbH",
+   "role": "Alternance - Assistant(e) Ressources Humaines (h/f)",
+   "location": "Paris"
+  },
+  "f1d525993b178c17165ea7ed053c8645": {
+   "id": "f1d525993b178c17165ea7ed053c8645",
+   "company": "Eiffage",
+   "role": "Assistant Administratif Travaux & Services F/h",
+   "location": "Saint"
+  },
+  "8f2cac7cd5f186da925e4d818c170915": {
+   "id": "8f2cac7cd5f186da925e4d818c170915",
+   "company": "Patyka",
+   "role": "Assistant(e) Chef De Projet Si - Flux &amp; Applications",
+   "location": "Paris"
   },
   "753971943416f4c73d5d85c8e47d3d60": {
    "id": "753971943416f4c73d5d85c8e47d3d60",
@@ -4854,6 +4890,18 @@
    "id": "c23cab7f90e08658f0277220fccb1b21",
    "company": "EM Lyon",
    "role": "Coordinateur/ Coordinatrice De Pédagogie Et Programme F/h",
+   "location": "Paris"
+  },
+  "88dcc0a84759df65bb5538486b53e919": {
+   "id": "88dcc0a84759df65bb5538486b53e919",
+   "company": "Verisure S.A.",
+   "role": "Assistant.e Administratif.ve Back Office - F/h/x",
+   "location": "Paris"
+  },
+  "f83fdc41e4e54b74b003ffae686c9ead": {
+   "id": "f83fdc41e4e54b74b003ffae686c9ead",
+   "company": "Hermès",
+   "role": "Stage - Assistant Chargé De Projets - Direction Artistique (h/f)",
    "location": "Paris"
   },
   "95f6eef9662c44e9f93ca08ba56accce": {
@@ -5280,36 +5328,6 @@
    "id": "f7e60ccf456c647aa09468c672ce10b6",
    "company": "Orange",
    "role": "Chargé De Projet F/h",
-   "location": "Paris"
-  },
-  "aaad739094f3695cf4aa7d7d86a210cd": {
-   "id": "aaad739094f3695cf4aa7d7d86a210cd",
-   "company": "Harmattan AI",
-   "role": "Facilities Coordinator",
-   "location": "Paris"
-  },
-  "acde5a74db02f5111fad647f35eebdb8": {
-   "id": "acde5a74db02f5111fad647f35eebdb8",
-   "company": "Richemont",
-   "role": "Chef De Projet Événements Haute Joaillerie (h/f) Stage",
-   "location": "Paris"
-  },
-  "8b5d05ea8f85746445a60d24ad0f99c7": {
-   "id": "8b5d05ea8f85746445a60d24ad0f99c7",
-   "company": "Unilever",
-   "role": "Assistant(e) Trade Marketing Pharma",
-   "location": "Paris"
-  },
-  "3548da598241dfc1221567dfaca3169c": {
-   "id": "3548da598241dfc1221567dfaca3169c",
-   "company": "VitalAire Canada Inc",
-   "role": "Stage - Chargé De Projet Communication Digitale (h/f)",
-   "location": "Paris"
-  },
-  "26c5f4411b6335e14aaa49dd5de6ebab": {
-   "id": "26c5f4411b6335e14aaa49dd5de6ebab",
-   "company": "Kering",
-   "role": "Saint Laurent Stage Assistant Chef De Projet Logistique Et Compliance",
    "location": "Paris"
   }
  }

@@ -11573,4 +11573,45 @@
 <tr><td>Audencia</td><td>Assistant(e) Pôle Concours Paris (h/f) Cdd</td><td>Paris-Saint-Ouen</td><td>2026-11-28</td></tr>
 <tr><td>Mama Shelter</td><td>Stagiaire Chef De Projets Evenementiels (h/f/nb) - Janvier 2027</td><td>Paris</td><td>2026-11-28</td></tr>
 <tr><td>Accor</td><td>STAGIAIRE CHEF DE PROJETS EVENEMENTIELS (H/F/NB) - JANVIER 2027</td><td>Paris</td><td>2026-11-28</td></tr>
+<tr><td>Adikteev</td><td>Campaign Management Intern</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Sopra Steria</td><td>Stage - Développement D’agents Ia Pour La Vérification Et Validation De Logiciels Critiques - Industrie - Toulouse</td><td>Toulouse</td><td>2026-11-29</td></tr>
+<tr><td>Adobe</td><td>2027 Intern - Business Development Representative (adobe Sales Academy)</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Linklaters LLP</td><td>Département Bancaire - Stage Janvier/juin 2027</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>SALESFORCE</td><td>Data Strategy Analytics Intern - February 2027</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Allianz Technology SE</td><td>Internship - Business Analyst Intern (w/m)</td><td>Paris +1</td><td>2026-11-29</td></tr>
+<tr><td>STMicroelectronics</td><td>Stage - Développement Logiciel Open Source Pour Le Flot Rtl-to-gds – F/h</td><td>Grenoble</td><td>2026-11-29</td></tr>
+<tr><td>STMicroelectronics</td><td>Stage - Ia Pour La Modélisation Spice De Transistors - F/h</td><td>Grenoble</td><td>2026-11-29</td></tr>
+<tr><td>STMicroelectronics</td><td>Stage - Amélioration Des Flux De Développement (stm32) F/h</td><td>Grenoble</td><td>2026-11-29</td></tr>
+<tr><td>Brevo</td><td>Inbound Sdr Intern</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Schneider Electric</td><td>Stage – Communication & Outils Digitaux – Service Financement - F/h</td><td>Grenoble(Isere)</td><td>2026-11-29</td></tr>
+<tr><td>RATP Group</td><td>Apprenti Mainteneur Titre Pro Tmi H/f (infras)</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>THALES</td><td>Développeur Java F/h</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Accenture Australia</td><td>Développeur Expérimenté C# – Environnement Industriel - F/h</td><td>Saint</td><td>2026-11-29</td></tr>
+<tr><td>IBM</td><td>Apprenti(e) AI Engineer – Client Engineering, IBM Technology France - IBM France H/F</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>GEHC</td><td>Stage - Ingénieur(e) Techniques Avancées En Deep Learning / Ia En Imagerie 3d</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Sia Partners</td><td>Applied Ai Engineer</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Schneider Electric</td><td>Stage Bac+5 – Ingénieur Ia / Data – Développement D’un Assistant Ia Pour Le Chiffrage De Projets Industriels</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Orange</td><td>Stage Ingénieur Logiciel En Genai Pour Le Contrôle Iot F/h</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Accenture</td><td>Ingénieur Ia - Finance</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>dacia</td><td>Cs26 Bac+5 Data Analyst (h/f)</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Bertrandt Group</td><td>Stage Ingénieur Ia - Computer Vision Et Estimation De Pose 3d/6d H/f</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Thales Group</td><td>Ingénieur Algorithmes Traitement Du Signal F/h</td><td>Sophia Antipolis</td><td>2026-11-29</td></tr>
+<tr><td>Pernod Ricard</td><td>Financial Analyst Intern</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Ipsen</td><td>Stagiaire Business Analysis & Data Mining</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Nestle Ltd</td><td>Stage Business Analyst Marketing F/h</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Nestle Ltd</td><td>Stage Business Analyste Web F/h</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>EY</td><td>Auditeur Financier Expérimenté - Trésorerie - Paris H/f</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Otis</td><td>Technicien De Maintenance (h/f)</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Electrotechnicien (h/f)</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Electromécanicien (h/f)</td><td>Morillon</td><td>2026-11-29</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien(ne) D'exploitation Et Maintenance Expérimenté(e) Dansl E Traitement D’eau - Rennes (35)</td><td>Domagné</td><td>2026-11-29</td></tr>
+<tr><td>Grand Frais</td><td>Vendeur h/f</td><td>Nice</td><td>2026-11-29</td></tr>
+<tr><td>External Career Site PROSOL</td><td>Vendeur h/f</td><td>Nice</td><td>2026-11-29</td></tr>
+<tr><td>Boulanger</td><td>Vendeur Conseil - Cdd Temps Partiel H/f</td><td>Annecy</td><td>2026-11-29</td></tr>
+<tr><td>UNIQLO</td><td>Vendeur Polyvalent (h/f) - Cdd Temps Plein - Uniqlo Lyon</td><td>Lyon</td><td>2026-11-29</td></tr>
+<tr><td>Harmattan AI</td><td>Facilities Coordinator</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Richemont</td><td>Chef De Projet Événements Haute Joaillerie (h/f) Stage</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Unilever</td><td>Assistant(e) Trade Marketing Pharma</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>VitalAire Canada Inc</td><td>Stage - Chargé De Projet Communication Digitale (h/f)</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Kering</td><td>Saint Laurent Stage Assistant Chef De Projet Logistique Et Compliance</td><td>Paris</td><td>2026-11-29</td></tr>
 </table>
