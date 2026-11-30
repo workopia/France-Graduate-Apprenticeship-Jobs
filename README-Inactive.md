@@ -11614,4 +11614,12 @@
 <tr><td>Unilever</td><td>Assistant(e) Trade Marketing Pharma</td><td>Paris</td><td>2026-11-29</td></tr>
 <tr><td>VitalAire Canada Inc</td><td>Stage - Chargé De Projet Communication Digitale (h/f)</td><td>Paris</td><td>2026-11-29</td></tr>
 <tr><td>Kering</td><td>Saint Laurent Stage Assistant Chef De Projet Logistique Et Compliance</td><td>Paris</td><td>2026-11-29</td></tr>
+<tr><td>Marriott International</td><td>Finance Intern M/f</td><td>Paris</td><td>2026-11-30</td></tr>
+<tr><td>Pernod Ricard</td><td>Internal Control And Internal Audit Intern</td><td>Paris</td><td>2026-11-30</td></tr>
+<tr><td>Pernod Ricard</td><td>Hr Business Analyst Intern - March 2027</td><td>Paris</td><td>2026-11-30</td></tr>
+<tr><td>Syneos Health</td><td>Cra Ii In Immunology - Sponsor Dedicated - Home Based Paris</td><td>Paris</td><td>2026-11-30</td></tr>
+<tr><td>Dim</td><td>Conseiller(e) De Vente H/f 35h En Cdd Rivoli</td><td>Paris</td><td>2026-11-30</td></tr>
+<tr><td>International Committee of The Red Cross</td><td>Hr Intern</td><td>Paris</td><td>2026-11-30</td></tr>
+<tr><td>Rexel</td><td>Stage - Chargé De Projet Content & Éditorial Digital (h/f) - Paris 17 Ème</td><td>Paris</td><td>2026-11-30</td></tr>
+<tr><td>Orange</td><td>Chargé De Projet F/h</td><td>Paris</td><td>2026-11-30</td></tr>
 </table>

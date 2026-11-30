@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-29",
- "count": 888,
+ "asOf": "2026-11-30",
+ "count": 884,
  "jobs": {
   "beaef627f0eee7c8eb3f95f4272089b6": {
    "id": "beaef627f0eee7c8eb3f95f4272089b6",
@@ -3080,24 +3080,6 @@
    "role": "Global Innovation & Business Analyst Intern - January 2027",
    "location": "Paris"
   },
-  "ad7808beff4ced3de4c9d95a9171e705": {
-   "id": "ad7808beff4ced3de4c9d95a9171e705",
-   "company": "Marriott International",
-   "role": "Finance Intern M/f",
-   "location": "Paris"
-  },
-  "240dc0f9650f1ac6cf22db4247f621ed": {
-   "id": "240dc0f9650f1ac6cf22db4247f621ed",
-   "company": "Pernod Ricard",
-   "role": "Internal Control And Internal Audit Intern",
-   "location": "Paris"
-  },
-  "77a698c10e5002cb981c5f3ff1fe6ded": {
-   "id": "77a698c10e5002cb981c5f3ff1fe6ded",
-   "company": "Pernod Ricard",
-   "role": "Hr Business Analyst Intern - March 2027",
-   "location": "Paris"
-  },
   "84023ad1e442646887e01094e766feb4": {
    "id": "84023ad1e442646887e01094e766feb4",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -3890,12 +3872,6 @@
    "role": "Clinical Research Associate I/ Clinical Research Associate Ii",
    "location": "Paris"
   },
-  "66ea52825c2e49e92dcc4d9abd35bcf8": {
-   "id": "66ea52825c2e49e92dcc4d9abd35bcf8",
-   "company": "Syneos Health",
-   "role": "Cra Ii In Immunology - Sponsor Dedicated - Home Based Paris",
-   "location": "Paris"
-  },
   "a67674cf7349c69da0c2f88450916c74": {
    "id": "a67674cf7349c69da0c2f88450916c74",
    "company": "Lactalis Group",
@@ -4369,6 +4345,12 @@
    "company": "Sofitel Sydney Wentworth",
    "role": "Fr - Agent/technicien De Maintenance (h/f/x)",
    "location": "Paris"
+  },
+  "c8e7cd79e5682b3484c082b5a57ebe2a": {
+   "id": "c8e7cd79e5682b3484c082b5a57ebe2a",
+   "company": "GroupE MONDIAL TISSUS - GMT SaS",
+   "role": "Vendeur.euse Bourg En Bresse",
+   "location": "Lyon"
   },
   "39172fba06e7bc9e4f807e11eb973595": {
    "id": "39172fba06e7bc9e4f807e11eb973595",
@@ -4844,10 +4826,16 @@
    "role": "Vendeur Conseil - Cdd 25h H/f",
    "location": "Lyon"
   },
-  "09e9b123256a37d8e3304e40f8ec9b5c": {
-   "id": "09e9b123256a37d8e3304e40f8ec9b5c",
-   "company": "Dim",
-   "role": "Conseiller(e) De Vente H/f 35h En Cdd Rivoli",
+  "020eeaebcd14490009fd3b4484a0c024": {
+   "id": "020eeaebcd14490009fd3b4484a0c024",
+   "company": "Four Seasons Hotels & Resorts",
+   "role": "Responsable Evénementiel - Cdd 6 Mois (h/f)",
+   "location": "Paris"
+  },
+  "b44ee5d59832154490bd021641c841d3": {
+   "id": "b44ee5d59832154490bd021641c841d3",
+   "company": "Four Seasons Hotels and Resorts",
+   "role": "Responsable Evénementiel - Cdd 6 Mois (h/f)",
    "location": "Paris"
   },
   "04f3be2172f03e2c80a51dbd5cd011ec": {
@@ -4932,6 +4920,12 @@
    "id": "b335f9ba889a1d6f682d1f4537e3c412",
    "company": "santecie",
    "role": "Assistant(e) Administratif(ve)",
+   "location": "Paris"
+  },
+  "0237965399f09a041260dce9fbbdd1ea": {
+   "id": "0237965399f09a041260dce9fbbdd1ea",
+   "company": "Moncler",
+   "role": "Intern Omnichannel Events and Client Experiences Assistant EMEA F/M",
    "location": "Paris"
   },
   "78fedd0f270834362aa0caa4661df451": {
@@ -5310,24 +5304,6 @@
    "id": "f75887d928cc8e19d772058b0120fa33",
    "company": "QSRP",
    "role": "Training Specialist",
-   "location": "Paris"
-  },
-  "f13f88de3f5853ee175195a8ebc4ec96": {
-   "id": "f13f88de3f5853ee175195a8ebc4ec96",
-   "company": "International Committee of The Red Cross",
-   "role": "Hr Intern",
-   "location": "Paris"
-  },
-  "afdd0b6dc46d7984408dd994cd01c16e": {
-   "id": "afdd0b6dc46d7984408dd994cd01c16e",
-   "company": "Rexel",
-   "role": "Stage - Chargé De Projet Content & Éditorial Digital (h/f) - Paris 17 Ème",
-   "location": "Paris"
-  },
-  "f7e60ccf456c647aa09468c672ce10b6": {
-   "id": "f7e60ccf456c647aa09468c672ce10b6",
-   "company": "Orange",
-   "role": "Chargé De Projet F/h",
    "location": "Paris"
   }
  }
