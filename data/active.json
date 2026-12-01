@@ -1,7 +1,37 @@
 {
- "asOf": "2026-11-30",
- "count": 884,
+ "asOf": "2026-12-01",
+ "count": 879,
  "jobs": {
+  "0d78b52c5114ec7ebd7be1bd70d498d8": {
+   "id": "0d78b52c5114ec7ebd7be1bd70d498d8",
+   "company": "Apple",
+   "role": "Internship - Machine Learning Research",
+   "location": "Paris"
+  },
+  "bbea905f41e738c335a6c7e116d459ab": {
+   "id": "bbea905f41e738c335a6c7e116d459ab",
+   "company": "Seppic Inc",
+   "role": "Internship - Group Strategic Business Analysis Data & Ai M/f",
+   "location": "Paris"
+  },
+  "e8fc8d4e72ba83dd4e84b2fffce0bda2": {
+   "id": "e8fc8d4e72ba83dd4e84b2fffce0bda2",
+   "company": "Intermarche",
+   "role": "Stage - Chargé D'etudes Qualité H/f",
+   "location": "Vert"
+  },
+  "a2081aeffb6778ec3cc5116c6113e35d": {
+   "id": "a2081aeffb6778ec3cc5116c6113e35d",
+   "company": "BASF",
+   "role": "Stagiaire Qhse (h/f)",
+   "location": "Clermont De L Oise +1"
+  },
+  "82b42e411e8426abd451367012f3b578": {
+   "id": "82b42e411e8426abd451367012f3b578",
+   "company": "Danone",
+   "role": "Internship - Packaging Compliance Intern - March/april 2027 - (h/f)",
+   "location": "Gif-Sur-Yvette +1"
+  },
   "beaef627f0eee7c8eb3f95f4272089b6": {
    "id": "beaef627f0eee7c8eb3f95f4272089b6",
    "company": "OTB S.p.A",
@@ -133,12 +163,6 @@
    "company": "Technip Energies",
    "role": "Internship - Hr Campus Officer (m/f)",
    "location": "Paris"
-  },
-  "9ade8ea18a943a905b1237c99d287d9e": {
-   "id": "9ade8ea18a943a905b1237c99d287d9e",
-   "company": "Intermarche",
-   "role": "Stage - Chargé D'etudes Qualité H/f",
-   "location": "Vert"
   },
   "a1bc2b436104e4dd4fd0ea9d008d00ec": {
    "id": "a1bc2b436104e4dd4fd0ea9d008d00ec",
@@ -456,30 +480,6 @@
    "id": "645d3cf497f2b9c8d8a19530389e77f6",
    "company": "Standard Chartered Bank",
    "role": "Intern - Public Sector Coverage",
-   "location": "Paris"
-  },
-  "dae6b44614786eec702552486aeabe3f": {
-   "id": "dae6b44614786eec702552486aeabe3f",
-   "company": "Lactalis Group",
-   "role": "Stagiaire Assistant E-commerce (h/f) - 6 Mois - Laval (53)",
-   "location": "Rennes"
-  },
-  "03c504aef3d6449e474202b4c202d153": {
-   "id": "03c504aef3d6449e474202b4c202d153",
-   "company": "Allianz SE",
-   "role": "Internship - Business Analyst Intern (w/m)",
-   "location": "Paris"
-  },
-  "bffe5db73ab7e084225ed04378fb2964": {
-   "id": "bffe5db73ab7e084225ed04378fb2964",
-   "company": "Airbnb",
-   "role": "Partnerships Enablement Intern",
-   "location": "Paris"
-  },
-  "245d1d2732669ca4de1d8e7b34d90c99": {
-   "id": "245d1d2732669ca4de1d8e7b34d90c99",
-   "company": "OCTO",
-   "role": "Stage Agent Ops - F/h/n",
    "location": "Paris"
   },
   "7b40add72c9cc82316236cc48df2f584": {
@@ -1484,12 +1484,6 @@
    "role": "Early Career - Embedded Software Engineer (m/f)",
    "location": "Toulouse"
   },
-  "41c31222477cc3b7046e41e8e98a21fe": {
-   "id": "41c31222477cc3b7046e41e8e98a21fe",
-   "company": "Pernod Ricard",
-   "role": "Alternance - It Support (h/f)",
-   "location": "Paris"
-  },
   "2c3b6e831993f3e08ea5f9e7d3423861": {
    "id": "2c3b6e831993f3e08ea5f9e7d3423861",
    "company": "ADP",
@@ -1976,6 +1970,12 @@
    "role": "Forward Deployed Agile Software Engineer",
    "location": "France"
   },
+  "1da9a178ed91b7390036c4d65437f83f": {
+   "id": "1da9a178ed91b7390036c4d65437f83f",
+   "company": "AXA UK",
+   "role": "Stagiaire - Data Scientist - Modélisation Du Risque Et Analyse De La Position Concurrentielle f/h",
+   "location": "Suresnes +1"
+  },
   "bb0c293b830768b812966f7274646a14": {
    "id": "bb0c293b830768b812966f7274646a14",
    "company": "Egis in ANZ",
@@ -2168,12 +2168,6 @@
    "role": "Intern Data Products Analyst - March",
    "location": "Paris"
   },
-  "25535b29693861070b98072d8c5e916c": {
-   "id": "25535b29693861070b98072d8c5e916c",
-   "company": "BALENCIAGA S.A.S.",
-   "role": "Balenciaga - Intern E-business Performance Analyst - January 2027 (f/m)",
-   "location": "Paris"
-  },
   "fb30a177cc82c94f2837c826a4c410b9": {
    "id": "fb30a177cc82c94f2837c826a4c410b9",
    "company": "Mirakl",
@@ -2341,6 +2335,18 @@
    "company": "NIQ",
    "role": "Niq Early Career Program: Stage – Assistant Analyste Market Data - Livre F/h",
    "location": "Paris"
+  },
+  "0fc80c49b26a06771799b57c391016e0": {
+   "id": "0fc80c49b26a06771799b57c391016e0",
+   "company": "Orange",
+   "role": "Stage - Ingénieur Ia Jumeau Numérique Du Réseau F/h",
+   "location": "Paris"
+  },
+  "2416d93ed3f302244d4c2afcf163bb1d": {
+   "id": "2416d93ed3f302244d4c2afcf163bb1d",
+   "company": "Jobgether",
+   "role": "Ai Research Lab Co-founder / Cto",
+   "location": "France"
   },
   "946c02d385749972205cb41b806d464b": {
    "id": "946c02d385749972205cb41b806d464b",
@@ -2810,17 +2816,11 @@
    "role": "Stage: Conception Et Déploiement D’un Assistant Ia D’ingénierie",
    "location": "Paris"
   },
-  "4885b5e31d46f22bb4c4166f9511ab2b": {
-   "id": "4885b5e31d46f22bb4c4166f9511ab2b",
-   "company": "STMicroelectronics",
-   "role": "Cifre - Analyse De Données De Pid Et Elaboration De Règles De Conception Robuste Assistées Par Ia - H/f",
-   "location": "Crolles +1"
-  },
-  "ac44dffab54e211e30d2d86c8eb79614": {
-   "id": "ac44dffab54e211e30d2d86c8eb79614",
-   "company": "Thales Group",
-   "role": "Stage – Ingénieur En Développement Et Démonstration D’une Ia De Confiance Pour Drones (h/f) – 6 Mois",
-   "location": "Paris"
+  "ae4fb0ccb5212556fda166bdb11c8109": {
+   "id": "ae4fb0ccb5212556fda166bdb11c8109",
+   "company": "Forvis Mazars UK",
+   "role": "International Management Controller Intern (m/f)",
+   "location": "Levallois +1"
   },
   "de349cb99f1012de4ab6258129454c18": {
    "id": "de349cb99f1012de4ab6258129454c18",
@@ -3050,36 +3050,6 @@
    "role": "Kering Chargé(e) De Contrôle Financier (stage)",
    "location": "Paris"
   },
-  "e6cb6e114fbc57f5b3f9217614167310": {
-   "id": "e6cb6e114fbc57f5b3f9217614167310",
-   "company": "Kering",
-   "role": "Kering Stagiaire Comptable Fournisseurs Et Client",
-   "location": "Paris"
-  },
-  "95c8469af3c660b59552843d6f2a0ee7": {
-   "id": "95c8469af3c660b59552843d6f2a0ee7",
-   "company": "Pernod Ricard",
-   "role": "Tech Finance Analyst Intern - January 2027",
-   "location": "Paris"
-  },
-  "0c6f29e8c4706bae578dbb560002631c": {
-   "id": "0c6f29e8c4706bae578dbb560002631c",
-   "company": "xfroid.fr",
-   "role": "Finance Business Analyst Internship - January 2027",
-   "location": "Paris"
-  },
-  "bef0d39d29bc1e370c864c6423422874": {
-   "id": "bef0d39d29bc1e370c864c6423422874",
-   "company": "Pernod Ricard",
-   "role": "Business Analyst Intern - Rtd - January 2027",
-   "location": "Paris"
-  },
-  "5ea485eadb7a7eb749265aae5a69b8d6": {
-   "id": "5ea485eadb7a7eb749265aae5a69b8d6",
-   "company": "Pernod Ricard",
-   "role": "Global Innovation & Business Analyst Intern - January 2027",
-   "location": "Paris"
-  },
   "84023ad1e442646887e01094e766feb4": {
    "id": "84023ad1e442646887e01094e766feb4",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -3246,6 +3216,12 @@
    "id": "7b273d5563f8e272d3298e2d435c5fdf",
    "company": "IBM",
    "role": "Apprenti(e) Consultant - Transformation des Systèmes d'Information - Finance - Supply Chain - IBM France - H/F",
+   "location": "Paris"
+  },
+  "bb3f6d7d5f88e48c285300f6332b3cd3": {
+   "id": "bb3f6d7d5f88e48c285300f6332b3cd3",
+   "company": "IQVIA Holdings",
+   "role": "Regulatory And Start Up Specialist",
    "location": "Paris"
   },
   "cd2b4ffceea1bcbd3417de35d7729ae3": {
@@ -3722,12 +3698,6 @@
    "role": "Responsable Comptable Et Fiscal(e)",
    "location": "Paris"
   },
-  "9d614eea4f626ee35e6f662466eae469": {
-   "id": "9d614eea4f626ee35e6f662466eae469",
-   "company": "Nestle Ltd",
-   "role": "Comptable F/h",
-   "location": "Paris"
-  },
   "5d670f3a44d1fed1c6c1b489e582471b": {
    "id": "5d670f3a44d1fed1c6c1b489e582471b",
    "company": "ICON",
@@ -3871,6 +3841,12 @@
    "company": "Precision for Medicine",
    "role": "Clinical Research Associate I/ Clinical Research Associate Ii",
    "location": "Paris"
+  },
+  "f8fa0f9ac537dde67e3c93cde16b017b": {
+   "id": "f8fa0f9ac537dde67e3c93cde16b017b",
+   "company": "STMicroelectronics",
+   "role": "Cdi - Technicien De Maintenance F/h En Journée",
+   "location": "Rousset"
   },
   "a67674cf7349c69da0c2f88450916c74": {
    "id": "a67674cf7349c69da0c2f88450916c74",
@@ -4340,10 +4316,22 @@
    "role": "Technicien Usines Eau Et Assainissement (h/f)",
    "location": "Nice"
   },
-  "4d5c4d72102cd1baa7f3d62d1e5a3f54": {
-   "id": "4d5c4d72102cd1baa7f3d62d1e5a3f54",
-   "company": "Sofitel Sydney Wentworth",
-   "role": "Fr - Agent/technicien De Maintenance (h/f/x)",
+  "58ff4ab359e76a382c71ec6970a8ed56": {
+   "id": "58ff4ab359e76a382c71ec6970a8ed56",
+   "company": "Mango",
+   "role": "Multifunctional Sales Associate",
+   "location": "Lyon"
+  },
+  "3b9bcd1c6c42b0656a645f0788b362d4": {
+   "id": "3b9bcd1c6c42b0656a645f0788b362d4",
+   "company": "laboulangeriedumarche.fr",
+   "role": "Vendeur h/f",
+   "location": "Nice"
+  },
+  "d77e29df7bba1d511ec3ef828e11714b": {
+   "id": "d77e29df7bba1d511ec3ef828e11714b",
+   "company": "Kering",
+   "role": "Boucheron - Executive Sales Associate - Galeries Lafayette (f/h/x)",
    "location": "Paris"
   },
   "c8e7cd79e5682b3484c082b5a57ebe2a": {
@@ -4442,12 +4430,6 @@
    "role": "Conseiller(e) De Vente Pce",
    "location": "Paris"
   },
-  "9c57fa3a4d86249730c53572f09bdc94": {
-   "id": "9c57fa3a4d86249730c53572f09bdc94",
-   "company": "laboulangeriedumarche.fr",
-   "role": "Vendeur h/f",
-   "location": "Paris"
-  },
   "31e7407162410a2a17889d4fdf238548": {
    "id": "31e7407162410a2a17889d4fdf238548",
    "company": "Nike Inc",
@@ -4464,12 +4446,6 @@
    "id": "0d4ba687377df46d54b16c4b093cc694",
    "company": "Skechers U.S.A.",
    "role": "Sales Associate",
-   "location": "Paris"
-  },
-  "fe80593f8425ba4027b68f3509f9021b": {
-   "id": "fe80593f8425ba4027b68f3509f9021b",
-   "company": "Mango",
-   "role": "Multifunctional Sales Associate",
    "location": "Paris"
   },
   "72fa2b1347b1763935804d87c9acd969": {
@@ -4820,11 +4796,41 @@
    "role": "Cdd 35h - Conseiller De Vente - Edition De Parfums Frédéric Malle - Printemps Haussmann H/f",
    "location": "Paris"
   },
-  "c35318bcc46da1bfd889f8b0cc2c8936": {
-   "id": "c35318bcc46da1bfd889f8b0cc2c8936",
-   "company": "Boulanger",
-   "role": "Vendeur Conseil - Cdd 25h H/f",
+  "fed14174bfd381de10253f21eed9d4d5": {
+   "id": "fed14174bfd381de10253f21eed9d4d5",
+   "company": "santecie",
+   "role": "Assistant(e) Administratif(ve)",
+   "location": "SalouëL"
+  },
+  "52503cd78d449ff8cebed125cdffca0f": {
+   "id": "52503cd78d449ff8cebed125cdffca0f",
+   "company": "Medpace",
+   "role": "Administrative Assistant - Contracts Team",
    "location": "Lyon"
+  },
+  "6ccdee58df93667e67e3ed1a4cd86fc2": {
+   "id": "6ccdee58df93667e67e3ed1a4cd86fc2",
+   "company": "Repco Australia - A Division of GPC Asia Pacific",
+   "role": "Assistant Administratif Sav H/f",
+   "location": "Tours"
+  },
+  "8e6c3e4180f6310a375ede185549ef30": {
+   "id": "8e6c3e4180f6310a375ede185549ef30",
+   "company": "Veolia Environnement SA",
+   "role": "Assistant Technico Administratif H/f",
+   "location": "Aix En Provence"
+  },
+  "39432f4a6e058a1c5cebe5fe334e0474": {
+   "id": "39432f4a6e058a1c5cebe5fe334e0474",
+   "company": "Veolia Environnement SA",
+   "role": "Assistant(e) Administratif & Commercial H/f",
+   "location": "Lyon"
+  },
+  "5025756e69c197bba9ec322716ee5582": {
+   "id": "5025756e69c197bba9ec322716ee5582",
+   "company": "Intermarche",
+   "role": "Coordinateur Approvisionnement Gel F/h",
+   "location": "Vert"
   },
   "020eeaebcd14490009fd3b4484a0c024": {
    "id": "020eeaebcd14490009fd3b4484a0c024",
@@ -4916,12 +4922,6 @@
    "role": "Assistante d'exploitation (H/F)",
    "location": "Isles-LèS-Meldeuses"
   },
-  "b335f9ba889a1d6f682d1f4537e3c412": {
-   "id": "b335f9ba889a1d6f682d1f4537e3c412",
-   "company": "santecie",
-   "role": "Assistant(e) Administratif(ve)",
-   "location": "Paris"
-  },
   "0237965399f09a041260dce9fbbdd1ea": {
    "id": "0237965399f09a041260dce9fbbdd1ea",
    "company": "Moncler",
@@ -4993,12 +4993,6 @@
    "company": "Chanel",
    "role": "Cdd - Coordinateur Allocation - Parfums Beauté - Février 2027 - H/f/x",
    "location": "Paris"
-  },
-  "ac50ed3f914fea03dcdf5896786490e9": {
-   "id": "ac50ed3f914fea03dcdf5896786490e9",
-   "company": "Intermarche",
-   "role": "Coordinateur Approvisionnement Gel F/h",
-   "location": "Vert"
   },
   "8d0c346a5f1cb62b74f4048e00d735c1": {
    "id": "8d0c346a5f1cb62b74f4048e00d735c1",
@@ -5280,30 +5274,6 @@
    "id": "dffa334140e4c8a550d080aec0b61357",
    "company": "dacia",
    "role": "Cs27 - Bac+4/5 - Assistant Chef De Projet Moe (h/f)",
-   "location": "Paris"
-  },
-  "47f30222d067d59b0a2909ce22a95f99": {
-   "id": "47f30222d067d59b0a2909ce22a95f99",
-   "company": "Fromageries Bel",
-   "role": "Stage- Out Of Home (ooh) Marketing Assistant (h/f/x) - Mars 2027",
-   "location": "Paris"
-  },
-  "427d3bad9612e9f262418366b043b375": {
-   "id": "427d3bad9612e9f262418366b043b375",
-   "company": "Ardian",
-   "role": "Employees Investments - Fund Administrative Assistant H/f / Paris",
-   "location": "Paris"
-  },
-  "22f6b685eb3f14f7f6e00e270eeb3479": {
-   "id": "22f6b685eb3f14f7f6e00e270eeb3479",
-   "company": "JDE Peet's",
-   "role": "Alternance - Assistant(e) Ressources Humaines / L’or - Senseo – Tassimo",
-   "location": "Paris"
-  },
-  "f75887d928cc8e19d772058b0120fa33": {
-   "id": "f75887d928cc8e19d772058b0120fa33",
-   "company": "QSRP",
-   "role": "Training Specialist",
    "location": "Paris"
   }
  }

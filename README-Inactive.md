@@ -11622,4 +11622,29 @@
 <tr><td>International Committee of The Red Cross</td><td>Hr Intern</td><td>Paris</td><td>2026-11-30</td></tr>
 <tr><td>Rexel</td><td>Stage - Chargé De Projet Content & Éditorial Digital (h/f) - Paris 17 Ème</td><td>Paris</td><td>2026-11-30</td></tr>
 <tr><td>Orange</td><td>Chargé De Projet F/h</td><td>Paris</td><td>2026-11-30</td></tr>
+<tr><td>Intermarche</td><td>Stage - Chargé D'etudes Qualité H/f</td><td>Vert</td><td>2026-12-01</td></tr>
+<tr><td>Lactalis Group</td><td>Stagiaire Assistant E-commerce (h/f) - 6 Mois - Laval (53)</td><td>Rennes</td><td>2026-12-01</td></tr>
+<tr><td>Allianz SE</td><td>Internship - Business Analyst Intern (w/m)</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>Airbnb</td><td>Partnerships Enablement Intern</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>OCTO</td><td>Stage Agent Ops - F/h/n</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>Pernod Ricard</td><td>Alternance - It Support (h/f)</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>BALENCIAGA S.A.S.</td><td>Balenciaga - Intern E-business Performance Analyst - January 2027 (f/m)</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>STMicroelectronics</td><td>Cifre - Analyse De Données De Pid Et Elaboration De Règles De Conception Robuste Assistées Par Ia - H/f</td><td>Crolles +1</td><td>2026-12-01</td></tr>
+<tr><td>Thales Group</td><td>Stage – Ingénieur En Développement Et Démonstration D’une Ia De Confiance Pour Drones (h/f) – 6 Mois</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>Kering</td><td>Kering Stagiaire Comptable Fournisseurs Et Client</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>Pernod Ricard</td><td>Tech Finance Analyst Intern - January 2027</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>xfroid.fr</td><td>Finance Business Analyst Internship - January 2027</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>Pernod Ricard</td><td>Business Analyst Intern - Rtd - January 2027</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>Pernod Ricard</td><td>Global Innovation & Business Analyst Intern - January 2027</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>Nestle Ltd</td><td>Comptable F/h</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Fr - Agent/technicien De Maintenance (h/f/x)</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>laboulangeriedumarche.fr</td><td>Vendeur h/f</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>Boulanger</td><td>Vendeur Conseil - Cdd 25h H/f</td><td>Lyon</td><td>2026-12-01</td></tr>
+<tr><td>santecie</td><td>Assistant(e) Administratif(ve)</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>Intermarche</td><td>Coordinateur Approvisionnement Gel F/h</td><td>Vert</td><td>2026-12-01</td></tr>
+<tr><td>Fromageries Bel</td><td>Stage- Out Of Home (ooh) Marketing Assistant (h/f/x) - Mars 2027</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>Ardian</td><td>Employees Investments - Fund Administrative Assistant H/f / Paris</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>JDE Peet's</td><td>Alternance - Assistant(e) Ressources Humaines / L’or - Senseo – Tassimo</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>QSRP</td><td>Training Specialist</td><td>Paris</td><td>2026-12-01</td></tr>
 </table>
