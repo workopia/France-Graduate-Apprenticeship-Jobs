@@ -11647,4 +11647,56 @@
 <tr><td>Ardian</td><td>Employees Investments - Fund Administrative Assistant H/f / Paris</td><td>Paris</td><td>2026-12-01</td></tr>
 <tr><td>JDE Peet's</td><td>Alternance - Assistant(e) Ressources Humaines / L’or - Senseo – Tassimo</td><td>Paris</td><td>2026-12-01</td></tr>
 <tr><td>QSRP</td><td>Training Specialist</td><td>Paris</td><td>2026-12-01</td></tr>
+<tr><td>Scaleway</td><td>Partner Marketing - Intern</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Allianz SE</td><td>Internship - Analyst Investment Planning & Controlling (h/f) - Paris</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>IPSEN</td><td>Stagiaire Qualité</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Allianz Technology SE</td><td>Internship - Analyst Investment Planning &amp; Controlling (h/f) - Paris</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>OVHcloud</td><td>Paris Stage Bid Manager Hfn 75017</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>BNY Mellon</td><td>Internship Program - 2027 - (paris, France)</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Thales Group</td><td>Stage - R&d Qualification Laser F/h</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Condé Nast</td><td>Business Analyst Junior Intern</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Condé Nast</td><td>Creative Strategist Assistant Intern</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Criteo</td><td>Sales Manager Intern (start January 2027)</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Testia</td><td>Stage 2027 - Amélioration Continue - Fal A320 (f/h)</td><td>Toulouse</td><td>2026-12-02</td></tr>
+<tr><td>G&F Châtelain</td><td>Stage - Assistant(e) Relations Célébrités Internationales (h/f/x) - Mode – Janvier 2027</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Standard Chartered Bank</td><td>Intern - Public Sector Coverage</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Danone</td><td>Aprenticeship - Global Reward Apprentice - September 2026- (h/f)</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Mercure Paris Centre Tour Eiffel</td><td>Apprenti(e) Comptabilité</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Kion Group</td><td>Ingenieur.e Logiciel F/h</td><td>Mantes La Jolie</td><td>2026-12-02</td></tr>
+<tr><td>Jobgether</td><td>Forward Deployed Agile Software Engineer</td><td>France</td><td>2026-12-02</td></tr>
+<tr><td>Pierre Fabre Laboratories</td><td>Data Scientist Junior - Business Analytics - Cdi - H/f</td><td>Hauts-De-France</td><td>2026-12-02</td></tr>
+<tr><td>Scaleway</td><td>Software Engineer Ai Agents</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Jobgether</td><td>Nlp Engineer</td><td>France</td><td>2026-12-02</td></tr>
+<tr><td>Blockchain</td><td>Data Scientist</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>GE HealthCare</td><td>Stage: Conception Et Déploiement D’un Assistant Ia D’ingénierie</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Kering</td><td>Kering Chargé(e) De Contrôle Financier (stage)</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Talan</td><td>Business Analyst Trade Finance - H/f</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Talan</td><td>Business Analyst Front Office _ Taux Non Linéaires - H/f</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Talan</td><td>Post Trade Business Analyst - H/f</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Talan</td><td>Expert Business Analyst Equity Delta One - Sophis (h/f)</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Talan</td><td>Capital Market _business Analyst Alm Treasury - H/f</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Capgemini</td><td>Business Analyst - Stage</td><td>Toulouse</td><td>2026-12-02</td></tr>
+<tr><td>unibail-rodamco-westfield.de</td><td>Analyste Asset Management Bureaux - (f/h)</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Orange</td><td>Stage - Analyste Financier - Controlling F/h</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>ALSTOM TRANSPORT SA</td><td>Stage - 6 Mois - Analyste Business & Transformation Digitale F/h</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>why LLP</td><td>Responsable Comptable Et Fiscal(e)</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien Multitechnique H/f</td><td>Lyon</td><td>2026-12-02</td></tr>
+<tr><td>Chubb Corp</td><td>Technicien Maintenance Système</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Holcim</td><td>Agent De Maintenance Mécanique H/f - Cdi (st Pierre La Cour 53)</td><td>Saint Pierre La Cour</td><td>2026-12-02</td></tr>
+<tr><td>Tecumseh Products Company LLC</td><td>Chargé De Maintenance Équipement Industriel H/f</td><td>Cessieu</td><td>2026-12-02</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien Usines Eau Et Assainissement (h/f)</td><td>Nice</td><td>2026-12-02</td></tr>
+<tr><td>laboulangeriedumarche.fr</td><td>Vendeur h/f</td><td>Nice</td><td>2026-12-02</td></tr>
+<tr><td>GroupE MONDIAL TISSUS - GMT SaS</td><td>Vendeur.euse Bourg En Bresse</td><td>Lyon</td><td>2026-12-02</td></tr>
+<tr><td>Biofrais</td><td>Vendeur h/f</td><td>Toulouse</td><td>2026-12-02</td></tr>
+<tr><td>H&M</td><td>Conseiller(ère) De Vente - 25h Cdi H/f/x</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Emerald Global Education GmbH</td><td>Alternance - Assistant(e) Ressources Humaines (h/f)</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Amex GBT (Travel HR Portal)</td><td>Meeting Planner</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>MSX International Ltd</td><td>Coordinateur Homologation Automobile H/f</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Coordinateur Sénior Studio</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>25hours</td><td>Stage Assistant(e) Responsable Évènementiel</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Accor</td><td>B2B Events Coordinator (F/H/X)</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Doctolib GmbH</td><td>Stage - Chargé De Communication Globale (x/f/m) - Janvier 2027</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Doctolib GmbH</td><td>Stage - Chef De Projet Évènementiel (x/f/m) - Janvier 2027</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Stage - Assistant(e) Coordinateur Rp, Event & Membership</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>dacia</td><td>Cs27 - Bac+4/5 - Assistant Chef De Projet Moe (h/f)</td><td>Paris</td><td>2026-12-02</td></tr>
 </table>
