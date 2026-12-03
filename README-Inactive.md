@@ -11699,4 +11699,74 @@
 <tr><td>Doctolib GmbH</td><td>Stage - Chef De Projet Évènementiel (x/f/m) - Janvier 2027</td><td>Paris</td><td>2026-12-02</td></tr>
 <tr><td>Sofitel Sydney Wentworth</td><td>Stage - Assistant(e) Coordinateur Rp, Event & Membership</td><td>Paris</td><td>2026-12-02</td></tr>
 <tr><td>dacia</td><td>Cs27 - Bac+4/5 - Assistant Chef De Projet Moe (h/f)</td><td>Paris</td><td>2026-12-02</td></tr>
+<tr><td>EssenceMediacom Holdings Limited</td><td>Stage Consultant Média F/h</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Synopsys</td><td>R&d Fracture Mechanics Internship</td><td>Lyon</td><td>2026-12-03</td></tr>
+<tr><td>Wheely</td><td>Operations Intern</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Accor</td><td>Global Recruitment Excellence Intern - F/M/X</td><td>Issy-Les-Moulineaux +1</td><td>2026-12-03</td></tr>
+<tr><td>LumApps</td><td>Marketing Ops Intern (6-12 Months)</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Kyndryl Holdings</td><td>Stagiaire Fin D’étude En Conformité De L’ia - End-of-studies Intern Ai Compliance</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Schneider Electric</td><td>Stage - Intelligence Stratégique - H/f</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Pledgr</td><td>Data Automation Specialist Intern</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>GE HealthCare Technologies</td><td>Fp&a Cash Analyst Intern - Stagiaire Analyste Financier – Fp&a / Trésorerie</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>dacia</td><td>Cs27 - Stage - Bac+5 - Intelligence Multimodale Pour L'analyse Vidéo En Manufacturing (h/f)</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Euronext Technologies SaS</td><td>Equity Index Structuring Intern</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>HSH Management Services Ltd</td><td>Internship - Sommelier</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Synopsys</td><td>R&d Validation Structural Vibrations Internship</td><td>Villeurbanne +1</td><td>2026-12-03</td></tr>
+<tr><td>Balenciaga</td><td>Balenciaga - Emea Operations & Facilities Intern</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Tiffany 2</td><td>Internship - Client Event Coordinator Fnbm (f/m)</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Sia Partners</td><td>Stage De Fin D'études - Cybersecurity & Ai Trust</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Forvia</td><td>R&d Benchmark Intern</td><td>CALIGNY +1</td><td>2026-12-03</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Apprenti(e) Réception F/h/x</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Qonto</td><td>Growth Operations Apprentice</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Novo Nordisk</td><td>Business Analyst Apprentice</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Apprenti(e) Room Service & Banquets</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>GE HealthCare</td><td>Service Engineering Apprentice - Fluoroscopy Systems</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>THALES</td><td>Stage – Ingénieur Maintenance Hyperfréquence & Bancs De Test – F/h</td><td>Mantes La Jolie</td><td>2026-12-03</td></tr>
+<tr><td>Jobgether</td><td>Backend Engineer (python)</td><td>France</td><td>2026-12-03</td></tr>
+<tr><td>Halfspace ApS</td><td>Développeur Expérimenté C# – Environnement Industriel - F/h</td><td>Saint</td><td>2026-12-03</td></tr>
+<tr><td>ARIANE Group SaS</td><td>Stage - Ingégnieure / Ingénieur En Amélioration Des Outils Dédiés À L'exploitation Des Données De Vol</td><td>Mantes La Jolie</td><td>2026-12-03</td></tr>
+<tr><td>Razer Inc.</td><td>Software Engineer</td><td>France</td><td>2026-12-03</td></tr>
+<tr><td>Datadog</td><td>Ai Research Engineer - Datadog Ai Research</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Schneider Electric</td><td>Stage Ingénieur Ia / Data – Développement D’un Assistant Ia Pour Le Chiffrage De Projets Industriels</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Thales Group</td><td>Data Analyste</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>GE HealthCare Technologies</td><td>Intégration De L’ia Dans Le Cycle De Développement Logiciel H/f</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Accenture</td><td>Responsible Ai Engineer</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>CGI</td><td>Pmo Data Analyst F/h</td><td>Marseille</td><td>2026-12-03</td></tr>
+<tr><td>TotalEnergies</td><td>Ingénieur Ia Agentique - Débutant H/f</td><td>Palaisau-Le Next</td><td>2026-12-03</td></tr>
+<tr><td>STMicroelectronics</td><td>Stage - Data Science - Etude Sur Le Recyclage Du Silicium - F/h</td><td>Crolles +1</td><td>2026-12-03</td></tr>
+<tr><td>Ekimetrics</td><td>Stage 2027 - Ia/ml Engineer 50% R&d 50% Produit - Statistiques Bayésiennes</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Thales Group</td><td>Stage - Ingénieur Ia & Cybersécurité – Plateforme De Threat Intelligence De Nouvelle Génération - F/h</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>dacia</td><td>Cs27 - Stage - Bac+5 - Ingénieur Ia Appliquée Au Plm (h/f)</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Sia Partners</td><td>Final Year Internship - Cio, Data & Ai Advisory</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>CGI</td><td>Business Analyst F/h - Transport</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>THALES</td><td>Comptable Clients F/h</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Rothschild & Co UK</td><td>Business Analyst - Cdi (h/f)</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Suez Group</td><td>Electromécanicien H/F</td><td>VERSON</td><td>2026-12-03</td></tr>
+<tr><td>Vestas</td><td>Service Technician Fruges</td><td>Fruges</td><td>2026-12-03</td></tr>
+<tr><td>Intermarche</td><td>Technicien De Maintenance Industrielle En 2*8 H/f</td><td>ErbréE</td><td>2026-12-03</td></tr>
+<tr><td>Murfy</td><td>Technicien·ne Réparation Électroménager - Permis B Obligatoire</td><td>Lyon</td><td>2026-12-03</td></tr>
+<tr><td>Suez Group</td><td>Technicien de maintenance-Instrumentiste (H/F)</td><td>CarrièRes-Sur-Seine</td><td>2026-12-03</td></tr>
+<tr><td>Suez Group</td><td>Technicien de Maintenance (H/F)</td><td>Noidans Le Ferroux</td><td>2026-12-03</td></tr>
+<tr><td>Cargill</td><td>Technicien-ne IAE</td><td>Bauptes</td><td>2026-12-03</td></tr>
+<tr><td>ArcelorMittal</td><td>Technicien.ne D'exécution De Maintenance Mécanique (jour)</td><td>Marseille</td><td>2026-12-03</td></tr>
+<tr><td>Suntory Beverage & Food France</td><td>Maintenance Technician</td><td>Donnery</td><td>2026-12-03</td></tr>
+<tr><td>Ball</td><td>Technicien De Maintenance Mécanique Et Électrique - (h/f) 5*8</td><td>Bierne</td><td>2026-12-03</td></tr>
+<tr><td>Sandvik Coromant</td><td>Technicien De Maintenance</td><td>Bouxwiller</td><td>2026-12-03</td></tr>
+<tr><td>Seco Tools</td><td>Technicien De Maintenance</td><td>Bouxwiller</td><td>2026-12-03</td></tr>
+<tr><td>RESMED PTY</td><td>Technicien Méthodes Maintenance</td><td>Lyon</td><td>2026-12-03</td></tr>
+<tr><td>External Career Site PROSOL</td><td>Vendeur h/f</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Grand Frais</td><td>Vendeur h/f</td><td>Annecy</td><td>2026-12-03</td></tr>
+<tr><td>Boulanger</td><td>Vendeur Conseil - Cdd Temps Partiel H/f</td><td>Toulouse</td><td>2026-12-03</td></tr>
+<tr><td>Conforama</td><td>Vendeur Meuble (h/f) Cdd</td><td>Lyon</td><td>2026-12-03</td></tr>
+<tr><td>Deckers</td><td>Ugg Sales Associate Printemps Nation</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Deckers</td><td>Sales Associate Ugg Printemps Haussmann</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>IKEA</td><td>Vendeur F/h - Cdd 1 Mois - Temps Partiel 25h</td><td>Nice</td><td>2026-12-03</td></tr>
+<tr><td>Estée Lauder</td><td>Cdd 35h - Conseiller De Vente - Edition De Parfums Frédéric Malle - Printemps Haussmann H/f</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Thales Group</td><td>Pmo</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Hermès International</td><td>Stage – Assistant Chef De Projet Marketing Opérationnel Et Communication – Puiforcat (h/f)</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Dentsu</td><td>Stage – Assistant Chef De Projet Rh & Relations Ecoles H/f (6 Mois)</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>VitalAire Canada Inc</td><td>Seppic - Stage - Assistant Juridique - Droit Des Contrats H/f</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Linklaters LLP</td><td>Stagiaire Propriété Intellectuelle - De Juillet À Décembre 2027</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>MSX International Ltd</td><td>Coordinateur Logistique Automobile / Opérations Portuaires (h/f)</td><td>Le Havre +1</td><td>2026-12-03</td></tr>
+<tr><td>Hermès</td><td>Stage - Assistant Ressources Humaines (h/f)</td><td>Paris</td><td>2026-12-03</td></tr>
 </table>
