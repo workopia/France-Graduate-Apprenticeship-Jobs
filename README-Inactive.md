@@ -11769,4 +11769,61 @@
 <tr><td>Linklaters LLP</td><td>Stagiaire Propriété Intellectuelle - De Juillet À Décembre 2027</td><td>Paris</td><td>2026-12-03</td></tr>
 <tr><td>MSX International Ltd</td><td>Coordinateur Logistique Automobile / Opérations Portuaires (h/f)</td><td>Le Havre +1</td><td>2026-12-03</td></tr>
 <tr><td>Hermès</td><td>Stage - Assistant Ressources Humaines (h/f)</td><td>Paris</td><td>2026-12-03</td></tr>
+<tr><td>Sia Partners</td><td>Final Year Internship Consultant - Transport, Manufacturing & Retail</td><td>Lyon +1</td><td>2026-12-04</td></tr>
+<tr><td>Accor</td><td>Global HR Development Projects Intern F/M/X</td><td>Issy-Les-Moulineaux +1</td><td>2026-12-04</td></tr>
+<tr><td>Tissium</td><td>Development Engineer Intern M/f/x</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Accor</td><td>Intern Communications for Premium Brands F/M/X</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Sopra Steria</td><td>Stage – Étude Et Mise En Place D'une Solution De Système De Fichiers Partagé Pour Un Cluster Kubernetes - Spatial - Toulouse</td><td>Toulouse</td><td>2026-12-04</td></tr>
+<tr><td>Malt</td><td>Internship - Mlops Engineer (january 2027)</td><td>Lyon</td><td>2026-12-04</td></tr>
+<tr><td>FUGA</td><td>Stage – Chargé(e) De Marketing Digital, Acquisition &amp; Crm (h/f)</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Egis Group</td><td>Stage 3a - Ingénieur D'appels D'offres - Infrastructure De Transports H/f</td><td>Lyon +1</td><td>2026-12-04</td></tr>
+<tr><td>Egis in ANZ</td><td>Stage 3a - Ingénieur D'appels D'offres - Infrastructure De Transports H/f</td><td>Lyon</td><td>2026-12-04</td></tr>
+<tr><td>Thales Group</td><td>Stage - Ia & Agentique Appliquées Au Pentest – H/f</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Euronext Technologies SaS</td><td>Ai Finops & Measurement Intern</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Technip Energies</td><td>Internship - Industrial It - F/m</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Technip Energies</td><td>Internship - Internship - 3d Technologies - F/m</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Technip Energies</td><td>Internship - Computer Engineering & Global Design - F/m</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Wabtec Corporation</td><td>Marketing & Crm Specialist Apprentice</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Constellium Switzerland AG</td><td>Hr Learning & Development Apprentice</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>dacia</td><td>Cs27 Bac+5 - Stage Validation Systemes Powertrain Ev ( H/f )</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>THALES</td><td>Stage – Ingénieur Analyse De Données & Diagnostic D’équipements Optroniques – F/h</td><td>Mantes La Jolie</td><td>2026-12-04</td></tr>
+<tr><td>Sopra Steria</td><td>Stage - Ingénieur(e) Ia, Transformation & Offres (services Financiers)</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Thales Group</td><td>Stage – Ingénieur Data Analyse & Data Science – F/h</td><td>Toulouse</td><td>2026-12-04</td></tr>
+<tr><td>European Molecular Biology Laboratory</td><td>Research Ai Engineer For High-throughput Crystallography And Drug Discovery</td><td>Grenoble +1</td><td>2026-12-04</td></tr>
+<tr><td>dacia</td><td>Cs27 - Stage - Bac+5 - Ia Générative Et Data Engineering Pour L'ingénierie Logicielle Automobile - (h/f)</td><td>Lardy</td><td>2026-12-04</td></tr>
+<tr><td>Criteo</td><td>Product Analytics - Data Scientist</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Sonepar Group</td><td>Integration & Data, Ai Governance Analyst</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>STMicroelectronics</td><td>Stage - Amélioration D'heuristiques D’optimisation Llvm Par Apprentissage Automatique - F/h</td><td>Grenoble +1</td><td>2026-12-04</td></tr>
+<tr><td>STMicroelectronics</td><td>Stage - Product Development Edge Ai F/h</td><td>Toulon +1</td><td>2026-12-04</td></tr>
+<tr><td>Sia Partners</td><td>Final Year Internship Consultant In Financial Transformation</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Keolis</td><td>Comptable Clients F/h</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Otis</td><td>Technicien De Maintenance (h/f)</td><td>Ensheim</td><td>2026-12-04</td></tr>
+<tr><td>Nordex SE</td><td>Technicien Maintenance Sur Parcs Eoliens, Saint Georges Sur Arnon (36) ( H/f)</td><td>Saint Georges Sur Arnon</td><td>2026-12-04</td></tr>
+<tr><td>Nordex SE</td><td>Technicien De Maintenance Sur Parcs Éoliens (h/f), Germinon, Marne (51)</td><td>Germinon</td><td>2026-12-04</td></tr>
+<tr><td>Alstom</td><td>Chef De Chantier Maintenance Toulouse Métro Ligne C (h/f)</td><td>Toulouse</td><td>2026-12-04</td></tr>
+<tr><td>Intermarche</td><td>Technicien De Maintenance Energies & Utilites (h/f)</td><td>Rennes</td><td>2026-12-04</td></tr>
+<tr><td>Dematic Inc</td><td>Technicien De Maintenance - Castelnau D'estrétefonds</td><td>Castelnau D'EstréTefonds</td><td>2026-12-04</td></tr>
+<tr><td>RATP</td><td>Mainteneur Electromécanicien - F/h - M2e</td><td>Centre Maintenance M2e Saint Ouen : 50 Rue Ardoin</td><td>2026-12-04</td></tr>
+<tr><td>Eiffage Énergie Systèmes</td><td>Electromecanicien H/f</td><td>Saclay</td><td>2026-12-04</td></tr>
+<tr><td>KION North America Corporation</td><td>Technicien De Maintenance - Castelnau D'estrétefonds</td><td>Castelnau D'EstréTefonds</td><td>2026-12-04</td></tr>
+<tr><td>Air Liquide Cryogenic Services (ALCS)</td><td>Technicien Maintenance Et Interventions H/f</td><td>Grenoble</td><td>2026-12-04</td></tr>
+<tr><td>ArcelorMittal</td><td>(cdi) Electricien.ne De Maintenance</td><td>Saint</td><td>2026-12-04</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien D'exploitation Assainissement (h/f)</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>evreuxportesdenormandie.fr</td><td>Electromécanicien De Maintenance</td><td>Gravigny</td><td>2026-12-04</td></tr>
+<tr><td>Evreux</td><td>Technicien D'exploitation Et Maintenance Des Postes De Refoulement</td><td>Gravigny</td><td>2026-12-04</td></tr>
+<tr><td>Intermarche</td><td>Technicien De Maintenance Industrielle Nuit (h/f)</td><td>Rennes</td><td>2026-12-04</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Électromécanicien F/h</td><td>Annet</td><td>2026-12-04</td></tr>
+<tr><td>laboulangeriedumarche.fr</td><td>Vendeur h/f</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate</td><td>Lyon</td><td>2026-12-04</td></tr>
+<tr><td>fresh.</td><td>Vendeur h/f</td><td>Toulouse</td><td>2026-12-04</td></tr>
+<tr><td>EM Lyon</td><td>Coordinateur/ Coordinatrice De Pédagogie Et Programme F/h</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>HARTMANN</td><td>Coordinateur Approvisionnement Et Magasin Technique* (h/f)</td><td>Liepvre</td><td>2026-12-04</td></tr>
+<tr><td>Soeur</td><td>Stage – Assistant(e) Showroom Et Coordination</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Publicis Sapient</td><td>Stage Février 2027- Assistant Chef De Projet Et Influence (h/f)</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance – Assistant(e) Ressources Humaines (h/f)</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>IPSEN</td><td>Assistante De Direction (cdd 4 Mois)/executive Assistant (short Term Contract 4 Months)</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Intermarche</td><td>Assistant(e) Administratif(ve)</td><td>GarancièRes</td><td>2026-12-04</td></tr>
+<tr><td>Reckitt</td><td>Cdd - Coordinateur Transport (f/h)</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Reckitt Benckiser</td><td>Cdd - Coordinateur Transport (f/h)</td><td>France</td><td>2026-12-04</td></tr>
+<tr><td>Elivie</td><td>Assistant(e) Administratif(ve)</td><td>Strasbourg</td><td>2026-12-04</td></tr>
 </table>
