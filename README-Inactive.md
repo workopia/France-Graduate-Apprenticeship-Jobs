@@ -11826,4 +11826,50 @@
 <tr><td>Reckitt</td><td>Cdd - Coordinateur Transport (f/h)</td><td>Paris</td><td>2026-12-04</td></tr>
 <tr><td>Reckitt Benckiser</td><td>Cdd - Coordinateur Transport (f/h)</td><td>France</td><td>2026-12-04</td></tr>
 <tr><td>Elivie</td><td>Assistant(e) Administratif(ve)</td><td>Strasbourg</td><td>2026-12-04</td></tr>
+<tr><td>Mama Shelter</td><td>Stage - Candidature Spontanée – Rejoins L’aventure Mama !</td><td>Toulouse +1</td><td>2026-12-05</td></tr>
+<tr><td>YOOBIC</td><td>Account Management Intern</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>SAS</td><td>Prospect Development Intern (customer Intelligence)/ Careerstart Internship Program 2027</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>San Francisco Job Board</td><td>Marketing Intern - February 2027</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Chanel</td><td>Stage – Trade Marketing Travel Retail Marché Export – Parfums Beauté – Chanel Europe – Janvier 2027 – H/f/x</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Tiffany & Co</td><td>Internship - Talent & Hr Data Strategy (f/m)</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>STMicroelectronics</td><td>Stage - Modélisation Pss Assistée Par Ia Pour La Vérification Soc F/h</td><td>Grenoble</td><td>2026-12-05</td></tr>
+<tr><td>Westinghouse Air Brake Technologies</td><td>Marketing & Crm Specialist Apprentice</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>dacia</td><td>Cs27 - Stage - Bac +4/+5 - Ingénieur Simulation Ensag (cfd) - H/f</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Malt</td><td>Research Data Scientist</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Sopra Steria</td><td>Stage - Intelligence Artificielle & Pilotage De La Performance En Ingénierie - Industrie - Le Plessis Robinson</td><td>Le Plessis</td><td>2026-12-05</td></tr>
+<tr><td>NielsenIQ</td><td>Business & Data Analyst - Digital Purchases Team</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Ornikar</td><td>Business Analyst - Alternance</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Veepee Ad</td><td>Stage - Business Analyst - H/f/x - Janvier 2027</td><td>Saint</td><td>2026-12-05</td></tr>
+<tr><td>EssilorLuxottica SA</td><td>Stage - Cost Controlling - Financial Analyst (h/f)</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Pierre Fabre</td><td>Business Analyst - Stage - H/f</td><td>Toulouse</td><td>2026-12-05</td></tr>
+<tr><td>Alantra</td><td>Debt Advisory Analyste (paris, France)</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Rothschild & Co UK</td><td>Stage Comptabilité Fiscale - Janvier 2027</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Precision for Medicine</td><td>Clinical Research Associate I/ Clinical Research Associate Ii</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Suez Group</td><td>Technicien de maintenance/Electrotechnicien CDD (H/F)</td><td>Planguenoual</td><td>2026-12-05</td></tr>
+<tr><td>Suez Group</td><td>Mécanicien de maintenance H/F</td><td>Viry Chatillon</td><td>2026-12-05</td></tr>
+<tr><td>ArcelorMittal</td><td>Technicien.ne De Maintenance Et D'intervention (posté)</td><td>Marseille</td><td>2026-12-05</td></tr>
+<tr><td>Smiths Group</td><td>Techniciens De Maintenance Itinérants (h/f) / Scanners De Camions Et De Conteneurs</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Vandemoortele NV</td><td>Technicien De Maintenance H/f</td><td>Fossat</td><td>2026-12-05</td></tr>
+<tr><td>Diebold Nixdorf</td><td>Technicien(ne) De Maintenance Itinérant(e) - (h/f)- Lille / Calais - Cdd</td><td>Lille +2</td><td>2026-12-05</td></tr>
+<tr><td>Carl Zeiss Meditec SAS</td><td>Technicien Maintenance Facility Management H/f</td><td>La Rochelle</td><td>2026-12-05</td></tr>
+<tr><td>laboulangeriedumarche.fr</td><td>Vendeur h/f</td><td>Bordeaux</td><td>2026-12-05</td></tr>
+<tr><td>fresh.</td><td>Vendeur h/f</td><td>Nantes</td><td>2026-12-05</td></tr>
+<tr><td>Grand Frais</td><td>Vendeur h/f</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>adidas AG</td><td>Vendeur Polyvalent Adidas (h/f/d) - Cdi 28 Hrs - Flagship Des Champs-elysées</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Bricoman</td><td>Vendeur Technique (contrat Étudiant Cdi 8h) H/f</td><td>Nice</td><td>2026-12-05</td></tr>
+<tr><td>Coach (Tapestry, Inc.)</td><td>Temporary Sales Associate</td><td>Douains</td><td>2026-12-05</td></tr>
+<tr><td>santecie</td><td>Assistant(e) Administratif(ve)</td><td>SalouëL</td><td>2026-12-05</td></tr>
+<tr><td>Valeor</td><td>Directeur De Magasin Adjoint H/f</td><td>Iceberg Vannes</td><td>2026-12-05</td></tr>
+<tr><td>United Media</td><td>Private Equity Investor Relations Event Volunteer</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>United Media</td><td>Management Consulting Event Volunteer</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>United Media</td><td>Event Coordinator Volunteer</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>United Media</td><td>Corporate Finance Event Volunteer</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>United Media</td><td>Corporate Finance Conference Volunteer</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>RecTech Media</td><td>Private Equity Investor Relations Event Volunteer</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Private Equity Insights</td><td>Management Consulting Event Volunteer</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>RecTech Media</td><td>Event Coordinator Volunteer</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Private Equity Insights</td><td>Corporate Finance Event Volunteer</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Private Equity Insights</td><td>Corporate Finance Conference Volunteer</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Eurofins Scientific</td><td>Coordinateur.trice De Projets Clients En Cdd</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Dow</td><td>Assistant(e) De Direction</td><td>Paris</td><td>2026-12-05</td></tr>
 </table>
