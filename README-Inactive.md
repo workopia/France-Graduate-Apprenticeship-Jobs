@@ -11872,4 +11872,44 @@
 <tr><td>Private Equity Insights</td><td>Corporate Finance Conference Volunteer</td><td>Paris</td><td>2026-12-05</td></tr>
 <tr><td>Eurofins Scientific</td><td>Coordinateur.trice De Projets Clients En Cdd</td><td>Paris</td><td>2026-12-05</td></tr>
 <tr><td>Dow</td><td>Assistant(e) De Direction</td><td>Paris</td><td>2026-12-05</td></tr>
+<tr><td>Bosch Rexroth</td><td>Stagiaire Développeur Full Stack F/h</td><td>Lyon</td><td>2026-12-06</td></tr>
+<tr><td>Centumtns</td><td>Stage Logiciel : Interfaçage De Microphones Mems Sur Stm32 H/f</td><td>Lyon</td><td>2026-12-06</td></tr>
+<tr><td>Hermès International</td><td>Stage - Assistant Amélioration Continue (h/f)</td><td>Saint-Louis-LèS-Bitche +2</td><td>2026-12-06</td></tr>
+<tr><td>T.EN</td><td>Internship – Subcontracting Methods Engineer-f/m</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>Technip Energies</td><td>Internship - Hr Campus Officer (m/f)</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>Scaleway</td><td>Pmo - Internship</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>Egis</td><td>Stagiaire Fiscaliste Groupe H/f</td><td>Paris +1</td><td>2026-12-06</td></tr>
+<tr><td>Egis Group</td><td>Stagiaire Fiscaliste Groupe H/f</td><td>Paris +1</td><td>2026-12-06</td></tr>
+<tr><td>TP ICAP</td><td>Midcap Equity Sales Internship, 6 Months, Paris. January 2027 Start</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>Thales Group</td><td>Stage - Ingénieur Développement Logiciel & Ia - Conception D'une Plateforme De Gestion Des Exigences Aéronautiques - F/h</td><td>Toulouse</td><td>2026-12-06</td></tr>
+<tr><td>Scaleway</td><td>Software Engineer – Cloud Security</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>Synechron</td><td>C# Software Engineer – Paris – (m/f/x)</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>ArianeGroup</td><td>Stage – Ingénieure / Ingénieur Développement D'applications De Supervision</td><td>Mantes La Jolie</td><td>2026-12-06</td></tr>
+<tr><td>MyTraffic</td><td>Intern Data Products Analyst - March</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>Schneider Electric</td><td>Stage - Stratégie De Test Logiciel Via Intelligence Artificielle - F/h</td><td>Grenoble +2</td><td>2026-12-06</td></tr>
+<tr><td>TotalEnergies</td><td>Ftp - Postdoctoral Researcher In World Models, Jepa & Ai Forecasting (m/f/x)</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>Accenture</td><td>Ai Value Engineering Analyst F/h</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>dacia</td><td>Stage - Bac+3/4/5 - Assistant Data Analyst (h/f)</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>Orange</td><td>Développeur Ia F/h</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>Worldline</td><td>Apprenticeship - Functional Consultant</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>Chanel</td><td>Stage - Business Analyst - Horlogerie/joaillerie - H/f/x</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Fr - Agent/technicien De Maintenance (h/f/x)</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>Fortrea</td><td>Start Up Maintenance Specialist - Fsp</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>Eurofeu - SAcuritA Incendie</td><td>Technicien De Maintenance Extincteurs H/f</td><td>Saint-Blaise-Du-Buis +2</td><td>2026-12-06</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Électromécanicien Confirmé Nice H∕f</td><td>Nice</td><td>2026-12-06</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien Maintenance (h/f)</td><td>Mitry</td><td>2026-12-06</td></tr>
+<tr><td>Intermarche</td><td>Technicien Méthodes Maintenance (h/f)</td><td>Charmes</td><td>2026-12-06</td></tr>
+<tr><td>Keysight Technologies</td><td>Field Service Engineer</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>Evok Collection</td><td>Technicien(ne) Polyvalent (h/f)</td><td>Gassin</td><td>2026-12-06</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Agent Qualifié De Maintenance Industrielle F/h</td><td>VéNestanville</td><td>2026-12-06</td></tr>
+<tr><td>Abbott Diabetes Care</td><td>Field Service Engineer- Molecular Division- Paris H/f</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>Ball</td><td>Technicien De Maintenance - (h/f) Posté</td><td>Bierne</td><td>2026-12-06</td></tr>
+<tr><td>Grand Frais</td><td>Vendeur h/f</td><td>Nice</td><td>2026-12-06</td></tr>
+<tr><td>GroupE MONDIAL TISSUS - GMT SaS</td><td>Vendeur.euse Bourg En Bresse</td><td>Lyon</td><td>2026-12-06</td></tr>
+<tr><td>Skechers U.S.A.</td><td>Conseiller De Vente H/f</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>Skechers U.S.A.</td><td>Sales Associate</td><td>Paris</td><td>2026-12-06</td></tr>
+<tr><td>SKECHERS USA Inc</td><td>Conseiller De Vente H/f</td><td>Lyon</td><td>2026-12-06</td></tr>
+<tr><td>H&M</td><td>Conseiller(ère) De Vente - 8h Cdi H/f/x</td><td>Bordeaux</td><td>2026-12-06</td></tr>
+<tr><td>Chubb Corp</td><td>Assistant.e Administratif.ve / Assistant.e Installation - Bordeaux Ou Toulouse</td><td>Bordeaux</td><td>2026-12-06</td></tr>
+<tr><td>HARTMANN</td><td>Liepvre Coordinateur Approvisionnement Et Magasin Technique (hf) 68 68660</td><td>LièPvre</td><td>2026-12-06</td></tr>
 </table>
