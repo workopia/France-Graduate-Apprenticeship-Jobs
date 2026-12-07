@@ -11912,4 +11912,14 @@
 <tr><td>H&M</td><td>Conseiller(ère) De Vente - 8h Cdi H/f/x</td><td>Bordeaux</td><td>2026-12-06</td></tr>
 <tr><td>Chubb Corp</td><td>Assistant.e Administratif.ve / Assistant.e Installation - Bordeaux Ou Toulouse</td><td>Bordeaux</td><td>2026-12-06</td></tr>
 <tr><td>HARTMANN</td><td>Liepvre Coordinateur Approvisionnement Et Magasin Technique (hf) 68 68660</td><td>LièPvre</td><td>2026-12-06</td></tr>
+<tr><td>NatWest Group</td><td>Natwest Markets - Private Financing Sales Paris Internship</td><td>Paris</td><td>2026-12-07</td></tr>
+<tr><td>Airbus Helicopters SAS</td><td>Stage 2027 - Outil De Conception Préalable Pour Drones Multi-architecture (avant-projet) (h/f)</td><td>Marseille Area</td><td>2026-12-07</td></tr>
+<tr><td>Shifttechnology</td><td>Data & Ai Engineer Intern (6 Months)</td><td>Paris</td><td>2026-12-07</td></tr>
+<tr><td>Sopra Steria</td><td>Stage De Fin D’étude – Ingénieur(e) Ia/ml – Prototypage D’un Modèle De Suivi De Clairance Aéronautiques</td><td>Le Plessis</td><td>2026-12-07</td></tr>
+<tr><td>Jobgether</td><td>Forward Deployed Engineer (ai & Digital Experience Platforms)</td><td>France</td><td>2026-12-07</td></tr>
+<tr><td>Sopra Steria</td><td>Business Analyst - Migration De Données - Lyon</td><td>Lyon</td><td>2026-12-07</td></tr>
+<tr><td>Suez Group</td><td>Electromécanicien H/F</td><td>Paris</td><td>2026-12-07</td></tr>
+<tr><td>KONE GmbH</td><td>Technicien Maintenance Portes Automatiques H/f</td><td>Paris</td><td>2026-12-07</td></tr>
+<tr><td>La Casa de las Carcasas</td><td>Vendeur (h/f) - Cdd 30h - Nantes</td><td>Nantes</td><td>2026-12-07</td></tr>
+<tr><td>Doctolib GmbH</td><td>Stage - Coordinateur Administratif & Opérations Événementielles (x/f/m) - Janvier 2027</td><td>Paris</td><td>2026-12-07</td></tr>
 </table>

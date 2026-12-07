@@ -1,7 +1,19 @@
 {
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "count": 884,
  "jobs": {
+  "5a840073e58a33661e7df65bcda1707f": {
+   "id": "5a840073e58a33661e7df65bcda1707f",
+   "company": "TotalEnergies",
+   "role": "Stagiaire Qualité",
+   "location": "France"
+  },
+  "618e5bffde536160c04f0969c1b019a5": {
+   "id": "618e5bffde536160c04f0969c1b019a5",
+   "company": "Reckitt",
+   "role": "Mkt Intern Ifcn",
+   "location": "Paris"
+  },
   "1b3b73d5b0c9a610de29ab21e0fa772e": {
    "id": "1b3b73d5b0c9a610de29ab21e0fa772e",
    "company": "ANINE BING",
@@ -469,18 +481,6 @@
    "company": "Thales Group",
    "role": "Stage - Communication Interne - F/h",
    "location": "Paris"
-  },
-  "55048fcc299191531e503a5173bb53a8": {
-   "id": "55048fcc299191531e503a5173bb53a8",
-   "company": "NatWest Group",
-   "role": "Natwest Markets - Private Financing Sales Paris Internship",
-   "location": "Paris"
-  },
-  "0b177b6ee80b159c33e3cc090b8bf2d7": {
-   "id": "0b177b6ee80b159c33e3cc090b8bf2d7",
-   "company": "Airbus Helicopters SAS",
-   "role": "Stage 2027 - Outil De Conception Préalable Pour Drones Multi-architecture (avant-projet) (h/f)",
-   "location": "Marseille Area"
   },
   "ffc840225e9a475a2cb95c343706e5c7": {
    "id": "ffc840225e9a475a2cb95c343706e5c7",
@@ -2168,12 +2168,6 @@
    "role": "Ia Engineer Intern (x/f/m) - Paris",
    "location": "Paris"
   },
-  "660752182ce7608cea45d77ef4d9a124": {
-   "id": "660752182ce7608cea45d77ef4d9a124",
-   "company": "Shifttechnology",
-   "role": "Data & Ai Engineer Intern (6 Months)",
-   "location": "Paris"
-  },
   "fb30a177cc82c94f2837c826a4c410b9": {
    "id": "fb30a177cc82c94f2837c826a4c410b9",
    "company": "Mirakl",
@@ -2341,6 +2335,18 @@
    "company": "NIQ",
    "role": "Niq Early Career Program: Stage – Assistant Analyste Market Data - Livre F/h",
    "location": "Paris"
+  },
+  "6dc8d70ba51b9e1b26bc3dce5c8d4967": {
+   "id": "6dc8d70ba51b9e1b26bc3dce5c8d4967",
+   "company": "Atos",
+   "role": "Conception Et Développement D'un Agent Ia Autonome D'exploitation - Stage - F/h",
+   "location": "Villeurbanne Cedex"
+  },
+  "7b719b2a9995e24185b40b0ff18bb68f": {
+   "id": "7b719b2a9995e24185b40b0ff18bb68f",
+   "company": "Atos",
+   "role": "Ingénieur Ia & Devsecops - Stage - F/h",
+   "location": "Strasbourg +1"
   },
   "4927448ecf8829d34086812db5d109eb": {
    "id": "4927448ecf8829d34086812db5d109eb",
@@ -2810,17 +2816,11 @@
    "role": "Stage De Fin D’étude – Ingénieur(e) Ia/ml – Exploration Et Prototypage De Solutions De Machine Learning",
    "location": "Le Plessis"
   },
-  "0016a56d4a6f1e3afbea2fb698737953": {
-   "id": "0016a56d4a6f1e3afbea2fb698737953",
-   "company": "Sopra Steria",
-   "role": "Stage De Fin D’étude – Ingénieur(e) Ia/ml – Prototypage D’un Modèle De Suivi De Clairance Aéronautiques",
-   "location": "Le Plessis"
-  },
-  "afb0662d12d7110d0eeab66d4ec70f6a": {
-   "id": "afb0662d12d7110d0eeab66d4ec70f6a",
-   "company": "Jobgether",
-   "role": "Forward Deployed Engineer (ai & Digital Experience Platforms)",
-   "location": "France"
+  "29d3f4af8e67bc9177cc95f5d9bed5ba": {
+   "id": "29d3f4af8e67bc9177cc95f5d9bed5ba",
+   "company": "Accenture",
+   "role": "Consultant Stagiaire Pki Et Post-quantum Cryptographie",
+   "location": "Paris"
   },
   "1ec04a7512768b7b20f3448b6810dd89": {
    "id": "1ec04a7512768b7b20f3448b6810dd89",
@@ -3235,6 +3235,12 @@
    "company": "IBM",
    "role": "Apprenti(e) Consultant - Transformation des Systèmes d'Information - Finance - Supply Chain - IBM France - H/F",
    "location": "Paris"
+  },
+  "72a9f678151ced6b625de17bc9fce070": {
+   "id": "72a9f678151ced6b625de17bc9fce070",
+   "company": "Atos",
+   "role": "Analyste Fonctionnel H/f",
+   "location": "Olivet +1"
   },
   "e15c77a0fb2a79611b5e9df13243562f": {
    "id": "e15c77a0fb2a79611b5e9df13243562f",
@@ -3710,12 +3716,6 @@
    "role": "Stage - Business Analyst Cmi F/h - Rueil Malmaison (92)",
    "location": "Paris"
   },
-  "3bcdd3a34eadc23fb19097dc9de51973": {
-   "id": "3bcdd3a34eadc23fb19097dc9de51973",
-   "company": "Sopra Steria",
-   "role": "Business Analyst - Migration De Données - Lyon",
-   "location": "Lyon"
-  },
   "d65588769aa269a57220bcb85ab7af53": {
    "id": "d65588769aa269a57220bcb85ab7af53",
    "company": "Eurofins Scientific",
@@ -3866,6 +3866,12 @@
    "role": "Stage - Attaché(e) De Recherche Clinique (arc) - Affaires Cliniques Dispositifs Médicaux H/f",
    "location": "Paris"
   },
+  "b15c3c85d572da7ca9e551b0c23f889d": {
+   "id": "b15c3c85d572da7ca9e551b0c23f889d",
+   "company": "Nordex SE",
+   "role": "Technicien De Maintenance Préventive Itinérant",
+   "location": "Ardennes"
+  },
   "41d0adf6f326b69a2dd49311a2db80b8": {
    "id": "41d0adf6f326b69a2dd49311a2db80b8",
    "company": "Keolis",
@@ -3967,6 +3973,12 @@
    "company": "Chubb Corp",
    "role": "Technicien De Maintenance Ssi H/f - Secteur Marseille",
    "location": "Aix En Provence +1"
+  },
+  "e500020fc215e9f328697e3ce4f3b68a": {
+   "id": "e500020fc215e9f328697e3ce4f3b68a",
+   "company": "Suez Group",
+   "role": "Electromécanicien H/F",
+   "location": "Saint Leonard"
   },
   "f713fded9a7d235b7abc8f1e8c54170d": {
    "id": "f713fded9a7d235b7abc8f1e8c54170d",
@@ -4178,12 +4190,6 @@
    "role": "Cdi - Technicien De Maintenance F/h En Journée",
    "location": "Rousset"
   },
-  "81686cc34463079d25bf00e435836ca5": {
-   "id": "81686cc34463079d25bf00e435836ca5",
-   "company": "Suez Group",
-   "role": "Electromécanicien H/F",
-   "location": "Paris"
-  },
   "a67674cf7349c69da0c2f88450916c74": {
    "id": "a67674cf7349c69da0c2f88450916c74",
    "company": "Lactalis Group",
@@ -4340,11 +4346,11 @@
    "role": "Technicien Maintenance Ascenseurs H/f Au Sud De Seine-et-marne (77)",
    "location": "Paris"
   },
-  "6723b332d6bd55b27e4dd72c8e224fd7": {
-   "id": "6723b332d6bd55b27e4dd72c8e224fd7",
-   "company": "KONE GmbH",
-   "role": "Technicien Maintenance Portes Automatiques H/f",
-   "location": "Paris"
+  "22168286b9c3eca089c9ade7c49a560e": {
+   "id": "22168286b9c3eca089c9ade7c49a560e",
+   "company": "Columbia Sportswear Company",
+   "role": "Vendeur",
+   "location": "Lyon"
   },
   "a9ca0ac867badbf8bfaee4dd0cbd905b": {
    "id": "a9ca0ac867badbf8bfaee4dd0cbd905b",
@@ -4820,11 +4826,11 @@
    "role": "Apm Monaco -conseiller/ère De Vente (h/f) - Cdi Temps-plein - Le Marais",
    "location": "Paris"
   },
-  "02b37bfffddf5fa7202874e0742ecba9": {
-   "id": "02b37bfffddf5fa7202874e0742ecba9",
-   "company": "La Casa de las Carcasas",
-   "role": "Vendeur (h/f) - Cdd 30h - Nantes",
-   "location": "Nantes"
+  "e1dba6430be25e51a8c92e1dd712ce95": {
+   "id": "e1dba6430be25e51a8c92e1dd712ce95",
+   "company": "BOUYGUES CONSTRUCTION IT SNC",
+   "role": "Conducteur / Conductrice Travaux Corps D'état Techniques À Courbevoie Projet Tour Exaltis",
+   "location": "Paris"
   },
   "67507cd10ec86ede2a6adaf918452b9b": {
    "id": "67507cd10ec86ede2a6adaf918452b9b",
@@ -5298,12 +5304,6 @@
    "id": "8c9bac79f970732fe4da37acac6d8d11",
    "company": "Vaillant",
    "role": "Coordinateur Des Offres Commerciales H/f",
-   "location": "Paris"
-  },
-  "6529ef41b4b07637cad84d485abec674": {
-   "id": "6529ef41b4b07637cad84d485abec674",
-   "company": "Doctolib GmbH",
-   "role": "Stage - Coordinateur Administratif & Opérations Événementielles (x/f/m) - Janvier 2027",
    "location": "Paris"
   }
  }
