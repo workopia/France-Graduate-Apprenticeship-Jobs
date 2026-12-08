@@ -11922,4 +11922,21 @@
 <tr><td>KONE GmbH</td><td>Technicien Maintenance Portes Automatiques H/f</td><td>Paris</td><td>2026-12-07</td></tr>
 <tr><td>La Casa de las Carcasas</td><td>Vendeur (h/f) - Cdd 30h - Nantes</td><td>Nantes</td><td>2026-12-07</td></tr>
 <tr><td>Doctolib GmbH</td><td>Stage - Coordinateur Administratif & Opérations Événementielles (x/f/m) - Janvier 2027</td><td>Paris</td><td>2026-12-07</td></tr>
+<tr><td>Intermarche</td><td>Stage - Chargé D'etudes Qualité H/f</td><td>Vert</td><td>2026-12-08</td></tr>
+<tr><td>Danone</td><td>Internship – It &amp; Data Program Management – January 2027 - M/f</td><td>Rueil-Malmaison +1</td><td>2026-12-08</td></tr>
+<tr><td>Danone</td><td>Internship – Sustainable Finance Nature Controller - January 2027 - (m/f)</td><td>Paris</td><td>2026-12-08</td></tr>
+<tr><td>Thales Group</td><td>Stage - Communication Interne - F/h</td><td>Paris</td><td>2026-12-08</td></tr>
+<tr><td>Sopra Steria</td><td>Stage Ingénieur(e) R&d - Développement D'un Moteur D'exécution Distribué En Python Et Rust - Spatial - Toulouse</td><td>Toulouse</td><td>2026-12-08</td></tr>
+<tr><td>Airbus Operations SAS</td><td>Software Specialist – Methods And Tools</td><td>Toulouse</td><td>2026-12-08</td></tr>
+<tr><td>Sopra Steria</td><td>Stage De Fin D’étude – Ingénieur(e) Ia/ml – Exploration Et Prototypage De Solutions De Machine Learning</td><td>Le Plessis</td><td>2026-12-08</td></tr>
+<tr><td>Heineken International BV</td><td>Stage - Business Analyst Cmi F/h - Rueil Malmaison (92)</td><td>Paris</td><td>2026-12-08</td></tr>
+<tr><td>KONE GmbH</td><td>Technicien Maintenance Portes Automatiques H/f À Martigues (13)</td><td>Marseille</td><td>2026-12-08</td></tr>
+<tr><td>KONE GmbH</td><td>Technicien Maintenance Ascenseurs H/f Au Sud De Seine-et-marne (77)</td><td>Paris</td><td>2026-12-08</td></tr>
+<tr><td>Grand Frais</td><td>Vendeur h/f</td><td>Paris</td><td>2026-12-08</td></tr>
+<tr><td>Skechers U.S.A.</td><td>Sales Associate</td><td>Lyon</td><td>2026-12-08</td></tr>
+<tr><td>Boulanger</td><td>Vendeur Conseil - Cdd Temps Partiel H/f</td><td>Toulouse</td><td>2026-12-08</td></tr>
+<tr><td>Skechers</td><td>Sales Associate</td><td>Paris</td><td>2026-12-08</td></tr>
+<tr><td>RecTech Media</td><td>Private Equity Investment Event Volunteer</td><td>Paris</td><td>2026-12-08</td></tr>
+<tr><td>RecTech Media</td><td>Private Equity Industry Event Volunteer</td><td>Paris</td><td>2026-12-08</td></tr>
+<tr><td>Vaillant</td><td>Coordinateur Des Offres Commerciales H/f</td><td>Paris</td><td>2026-12-08</td></tr>
 </table>
