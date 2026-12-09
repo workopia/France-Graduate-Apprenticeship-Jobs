@@ -11939,4 +11939,62 @@
 <tr><td>RecTech Media</td><td>Private Equity Investment Event Volunteer</td><td>Paris</td><td>2026-12-08</td></tr>
 <tr><td>RecTech Media</td><td>Private Equity Industry Event Volunteer</td><td>Paris</td><td>2026-12-08</td></tr>
 <tr><td>Vaillant</td><td>Coordinateur Des Offres Commerciales H/f</td><td>Paris</td><td>2026-12-08</td></tr>
+<tr><td>BASF</td><td>Stagiaire Qhse (h/f)</td><td>Clermont De L Oise +1</td><td>2026-12-09</td></tr>
+<tr><td>Danone</td><td>Internship - Packaging Compliance Intern - March/april 2027 - (h/f)</td><td>Gif-Sur-Yvette +1</td><td>2026-12-09</td></tr>
+<tr><td>Technip Energies</td><td>Internship - Development Of Digital Tools For Safety And Industrial Environmental Engineering – F/m</td><td>Lyon</td><td>2026-12-09</td></tr>
+<tr><td>OTB S.p.A</td><td>Assistant Showroom Presse Intern</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Reckitt</td><td>Customer Service Intern</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Reckitt</td><td>Nps Intern</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Reckitt</td><td>Mkt Intern Gaviscon Fr Bnl</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Reckitt</td><td>Mkt Intern Veet Fr Bnl</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>EDF Trading</td><td>Short-term Analyst Intern</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>EDF Trading</td><td>Battery Optimisation Analysis Intern</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>dacia</td><td>Cs27 Bac+5 - Stage Développement D'outils D'analyse Acoustique (h/f)</td><td>Lardy</td><td>2026-12-09</td></tr>
+<tr><td>Charles River Associates</td><td>Intern (european Competition Practice)</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Sanofi UK</td><td>Stage 6 Mois Assurance Qualité Opérationnelle Conditionnement</td><td>Val</td><td>2026-12-09</td></tr>
+<tr><td>Sia Partners</td><td>Final Year Internship - Marketing Data Scientist</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>SAP SE</td><td>Internship – Research Intern & Machine Learning Scientist</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Electra</td><td>Construction &amp; Rollout Intern</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Keolis</td><td>Mécanicien En Alternance F/h</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Sia Partners</td><td>Stage De Fin D'études - Cybersecurity Software Engineer</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Thales Group</td><td>Stage - Ingénieur Logiciel/ia F/h</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Thales Group</td><td>Stage - Ingénieur Logiciel / Ia Dette Technique F/h</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Sedgwick</td><td>Expert</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Safran</td><td>Stage - Data Analyst (h/f)</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Talan</td><td>Business Analyst Trade Finance - H/f</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Talan</td><td>Business Analyst Risque De Marché - H/f</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>dacia</td><td>Cs27 - Bac+4/5 - Business Analyst (h/f)</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>AXA UK</td><td>Business Analyst Courtage (f/h) - Stage</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>KONE France</td><td>Technicien De Maintenance Ascenseurs H/f</td><td>Nantes</td><td>2026-12-09</td></tr>
+<tr><td>KONE GmbH</td><td>Technicien Maintenance Escaliers Mécaniques H/f Dans La Région Île-de-france</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>KONE GmbH</td><td>Technicien Maintenance Ascenseurs H/f À Paris</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Nordex SE</td><td>Technicien De Maintenance Préventive Itinérant, Créhange, Moselle (57)</td><td>CréHange</td><td>2026-12-09</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien De Maintenance H/f</td><td>BéGard</td><td>2026-12-09</td></tr>
+<tr><td>Westinghouse Electric Company LLC</td><td>Technicien De Maintenance Ocv / Rs</td><td>Orsay +1</td><td>2026-12-09</td></tr>
+<tr><td>Westinghouse Electric Company LLC</td><td>Technicien De Maintenance</td><td>Orsay +1</td><td>2026-12-09</td></tr>
+<tr><td>Sopra Steria</td><td>Support Technique Aéronautique (f/h)</td><td>Toulouse</td><td>2026-12-09</td></tr>
+<tr><td>Nemera</td><td>Magasinier Maintenance F/h/x</td><td>Lyon</td><td>2026-12-09</td></tr>
+<tr><td>Galeries Lafayette</td><td>Technicien Polyvalent Multi Technique F/h</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Technicien De Maintenance (f/h/x)</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Agent/technicien De Maintenance (h/f/x)</td><td>Paris +1</td><td>2026-12-09</td></tr>
+<tr><td>Sysco - Food service, distributors &wholesalers</td><td>Technicien(ne) De Maintenance</td><td>Lag Offranville</td><td>2026-12-09</td></tr>
+<tr><td>Saica Pack</td><td>Technicien De Maintenance</td><td>VéNizel</td><td>2026-12-09</td></tr>
+<tr><td>Skechers</td><td>Sales Associate</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Skechers U.S.A.</td><td>Sales Associate</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>fresh.</td><td>Vendeur h/f</td><td>Annecy</td><td>2026-12-09</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate</td><td>Annecy</td><td>2026-12-09</td></tr>
+<tr><td>H&M</td><td>Conseiller(ère) De Vente - 25h Cdi H/f/x</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>H&M</td><td>Conseiller(ère) De Vente - 16h Cdi H/f/x</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Throwbackpacks</td><td>Conseiller.ère De Vente - Calvin Klein Underwear - Cagnes-sur-mer - Cdd 35h</td><td>Nice</td><td>2026-12-09</td></tr>
+<tr><td>Breitling SA</td><td>Sales Associate</td><td>Toulouse</td><td>2026-12-09</td></tr>
+<tr><td>APM.MC Australia</td><td>Apm Monaco -conseiller/ère De Vente (h/f) - Cdi Temps-plein - Le Marais</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>VIE-INDIA</td><td>Airbus Atlantic - Coordinateur D'activité Logistique (all Gender)</td><td>Toulouse</td><td>2026-12-09</td></tr>
+<tr><td>Airi Quideer</td><td>Stage - Communication & Community Animation Coordinator H/f</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Intermarche</td><td>Itm Lai Montsoult – Coordinateur Logistique St Mard H/f</td><td>Saint Mard</td><td>2026-12-09</td></tr>
+<tr><td>Evreux</td><td>Assistant Administratif Et Technique</td><td>Mantes La Jolie</td><td>2026-12-09</td></tr>
+<tr><td>Chanel</td><td>Cdd - Coordinateur Allocation - Parfums Beauté - Février 2027 - H/f/x</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>United Media</td><td>Private Equity Investor Event Volunteer</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>United Media</td><td>Private Equity Investment Event Volunteer</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>United Media</td><td>Private Equity Industry Event Volunteer</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>RecTech Media</td><td>Private Equity Investor Event Volunteer</td><td>Paris</td><td>2026-12-09</td></tr>
 </table>
