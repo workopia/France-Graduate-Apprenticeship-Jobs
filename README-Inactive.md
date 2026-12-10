@@ -11997,4 +11997,49 @@
 <tr><td>United Media</td><td>Private Equity Investment Event Volunteer</td><td>Paris</td><td>2026-12-09</td></tr>
 <tr><td>United Media</td><td>Private Equity Industry Event Volunteer</td><td>Paris</td><td>2026-12-09</td></tr>
 <tr><td>RecTech Media</td><td>Private Equity Investor Event Volunteer</td><td>Paris</td><td>2026-12-09</td></tr>
+<tr><td>Cadence Design Systems</td><td>Ai Transformation Associate Intern For Marketing</td><td>Cesson Sevigne 01 +1</td><td>2026-12-10</td></tr>
+<tr><td>Danone</td><td>Internship - Packaging First Diet - March/april 2027 - (h/f)</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Medtronic</td><td>Intern: Graduate( Non-tech)</td><td>Lyon</td><td>2026-12-10</td></tr>
+<tr><td>dacia</td><td>Cs27 Bac+5 - Ia & Transformation Des Métiers Product & Ux Strategy (h/f)</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Medtronic Diabetes</td><td>Intern: Graduate( Non-tech)</td><td>Lyon</td><td>2026-12-10</td></tr>
+<tr><td>Lazard</td><td>July/september 2027 - Investment Banking Intern - Real Estate Team - Paris</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Apple</td><td>Internship - Machine Learning Research</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Electra</td><td>Buyer Intern</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Seppic Inc</td><td>Internship - Group Strategic Business Analysis Data & Ai M/f</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Louis Dreyfus Company (LDC)</td><td>Organisational Change Intern</td><td>Lyon</td><td>2026-12-10</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Apprenti Réservation F/h/x</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Keolis</td><td>Apprenti Mécanicien Bus F/h</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>dacia</td><td>Cs27 Bac+4 - Ingénieur Informatique (h/f)</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Thales Group</td><td>Ingénieur Cyberdéfense - Logiciel F/h</td><td>Rennes Laurent</td><td>2026-12-10</td></tr>
+<tr><td>Jobgether</td><td>Backend Engineer, Solving</td><td>France</td><td>2026-12-10</td></tr>
+<tr><td>Mistral AI</td><td>Software Engineer (golang), Managed K8s</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Mistral AI</td><td>Software Engineer (golang), Serverless Containers</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Orange</td><td>Stage Ingénieur – Ia Générative, Automatisation & Écosystème Agentique H/f</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Thales Group</td><td>Stage - Ingénieur Logiciel/ia Harnais Argentique De Confiance F/h</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Sopra Steria</td><td>Stage - Business Analyst - Services Publics - Ile-de-france</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Sopra Steria</td><td>Stage Business Analyst - Maintenance - Aéroline - Ile-de-france</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Sopra Steria</td><td>Stage - Business Analyst - Agile - Transport - Île-de-france</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Forvis Mazars UK</td><td>Stage De Fin D’études Ou Césure (6 Mois) – Analyste Corporate Finance M&a - Début 2027 - H/f</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Technicien De Maintenance (f/h/x)</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Otis</td><td>Technicien De Maintenance (h/f)</td><td>Rennes</td><td>2026-12-10</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Électromécanicien H/f</td><td>Moulins-LèS-Metz</td><td>2026-12-10</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien Maintenance - Spécialisé En Assainissement (h/f)</td><td>Mitry</td><td>2026-12-10</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien Méthodes</td><td>Blayais</td><td>2026-12-10</td></tr>
+<tr><td>Groupe Berto</td><td>Mécanicien Itinérant Élévation Et Tp - Carriescopic - H/f</td><td>Bourg-De-PéAge +1</td><td>2026-12-10</td></tr>
+<tr><td>Heineken International BV</td><td>Technicien De Maintenance Sav Itinérant H/f En Alternance - Strasbourg (67)</td><td>Strasbourg +1</td><td>2026-12-10</td></tr>
+<tr><td>lactalisexperience</td><td>Technicien De Maintenance (h/f) Orbec (14) Cdd</td><td>Orbec</td><td>2026-12-10</td></tr>
+<tr><td>Murfy</td><td>Techncien·ne Installateur Chauffage - Ile-de-france - Permis B Obligatoire</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Eiffage</td><td>Technicien De Maintenance Chaufferie Industrielle & Vapeur (f/h)</td><td>Bordeaux</td><td>2026-12-10</td></tr>
+<tr><td>Eiffage</td><td>Technicien De Maintenance Cvc F/h</td><td>Rodez</td><td>2026-12-10</td></tr>
+<tr><td>KONE GmbH</td><td>Technicien Maintenance Ascenseurs H/f À Noisy-le-sec (93)</td><td>Noisy Le Sec +1</td><td>2026-12-10</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Biofrais</td><td>Vendeur h/f</td><td>Annecy</td><td>2026-12-10</td></tr>
+<tr><td>H&M</td><td>Vendeurs (f/h) - Cdd 35h - La Defense</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>External Career Site PROSOL</td><td>Vendeur Frais Et Caisse H/f</td><td>Nice</td><td>2026-12-10</td></tr>
+<tr><td>Maisons du Monde</td><td>Conseiller(e) De Vente</td><td>Annecy</td><td>2026-12-10</td></tr>
+<tr><td>H&M</td><td>Vendeurs (f/h) - Cdi 35h/cdd 35h - La Defense</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Kiabi</td><td>Job Etudiant - Conseiller(e) De Vente Kiabi Beynost</td><td>Lyon</td><td>2026-12-10</td></tr>
+<tr><td>HSBC</td><td>Stage Assistant(e) Sale desk Derivatives Clearing Services (DCS) (f/m/d)</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Daikin Europe NV</td><td>Executive Assistant</td><td>Paris</td><td>2026-12-10</td></tr>
+<tr><td>Rockwool AS</td><td>Coordinateur Flux Logistique (h/f)</td><td>Saint ÉLoy</td><td>2026-12-10</td></tr>
 </table>
