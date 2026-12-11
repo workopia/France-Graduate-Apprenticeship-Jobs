@@ -12042,4 +12042,51 @@
 <tr><td>HSBC</td><td>Stage Assistant(e) Sale desk Derivatives Clearing Services (DCS) (f/m/d)</td><td>Paris</td><td>2026-12-10</td></tr>
 <tr><td>Daikin Europe NV</td><td>Executive Assistant</td><td>Paris</td><td>2026-12-10</td></tr>
 <tr><td>Rockwool AS</td><td>Coordinateur Flux Logistique (h/f)</td><td>Saint ÉLoy</td><td>2026-12-10</td></tr>
+<tr><td>AKQA</td><td>Product Manager Intern</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>EssenceMediacom Holdings Limited</td><td>Stage Consultant Média F/h</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>Schneider Electric</td><td>Stage – Marketing Et Développement De L'offre De Formation – F/h.</td><td>France</td><td>2026-12-11</td></tr>
+<tr><td>Aircall</td><td>Sales Intern - Dach Market (6 Months)</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>SAP SE</td><td>Internship – Ai Automation Developer F/m</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>Electra</td><td>Energy Scientist Intern</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>Pirelli Sistemi Informativi S.r.l</td><td>Internship Commerce & Trade Marketing (france)</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>THALES</td><td>Stage – Ingénieur Optimisation De Performances Radar Multifonctions – F/h</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>Thales Group</td><td>Ingénieur Logiciel Red Team F/h</td><td>Rennes Laurent</td><td>2026-12-11</td></tr>
+<tr><td>AXA UK</td><td>Stage – Data Scientist F/h</td><td>Suresnes +1</td><td>2026-12-11</td></tr>
+<tr><td>AXA UK</td><td>Stage – Data Scientist - Youdrive F/h</td><td>Suresnes +1</td><td>2026-12-11</td></tr>
+<tr><td>Orange</td><td>Stage - Ingénieur Cloud Avec Uses Case D'ia Agentique F/h</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>Forvis Mazars UK</td><td>Stagiaire De Fin D'étude Consultant(e) Transformation De La Fonction Finance - Paris - Janvier 2027 (h/f)</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>Forvis Mazars UK</td><td>Auditeur Financier Junior - Lille - Septembre 2027 (h/f)</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>HSBC</td><td>Stage en Leverage & Acquisition Finance (LAF) / Financements LBO et Corporate (f/m/d)</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>Citi</td><td>Banking, Commercial Banking, Full Time Analyst, Paris - France 2027</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>Etam</td><td>Assistant.e Merchandising &amp; Business Analyst International - Stage Janvier 2027</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>Otis</td><td>Technicien De Maintenance (h/f)</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien(ne) D'exploitation Et Maintenance Expérimenté(e) Dansl E Traitement D’eau - Rennes (35)</td><td>Domagné</td><td>2026-12-11</td></tr>
+<tr><td>Eiffage</td><td>Opérateur Maintenance Voie - Cdi F/h</td><td>Saint +1</td><td>2026-12-11</td></tr>
+<tr><td>Getinge</td><td>Electrotechnicien (h/f)</td><td>VendôMe +1</td><td>2026-12-11</td></tr>
+<tr><td>Intermarche</td><td>Technicien De Maintenance H/f (matin/après-midi)</td><td>Cornillé</td><td>2026-12-11</td></tr>
+<tr><td>STMicroelectronics</td><td>Cdi - Technicien De Maintenance F/h En Journée</td><td>Rousset</td><td>2026-12-11</td></tr>
+<tr><td>Lactalis Group</td><td>Technicien De Maintenance (h/f) Orbec (14) Cdd</td><td>Orbec +3</td><td>2026-12-11</td></tr>
+<tr><td>Astreya</td><td>Field Services Technician I</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>Biofrais</td><td>Vendeur h/f</td><td>Annecy</td><td>2026-12-11</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>External Career Site PROSOL</td><td>Vendeur h/f</td><td>Bordeaux</td><td>2026-12-11</td></tr>
+<tr><td>IKEA</td><td>Vendeur F/h - Cdi - Temps Partiel</td><td>Nice</td><td>2026-12-11</td></tr>
+<tr><td>Mango</td><td>Vendeur/euse Polyvalent/e // Cdi 35h</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>Mon-Marché.fr</td><td>Vendeur h/f</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>Throwbackpacks</td><td>Conseiller.ère De Vente - Calvin Klein Underwear - Cagnes-sur-mer - Cdd 21h</td><td>Nice</td><td>2026-12-11</td></tr>
+<tr><td>Galeries Lafayette</td><td>Louis Pion Conseiller De Vente - Cdd 21h Gl Lyon Part Dieu F/h</td><td>Lyon</td><td>2026-12-11</td></tr>
+<tr><td>Free People (URBN)</td><td>Urban Outfitters Sales Associate / Conseiller De Vente - Lille, Fr</td><td>Lille</td><td>2026-12-11</td></tr>
+<tr><td>Capri</td><td>Seasonal Sales Associate 28h Novembre/janv</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>United Media</td><td>Corporate Finance Event Volunteer</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>United Media</td><td>Private Equity Investor Relations Event Volunteer</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>United Media</td><td>Corporate Finance Conference Volunteer</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>United Media</td><td>Management Consulting Event Volunteer</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>United Media</td><td>Event Coordinator Volunteer</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>RecTech Media</td><td>Private Equity Investor Relations Event Volunteer</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>Private Equity Insights</td><td>Management Consulting Event Volunteer</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>RecTech Media</td><td>Event Coordinator Volunteer</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>LegalPlace</td><td>Stage - Juriste Formalités</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>Eiffage</td><td>Stage Coordinateur Bim F/h</td><td>Paris</td><td>2026-12-11</td></tr>
+<tr><td>Expeditors International of Washington</td><td>Stage - Agent De Transit Maritime Export / Import - H/f - Le Havre</td><td>Le Havre +1</td><td>2026-12-11</td></tr>
+<tr><td>Evreux</td><td>Assistant Administratif Et Comptable (50%)</td><td>Mantes La Jolie</td><td>2026-12-11</td></tr>
 </table>
