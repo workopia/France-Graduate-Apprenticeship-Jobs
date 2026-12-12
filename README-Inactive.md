@@ -12089,4 +12089,48 @@
 <tr><td>Eiffage</td><td>Stage Coordinateur Bim F/h</td><td>Paris</td><td>2026-12-11</td></tr>
 <tr><td>Expeditors International of Washington</td><td>Stage - Agent De Transit Maritime Export / Import - H/f - Le Havre</td><td>Le Havre +1</td><td>2026-12-11</td></tr>
 <tr><td>Evreux</td><td>Assistant Administratif Et Comptable (50%)</td><td>Mantes La Jolie</td><td>2026-12-11</td></tr>
+<tr><td>NatWest Group</td><td>Natwest Markets - Fixed Income Sales Paris Internship</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Canada Goose</td><td>Knitwear Design Intern</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Pernod Ricard</td><td>Social Listening & Search Intelligence Intern February/march 2027</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Technip Energies</td><td>Internship – Automation Of Piping Support Drawings – F/m</td><td>Lyon</td><td>2026-12-12</td></tr>
+<tr><td>Boston Consulting Group</td><td>International Campus Recruiting & Events Intern</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Sanofi UK</td><td>Stage 6 Mois Juriste Protection Des Données Personnelles</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Eurofins Scientific</td><td>Stagiaire En Expérimentation Ou Production Semences H/f Stage De 3 À 6 Mois / Garlin (64)</td><td>Garlin</td><td>2026-12-12</td></tr>
+<tr><td>Accor</td><td>Corporate Finance Intern</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Sopra Steria</td><td>Stage - Ingénieur(e) Développement D’applications Pour La Surveillance De L’espace - Spatial - Toulouse</td><td>Toulouse</td><td>2026-12-12</td></tr>
+<tr><td>THALES</td><td>Stage – Améliorations D’un Outil Logiciel Majeur Pour Les Tests Systèmes – F/h</td><td>Mantes La Jolie</td><td>2026-12-12</td></tr>
+<tr><td>THALES</td><td>Ingénieur Software Systèmes Distribués (f/h)</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Qube Research And Technology</td><td>Software Engineer – Site Reliability Engineering</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Doctolib GmbH</td><td>Ia Engineer Intern (x/f/m) - Paris</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Aubert & Duval</td><td>Alternant Développement Ia & Data Scientist</td><td>France</td><td>2026-12-12</td></tr>
+<tr><td>NIQ</td><td>Niq Early Career Program: Stage – Assistant Analyste Market Data - Livre F/h</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>dacia</td><td>Cs27 - Stage - Bac+4/5 - Data Scientist - H/f</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Valeo Service</td><td>Stage – Ingénieur Deep Learning & Vision 3d (f/h)</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>SOGECLAIR</td><td>Stage Développement C++ & Intelligence Artificielle Générative</td><td>Toulouse +1</td><td>2026-12-12</td></tr>
+<tr><td>STMicroelectronics</td><td>Cdi - Ingénieur Développement De Compilateurs Ia / Npu F/h</td><td>Grenoble +1</td><td>2026-12-12</td></tr>
+<tr><td>NIQ</td><td>Niq Early Career Program: Alternance – Consultant Analytique Programmes Collaboratifs (disponibilité Linéaire Osa, Datasharing) F/h</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Chanel</td><td>Cdd – Business Analyst – Division Horlogerie Joaillerie– Janvier 2027– H/f/x</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Egis in ANZ</td><td>Comptable Csp Trésorerie H/f</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>EssilorLuxottica SA</td><td>Stage - Attaché(e) De Recherche Clinique (arc) - Affaires Cliniques Dispositifs Médicaux H/f</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Otis</td><td>Technicien De Maintenance (h/f)</td><td>Caen</td><td>2026-12-12</td></tr>
+<tr><td>Westinghouse Electric Company LLC</td><td>Maintenance Technician</td><td>Orsay +1</td><td>2026-12-12</td></tr>
+<tr><td>Westinghouse Electric Company LLC</td><td>Technicien De Maintenance H/f</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Boulanger</td><td>Technicien(ne) Atelier – Réparation Petit Électroménager Cdi H/f</td><td>Rennes</td><td>2026-12-12</td></tr>
+<tr><td>Murfy</td><td>Technicien Réparation Électroménager Expérimenté - 75/92 En Scooter - F/h</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Galeries Lafayette</td><td>Technicien De Maintenance F/h</td><td>Nice</td><td>2026-12-12</td></tr>
+<tr><td>Eurofeu - SAcuritA Incendie</td><td>Technicien Dépanneur Multi-services Incendie H/f</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien Multitechnique H/f</td><td>HéSingue</td><td>2026-12-12</td></tr>
+<tr><td>VIE-INDIA</td><td>Snr 2027 - Stage Technicien De Maintenance (all Gender)</td><td>Nantes</td><td>2026-12-12</td></tr>
+<tr><td>Biofrais</td><td>Vendeur h/f</td><td>Annecy</td><td>2026-12-12</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate</td><td>Annecy</td><td>2026-12-12</td></tr>
+<tr><td>External Career Site PROSOL</td><td>Vendeur h/f</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>fresh.</td><td>Vendeur h/f</td><td>Annecy</td><td>2026-12-12</td></tr>
+<tr><td>H&M</td><td>Conseiller(ère) De Vente - 16h Cdi H/f/x</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Capri</td><td>Printemps Velizy 2 Sales Associate Accessories</td><td>Versailles +1</td><td>2026-12-12</td></tr>
+<tr><td>santecie</td><td>Assistant(e) Administratif(ve)</td><td>Dovrvin</td><td>2026-12-12</td></tr>
+<tr><td>Hermès</td><td>Stage - Assistant Chargé De Projets - Direction Artistique (h/f)</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Fever</td><td>Event Operations Coordinator</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Thales Group</td><td>Coordinateur De Flux - Six Fours (f/h)</td><td>Six-Fours +1</td><td>2026-12-12</td></tr>
+<tr><td>Suez Group</td><td>Assistante d'exploitation (H/F)</td><td>Isles-LèS-Meldeuses</td><td>2026-12-12</td></tr>
+<tr><td>Moncler</td><td>Intern Omnichannel Events and Client Experiences Assistant EMEA F/M</td><td>Paris</td><td>2026-12-12</td></tr>
 </table>
