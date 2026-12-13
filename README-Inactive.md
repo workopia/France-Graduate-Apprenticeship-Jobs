@@ -12133,4 +12133,30 @@
 <tr><td>Thales Group</td><td>Coordinateur De Flux - Six Fours (f/h)</td><td>Six-Fours +1</td><td>2026-12-12</td></tr>
 <tr><td>Suez Group</td><td>Assistante d'exploitation (H/F)</td><td>Isles-LèS-Meldeuses</td><td>2026-12-12</td></tr>
 <tr><td>Moncler</td><td>Intern Omnichannel Events and Client Experiences Assistant EMEA F/M</td><td>Paris</td><td>2026-12-12</td></tr>
+<tr><td>Centumtns</td><td>Stage Logiciel : Interfaçage De Microphones Mems Sur Stm32 H/f</td><td>Lyon</td><td>2026-12-13</td></tr>
+<tr><td>Airbus Defence & Space</td><td>Stage 2027 - Stage En Optimisation Mdao Pour Systèmes Complexes (h/f)</td><td>Toulouse Area</td><td>2026-12-13</td></tr>
+<tr><td>Seppic Inc</td><td>Stage - Déploiement Ia Et Migration Informatique H/f</td><td>Grenoble</td><td>2026-12-13</td></tr>
+<tr><td>Alter Domus</td><td>Fund Services Intern</td><td>Paris</td><td>2026-12-13</td></tr>
+<tr><td>Wheely</td><td>Operations Intern</td><td>Paris</td><td>2026-12-13</td></tr>
+<tr><td>Balenciaga</td><td>Balenciaga - Corporate Financial Controller Intern - Février 2027 (f/h)</td><td>Paris +1</td><td>2026-12-13</td></tr>
+<tr><td>Sanofi</td><td>Stage 6 Mois Marketing Digital</td><td>Paris</td><td>2026-12-13</td></tr>
+<tr><td>Keolis</td><td>Apprenti Ambulancier F/h</td><td>Nantes</td><td>2026-12-13</td></tr>
+<tr><td>THALES</td><td>Stage – Ingénieur Performance Et Modélisation Radar – F/h</td><td>Paris</td><td>2026-12-13</td></tr>
+<tr><td>Thales Group</td><td>Stage – Développeur Agents Ia – H/f</td><td>Paris</td><td>2026-12-13</td></tr>
+<tr><td>Lfb Usa</td><td>Stage - Data Scientist Support Industriel</td><td>Paris</td><td>2026-12-13</td></tr>
+<tr><td>Talan</td><td>Talan - Consultant Stagiaire – Conseil En Stratégie (h/f)</td><td>Paris</td><td>2026-12-13</td></tr>
+<tr><td>Air Liquide</td><td>Alternance - Siège Social Paris - Analyste Relations Investisseurs H/f</td><td>Paris</td><td>2026-12-13</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Alternance - Business Analytics (h/f)</td><td>Paris</td><td>2026-12-13</td></tr>
+<tr><td>Synechron</td><td>Business Analyst – Capital Market - Paris (f/h/x)</td><td>Paris</td><td>2026-12-13</td></tr>
+<tr><td>Otis</td><td>Technicien De Maintenance - Portes (h/f)</td><td>Marseille +1</td><td>2026-12-13</td></tr>
+<tr><td>Otis</td><td>Technicien De Maintenance (h/f)</td><td>Lille</td><td>2026-12-13</td></tr>
+<tr><td>Amazon</td><td>ID Install Tech, Infrastructure Delivery</td><td>Paris</td><td>2026-12-13</td></tr>
+<tr><td>Sopra Steria</td><td>Technicien/ne En Automatisme Et Maintenance Systèmes - Industrie - Gramat</td><td>Gramat</td><td>2026-12-13</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien Multitechnique Orienté Électricité Et Groupes Électrogènes H/f</td><td>Nantes +2</td><td>2026-12-13</td></tr>
+<tr><td>Otis</td><td>Technicien De Montage Bex (h/f)</td><td>Paris</td><td>2026-12-13</td></tr>
+<tr><td>Grand Frais</td><td>Vendeur h/f</td><td>Annecy</td><td>2026-12-13</td></tr>
+<tr><td>Maisons du Monde France</td><td>Conseiller(e) De Vente</td><td>Bordeaux</td><td>2026-12-13</td></tr>
+<tr><td>Safran</td><td>Stage - Sales Associate (h/f)</td><td>Paris</td><td>2026-12-13</td></tr>
+<tr><td>Kiabi</td><td>Cdi Etudiant 9h - Conseiller(e) De Vente Kiabi Villefranche Sur Saône</td><td>Lyon</td><td>2026-12-13</td></tr>
+<tr><td>Verisure S.A.</td><td>Assistant.e Administratif.ve Back Office - F/h/x</td><td>Paris</td><td>2026-12-13</td></tr>
 </table>
