@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-13",
- "count": 882,
+ "asOf": "2026-12-14",
+ "count": 878,
  "jobs": {
   "dfdc7674b26534cd7ee90d372dcff523": {
    "id": "dfdc7674b26534cd7ee90d372dcff523",
@@ -990,12 +990,6 @@
    "id": "8496af04bb5dffe9bf6f99cb2639fe85",
    "company": "Cushman & Wakefield",
    "role": "Eic Apprentissage Analyste (f/h)",
-   "location": "Paris"
-  },
-  "959c19581c43247765556dcf3b0b30e5": {
-   "id": "959c19581c43247765556dcf3b0b30e5",
-   "company": "Grifols",
-   "role": "Stage/apprentissage - Assistant Pharmacovigilance F/h",
    "location": "Paris"
   },
   "424282310a42e2dc3a106550aff8dc3e": {
@@ -3098,12 +3092,6 @@
    "role": "Financial Analyst Intern 2027",
    "location": "Paris"
   },
-  "3a7343052dd8b51931a1c9f9bd3d641e": {
-   "id": "3a7343052dd8b51931a1c9f9bd3d641e",
-   "company": "Ubisoft",
-   "role": "Data Business Analyst Assistant – Internship (6-month) January 2027 (W/M/NB)",
-   "location": "Paris"
-  },
   "2a3e76864e5b195d8b9e7af2c958a7b7": {
    "id": "2a3e76864e5b195d8b9e7af2c958a7b7",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -3842,18 +3830,6 @@
    "role": "Clinical Research Associate I/ Clinical Research Associate Ii",
    "location": "Paris"
   },
-  "6df53a6c6b8e79309909938368814256": {
-   "id": "6df53a6c6b8e79309909938368814256",
-   "company": "Novo Nordisk",
-   "role": "Clinical Research Associate",
-   "location": "Paris"
-  },
-  "7eb01d08a0b556082e5705068ec2999b": {
-   "id": "7eb01d08a0b556082e5705068ec2999b",
-   "company": "ICON Broadbean",
-   "role": "Clinical Research Associate I",
-   "location": "Paris"
-  },
   "eccf2800ef91d69faad7ee96e894a737": {
    "id": "eccf2800ef91d69faad7ee96e894a737",
    "company": "Thales Group",
@@ -4334,8 +4310,8 @@
    "role": "Technicien De Maintenance",
    "location": "Damparis"
   },
-  "a63f463c6cf80107cf9b4c8a384def73": {
-   "id": "a63f463c6cf80107cf9b4c8a384def73",
+  "3e92bc333bc9539a91e1636e24ad3d97": {
+   "id": "3e92bc333bc9539a91e1636e24ad3d97",
    "company": "Maisons du Monde France",
    "role": "Conseiller(e) De Vente",
    "location": "Toulouse"

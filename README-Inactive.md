@@ -12159,4 +12159,9 @@
 <tr><td>Safran</td><td>Stage - Sales Associate (h/f)</td><td>Paris</td><td>2026-12-13</td></tr>
 <tr><td>Kiabi</td><td>Cdi Etudiant 9h - Conseiller(e) De Vente Kiabi Villefranche Sur Saône</td><td>Lyon</td><td>2026-12-13</td></tr>
 <tr><td>Verisure S.A.</td><td>Assistant.e Administratif.ve Back Office - F/h/x</td><td>Paris</td><td>2026-12-13</td></tr>
+<tr><td>Grifols</td><td>Stage/apprentissage - Assistant Pharmacovigilance F/h</td><td>Paris</td><td>2026-12-14</td></tr>
+<tr><td>Ubisoft</td><td>Data Business Analyst Assistant – Internship (6-month) January 2027 (W/M/NB)</td><td>Paris</td><td>2026-12-14</td></tr>
+<tr><td>Novo Nordisk</td><td>Clinical Research Associate</td><td>Paris</td><td>2026-12-14</td></tr>
+<tr><td>ICON Broadbean</td><td>Clinical Research Associate I</td><td>Paris</td><td>2026-12-14</td></tr>
+<tr><td>Maisons du Monde France</td><td>Conseiller(e) De Vente</td><td>Toulouse</td><td>2026-12-14</td></tr>
 </table>
