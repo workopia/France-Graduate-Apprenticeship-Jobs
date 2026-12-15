@@ -12164,4 +12164,48 @@
 <tr><td>Novo Nordisk</td><td>Clinical Research Associate</td><td>Paris</td><td>2026-12-14</td></tr>
 <tr><td>ICON Broadbean</td><td>Clinical Research Associate I</td><td>Paris</td><td>2026-12-14</td></tr>
 <tr><td>Maisons du Monde France</td><td>Conseiller(e) De Vente</td><td>Toulouse</td><td>2026-12-14</td></tr>
+<tr><td>STMicroelectronics</td><td>Stage - Génération Automatisée De Documentation Technique Assistée Par L’ia - F/h</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Sia Partners</td><td>Final Year Internship Consultant - Transport, Manufacturing & Retail</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Sia Partners</td><td>Final Year Internship Consultant - Energy, Transport & Manufacturing</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Lincolninternational</td><td>M&a Internship (march 2027)</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Accor</td><td>Apprenti(e) commercial(e) (H/F/X)</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Cushman & Wakefield</td><td>Eic Apprentissage Analyste (f/h)</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>THALES</td><td>Stage Ingénieur En Planification De Mission - H/f</td><td>Mantes La Jolie</td><td>2026-12-15</td></tr>
+<tr><td>EssilorLuxottica SA</td><td>Stage - Ingénieur Transformation Digitale F/h</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Doctolib GmbH</td><td>Software Engineer Fullstack Kotlin / React (x/f/m)</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Orange</td><td>Owi-stagiaire Assistant(e) Business Performance Partner / Data Analyst F/h</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Seppic Inc</td><td>Stage - Intelligence Artificielle Appliquée À La Simulation Numérique H/f</td><td>Les Loges</td><td>2026-12-15</td></tr>
+<tr><td>Forvis Mazars UK</td><td>Stagiaire De Fin D'étude Consultant(e) Transformation De La Fonction Finance - Paris - Janvier 2027 (h/f)</td><td>Levallois +1</td><td>2026-12-15</td></tr>
+<tr><td>Talan</td><td>Talan - Consultant Stagiaire De Fin D'études - Transports & Mobilités (h/f)</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Artefact</td><td>Accounting Intern - Paris</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Citi</td><td>Banking, Corporate Banking, Placement Analyst Internship, Paris, France 2026</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Bilbr</td><td>Analyste Financier - Alternant(e)</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Talan</td><td>Business Analyst Trade Finance - H/f</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Talan</td><td>Business Analyst Risque De Marché - H/f</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Talan</td><td>Business Analyst Front Office _ Taux Non Linéaires - H/f</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Talan</td><td>Expert Business Analyst Equity Delta One - Sophis (h/f)</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Talan</td><td>Post Trade Business Analyst - H/f</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Talan</td><td>Capital Market _business Analyst Alm Treasury - H/f</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Richemont</td><td>Stage - Assistant(e) Business Analyst Parfums - Janvier 2027</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>PFM</td><td>Clinical Research Associate I/ Clinical Research Associate Ii</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Precision Medicine Group</td><td>Clinical Research Associate I/ Clinical Research Associate Ii</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien Exploitation & Maintenance H/f (cdd)</td><td>Trosly</td><td>2026-12-15</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien De Maintenance Groupes Électrogènes Itinérant - H/f</td><td>Saint</td><td>2026-12-15</td></tr>
+<tr><td>NSA</td><td>Technicien De Maintenance - Nsa (h/f)</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Eiffagemetal</td><td>Technicien De Maintenance Cvc F/h</td><td>Grenoble</td><td>2026-12-15</td></tr>
+<tr><td>GE Vernova</td><td>Spécialiste Maintenance, Projets Et Automatisme (f/h)</td><td>Lyon</td><td>2026-12-15</td></tr>
+<tr><td>ArcelorMittal</td><td>Technicien.ne Support Contrôle (jour)</td><td>Marseille</td><td>2026-12-15</td></tr>
+<tr><td>MSX International Ltd</td><td>Technicien Gestion Maintenance Automobile (h/f)</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>GE HealthCare Technologies</td><td>Ingénieur De Maintenance H/f</td><td>Parcay</td><td>2026-12-15</td></tr>
+<tr><td>GE HealthCare Technologies</td><td>Stage Technicien Reparation</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>SBDINC</td><td>Technicien De Maintenance</td><td>Damparis</td><td>2026-12-15</td></tr>
+<tr><td>Biofrais</td><td>Vendeur h/f</td><td>Nantes</td><td>2026-12-15</td></tr>
+<tr><td>Samsonite</td><td>Seller</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Tumi</td><td>Seller</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Biofrais</td><td>Vendeur Frais Et Caisse H/f</td><td>Ville</td><td>2026-12-15</td></tr>
+<tr><td>Swarovski Australia</td><td>Cdi - Conseiller De Vente (h/f/x) - 35h - Printemps Nation</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Boulanger</td><td>Vendeur Conseil - Cdd 35h H/f</td><td>Lyon</td><td>2026-12-15</td></tr>
+<tr><td>Boulanger</td><td>Vendeur Conseil - Cdi H/f</td><td>Lyon</td><td>2026-12-15</td></tr>
+<tr><td>Hotel Chadstone Melbourne MGallery</td><td>Assistant Ressources Humaines H/f</td><td>Paris</td><td>2026-12-15</td></tr>
+<tr><td>Alter Domus</td><td>Assistant(e) Administratif(ve) - Private Equity</td><td>Paris +1</td><td>2026-12-15</td></tr>
 </table>
