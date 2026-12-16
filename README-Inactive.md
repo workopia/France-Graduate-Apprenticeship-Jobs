@@ -12208,4 +12208,45 @@
 <tr><td>Boulanger</td><td>Vendeur Conseil - Cdi H/f</td><td>Lyon</td><td>2026-12-15</td></tr>
 <tr><td>Hotel Chadstone Melbourne MGallery</td><td>Assistant Ressources Humaines H/f</td><td>Paris</td><td>2026-12-15</td></tr>
 <tr><td>Alter Domus</td><td>Assistant(e) Administratif(ve) - Private Equity</td><td>Paris +1</td><td>2026-12-15</td></tr>
+<tr><td>Lactalis Group</td><td>Stagiaire Magasinier Technique (h/f) - 1 À 3 Mois Lisieux (14)</td><td>France</td><td>2026-12-16</td></tr>
+<tr><td>Harmattan AI</td><td>Computer Vision Intern - Obstacle Avoidance</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>Harmattan AI</td><td>C2 Optronic System Intern</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>Firmenich</td><td>Sales Service Internship (m/f/d)</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>STMicroelectronics</td><td>Stage - Dans Le Domaine De L’iot, Axé Sur Les Protocoles Ieee 802.15.4 — F/h.</td><td>Sophia Antipolis +1</td><td>2026-12-16</td></tr>
+<tr><td>STMicroelectronics</td><td>Stage – Amélioration Continue Maintenance F/h</td><td>Grenoble</td><td>2026-12-16</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Apprenti(e) Commercial(e) (h/f/x)</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>THALES</td><td>Stage – Ingénieur Optique & Outils D’analyse De Données Optiques – F/h</td><td>Mantes La Jolie</td><td>2026-12-16</td></tr>
+<tr><td>Groupe OPEN</td><td>Concepteur Développeur Java / Vue.js H/f</td><td>Nantes Sud</td><td>2026-12-16</td></tr>
+<tr><td>SIX</td><td>Paris C Software Engineer</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>dacia</td><td>Cs27 Bac+5 - Développement D'un Système Agentique De Monitoring Continu De La Qualité Du Code (h/f)</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>BMW Group</td><td>Stagiaire Data &amp; Business Intelligence-sales Performance Stage-(f/h)</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>AXA UK</td><td>Ingénieur Ia (f/h) - Stage</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>Doctolib GmbH</td><td>Stage - Business Data Analyst (x/f/m) - Janvier 2027</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>Emerald Global Education GmbH</td><td>Lternance – Data Analyst Finance (h/f)</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>Huron Consulting Group</td><td>Ai Engineer</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>AXA UK</td><td>Stage - Business Analyst Outils Relation Clients F/h</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>Novo Nordisk AS</td><td>Clinical Research Associate</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>IQVIA Inc</td><td>Junior Cra - Rwlp - Paris Based</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>Otis</td><td>Technicien De Maintenance (h/f)</td><td>Lyon</td><td>2026-12-16</td></tr>
+<tr><td>Suez Group</td><td>Electromécanicien H/F</td><td>Saint Leonard</td><td>2026-12-16</td></tr>
+<tr><td>Sopra Steria</td><td>Support Technique Aéronautique (f/h)</td><td>Toulouse</td><td>2026-12-16</td></tr>
+<tr><td>kone.us</td><td>Technicien Maintenance Ascenseurs H/f Pour Paca Ascenseurs Aux Pennes-mirabeau (13)</td><td>Marseille</td><td>2026-12-16</td></tr>
+<tr><td>Vandemoortele NV</td><td>Maintenance Technician</td><td>All</td><td>2026-12-16</td></tr>
+<tr><td>Eiffage</td><td>Techncien De Maintenance Instrumentiste (f/h)</td><td>Salin</td><td>2026-12-16</td></tr>
+<tr><td>Eiffage</td><td>Technicien De Maintenance En Électricité H/f</td><td>Serquigny</td><td>2026-12-16</td></tr>
+<tr><td>VIE-INDIA</td><td>Ajusteur Monteur (h/f)</td><td>Marseille Area</td><td>2026-12-16</td></tr>
+<tr><td>Maisons du Monde France</td><td>Conseiller(e) De Vente</td><td>Toulouse</td><td>2026-12-16</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate</td><td>Annecy</td><td>2026-12-16</td></tr>
+<tr><td>H&M</td><td>Conseiller(ère) De Vente - 16h Cdi H/f/x</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>H&M</td><td>Conseiller(ère) De Vente - 25h Cdi H/f/x</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>H&M</td><td>Conseiller(ère) De Vente - 35h Cdi H/f/x</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>Boulanger</td><td>Vendeur Conseil - Cdd H/f</td><td>Nice</td><td>2026-12-16</td></tr>
+<tr><td>laboulangeriedumarche.fr</td><td>Vendeur Frais Et Caisse H/f</td><td>Annecy</td><td>2026-12-16</td></tr>
+<tr><td>Reformation</td><td>Sales Associate, Part-time - Passy - Paris</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>APM.MC Australia</td><td>Support Des Ventes (h/f) - Cdd Temps-plein - Galeries Lafayette Haussman</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>FUGA</td><td>Stage – Assistant Commercial Événementiel (h/f)</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>Four Seasons Hotels and Resorts</td><td>Responsable Evénementiel - Cdd 6 Mois (h/f)</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>Eiffage</td><td>Assistant Administratif Travaux & Services F/h</td><td>Saint</td><td>2026-12-16</td></tr>
+<tr><td>Patyka</td><td>Assistant(e) Chef De Projet Si - Flux &amp; Applications</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Assistant Ressources Humaines H/f</td><td>Paris</td><td>2026-12-16</td></tr>
 </table>
