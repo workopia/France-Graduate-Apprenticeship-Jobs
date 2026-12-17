@@ -12249,4 +12249,85 @@
 <tr><td>Eiffage</td><td>Assistant Administratif Travaux & Services F/h</td><td>Saint</td><td>2026-12-16</td></tr>
 <tr><td>Patyka</td><td>Assistant(e) Chef De Projet Si - Flux &amp; Applications</td><td>Paris</td><td>2026-12-16</td></tr>
 <tr><td>Sofitel Sydney Wentworth</td><td>Assistant Ressources Humaines H/f</td><td>Paris</td><td>2026-12-16</td></tr>
+<tr><td>Forvia</td><td>Tribology Intern</td><td>CALIGNY</td><td>2026-12-17</td></tr>
+<tr><td>STMicroelectronics</td><td>Stage - Développement De Solutions (ia) Pour La Validation De Plateformes Stm32 - F/h</td><td>Rousset</td><td>2026-12-17</td></tr>
+<tr><td>EPI Company SE</td><td>Pr And Communication Intern – Hybrid Paris</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Technip Energies</td><td>Internship - Corporate Health Governance & Performance - F/m</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Balenciaga</td><td>Balenciaga - Rtw Denim Design Intern - January 2027 (f/m)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance En Restauration Rapide - Toulouse (h/f)</td><td>Toulouse</td><td>2026-12-17</td></tr>
+<tr><td>MBA ESG</td><td>Adjoint.e De Direction D'hôtel En Alternance - Paris</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Assistant(e) De Direction En Alternance À Toulouse</td><td>Toulouse</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Commercial(e) En Alternance - Toulouse</td><td>Toulouse</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Pépinière De Start-up En Alternance - Toulouse</td><td>Toulouse</td><td>2026-12-17</td></tr>
+<tr><td>ESG Luxe</td><td>Apprenti(e) Coordinateur De L'expérience Client (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Emerald Global Education GmbH</td><td>Alternance - Commercial(e) En Alternance (h/f)</td><td>Toulouse</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance – Apprentie Juriste</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Formatrice Cosmétique En Alternance - Paris</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>MBA ESG</td><td>Alternance – Apprenti Responsable Exploitation- H/f - H/f</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Apprenti(e) Revenue Manager (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance – Apprenti(e) Réceptionnister (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance – Apprenti Gouvernant(e) (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Emerald Global Education GmbH</td><td>Alternance - Entrepreneuriat Startups Sportives : Bras Droit Ceof</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Land Securities Group</td><td>Account Manager Apprentice (24-month Apprenticeship)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Hewlett Packard Enterprise</td><td>Apprenti(e) Rh H/f</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>LNRS DATA SERVICES</td><td>Product Portfolio Manager Apprentice</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Sartorius</td><td>Controller Apprentice (f/m)</td><td>Marseille</td><td>2026-12-17</td></tr>
+<tr><td>Sopra Steria</td><td>Ingénieur(e) Programmation Mission Expérimenté(e) - Spatial - Toulouse</td><td>Toulouse</td><td>2026-12-17</td></tr>
+<tr><td>Amazon</td><td>Software Development Engineer, AWS Security Epoxy</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>ARIANE Group SaS</td><td>Stage - Ingénieure / Ingénieur Développement Logiciel Et Gestion De Configuration</td><td>Mantes La Jolie</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Data Analyst En Alternance - Paris</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Data Analyst En Alternance - Paris - 2 Ans</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Data Analyst – Alternance H/f</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Data Analyste En Alternance - Paris</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>MBA ESG</td><td>Alternance Data Analyst H/f</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Emerald Global Education GmbH</td><td>Alternance Data Analyst H/f</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance – Assistant Chef De Projet En Intelligence Artificielle (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance – Junior Data Analyst – Ux & Conversion (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance – Data Analyst & Performance Digitale (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance – Data & Web Insights Explorer (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance – Junior Project Manager En Intelligence Artificielle (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance – Data Analyst (h/f) / Data & Ia</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance - Data Scientist (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Emerald Global Education GmbH</td><td>Alternance - Data Scientist (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance Data Analyst (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance – Chef De Projet Ia & Data (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Emerald Global Education GmbH</td><td>Alternance – Chef De Projet Ia & Data (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Sia Partners</td><td>Applied Ai Engineer</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Artefact</td><td>Ai Designer Motion & Génératif - Artefact 3000</td><td>9th Arrondissement Of Paris</td><td>2026-12-17</td></tr>
+<tr><td>Amazon</td><td>Forward Deployed Engineer, AWS Forward Deployed Engineering</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Verallia Packaging</td><td>Stagiaire Comptabilité Et Contrôle De Gestion Holding</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance - Comptabilité Banque Et Caisse (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Analyste Financier En Alternance - Paris</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance – Analyste Financier (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance – Chargé(e) D’analyses En Finance De Marché (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Galileo Global Education</td><td>Alternance – Auditeur Contrôle De Gestion (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Emerald Global Education GmbH</td><td>Alternance – Auditeur Contrôle De Gestion (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Vossloh</td><td>Comptable Fournisseurs En Alternance</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Synechron</td><td>Business Analyst - (calypso/murex/finastra) - Paris (f/h/x)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Avanade</td><td>Business Analyst (f/h)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Eni</td><td>Ict Compliance Specialist</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Stage - Assistant(e) Business Analyst Parfums - Janvier 2027</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Otis</td><td>Technicien De Maintenance (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Eiffage</td><td>Technicien Maintenance En Analyse H/f</td><td>Nantes</td><td>2026-12-17</td></tr>
+<tr><td>BayWa r.e.</td><td>Maintenance Technician</td><td>Le Barp</td><td>2026-12-17</td></tr>
+<tr><td>Michelin Group</td><td>Referent(e) Technique Maintenance Et Equipements</td><td>Montbonnot</td><td>2026-12-17</td></tr>
+<tr><td>Soitec</td><td>Stage - Technicien / Technicienne De Maintenance Week-end Jour (3 Mois)</td><td>Bernin</td><td>2026-12-17</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Fr - Agent/technicien De Maintenance (h/f/x)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Zoku</td><td>Maintenance Specialist</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Agent Qualifié De Maintenance F/h</td><td>Saint Vigor</td><td>2026-12-17</td></tr>
+<tr><td>Bosch Rexroth</td><td>Technicien De Maintenance Chauffage Froid - Boulogne-billancourt - F/h/n</td><td>Boulogne-Billancourt +1</td><td>2026-12-17</td></tr>
+<tr><td>Alfa Laval</td><td>Technicien / Technicienne De Service Itinérant·e - Nord Ouest - H/f/n</td><td>Rennes</td><td>2026-12-17</td></tr>
+<tr><td>Airi Quideer</td><td>Technicien Maintenance Electricite (f/h)</td><td>France</td><td>2026-12-17</td></tr>
+<tr><td>Chubb Corp</td><td>Technicien De Maintenance Ssi H/f - Secteur Marseille</td><td>Aix En Provence +1</td><td>2026-12-17</td></tr>
+<tr><td>Kone.us</td><td>Technicien Maintenance Ascenseurs Pour Paca Ascenseurs À Lyon (69)</td><td>Villeurbanne +1</td><td>2026-12-17</td></tr>
+<tr><td>kone.us</td><td>Technicien Maintenance Ascenseurs H/f Pour Paca Ascenseurs À Antibes (06)</td><td>Nice</td><td>2026-12-17</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Biofrais</td><td>Vendeur h/f</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>fresh.</td><td>Vendeur h/f</td><td>Lyon</td><td>2026-12-17</td></tr>
+<tr><td>External Career Site PROSOL</td><td>Vendeur h/f</td><td>Lyon</td><td>2026-12-17</td></tr>
+<tr><td>Throwbackpacks</td><td>Conseiller.ère De Vente - Stage</td><td>Tommy Hilfiger La Baule</td><td>2026-12-17</td></tr>
+<tr><td>Salomon</td><td>Conseiller De Ventes H/f 35h</td><td>Lyon +1</td><td>2026-12-17</td></tr>
+<tr><td>Cummins Inc.</td><td>Administrative Associate - Level Ii - Service</td><td>Lyon</td><td>2026-12-17</td></tr>
+<tr><td>Hermès International</td><td>Cdd - Assistant De Gestion & Ressources Humaines H/f</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Four Seasons Hotels & Resorts</td><td>Responsable Evénementiel - Cdd 6 Mois (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
 </table>
