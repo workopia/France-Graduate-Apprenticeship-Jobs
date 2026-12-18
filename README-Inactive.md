@@ -12330,4 +12330,49 @@
 <tr><td>Cummins Inc.</td><td>Administrative Associate - Level Ii - Service</td><td>Lyon</td><td>2026-12-17</td></tr>
 <tr><td>Hermès International</td><td>Cdd - Assistant De Gestion & Ressources Humaines H/f</td><td>Paris</td><td>2026-12-17</td></tr>
 <tr><td>Four Seasons Hotels & Resorts</td><td>Responsable Evénementiel - Cdd 6 Mois (h/f)</td><td>Paris</td><td>2026-12-17</td></tr>
+<tr><td>Balenciaga</td><td>Balenciaga - Events Intern - March 2027 (f/m)</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>Balenciaga</td><td>Balenciaga - Assistant Packaging Intern - March 2027 (f/m)</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>Provident Label Group</td><td>Assistant.e Graphiste F/h / Nb - Stage</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>Evok Collection</td><td>Stagiaire Finance Et Contrôle De Gestion F/h - 2027 / Evok Collection</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>Bosch Rexroth</td><td>Stagiaire Développeur Full Stack F/h</td><td>Lyon</td><td>2026-12-18</td></tr>
+<tr><td>Pandora Jewellery</td><td>Retail Excellence Intern</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>Chanel</td><td>Apprenticeship – Data Office – Chanel Europe – January 2027 – M/f/d</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>THALES</td><td>Stage – Technicien Conception Et Fabrication D'outillages Pour Bancs De Tests Rf -f/h</td><td>Toulouse</td><td>2026-12-18</td></tr>
+<tr><td>Sopra Steria</td><td>Stage Ingénieur(e) Business Automation - Paris</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>Mistral AI</td><td>Software Engineer, Frontend</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>Orange</td><td>Ingénieur Support Infrastructure (h/f)</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>academiespatiale.fr</td><td>Stage -une Ingénieure / Un Ingénieur En Refonte Et Portage Applicatif Java / Mongodb (data Management)</td><td>Mantes La Jolie</td><td>2026-12-18</td></tr>
+<tr><td>Seppic Inc</td><td>Stage Data Analyst H/f</td><td>Lyon</td><td>2026-12-18</td></tr>
+<tr><td>Seppic Inc</td><td>Stage – Développement D’outil Ia & Python Pour La Capture Du Co2 H/f</td><td>Les Loges</td><td>2026-12-18</td></tr>
+<tr><td>Artefact</td><td>R&d - Fairness In Deep Learning</td><td>Paris +1</td><td>2026-12-18</td></tr>
+<tr><td>Artefact</td><td>Ai Applied Engineer</td><td>9th Arrondissement Of Paris +2</td><td>2026-12-18</td></tr>
+<tr><td>Sia Partners</td><td>Final Year Internship - Cio, Data & Ai Advisory</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>Sia Partners</td><td>Final Year Internship - Consultant - Cio, Data & Ai Advisory</td><td>Lyon +1</td><td>2026-12-18</td></tr>
+<tr><td>Sefe</td><td>French Certificates Portfolio & Compliance Specialist</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>Sopra Steria</td><td>Stage - Business Analyst - Services Financiers - Paris</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>Eurofins Scientific</td><td>Infirmier(e) Préleveur(se) F/h</td><td>Saint</td><td>2026-12-18</td></tr>
+<tr><td>Otis</td><td>Technicien De Maintenance (h/f)</td><td>68 Rue De La Folie Regnault</td><td>2026-12-18</td></tr>
+<tr><td>Suez Group</td><td>Electromécanicien (H/F)</td><td>Chalon Sur Saone</td><td>2026-12-18</td></tr>
+<tr><td>Airi Quideer</td><td>Chargé(e) De Maintenance Mécanique Pluriannuelle (h/f)</td><td>Richemont</td><td>2026-12-18</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien De Maintenance Électromécanique Itinérant - H/f</td><td>Saint</td><td>2026-12-18</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Responsable Technique (h/f/x)</td><td>Hauconcourt</td><td>2026-12-18</td></tr>
+<tr><td>SGS UK</td><td>Technicien En Surveillance Des End Automatisés H/f</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>Rotork Australia</td><td>Alternant(e) Technicien(ne) Service Et Maintenance Industrielle (h/f)</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>Nordex SE</td><td>Technicien De Maintenance Préventive Itinérant</td><td>Ardennes</td><td>2026-12-18</td></tr>
+<tr><td>Keolis</td><td>Technicien De Maintenance Ferroviaire F/h</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>Mt</td><td>Ingénieur Service Terrain - Analyse Thermique (h/f)</td><td>Lyon</td><td>2026-12-18</td></tr>
+<tr><td>Equinix</td><td>Technicien(ne) De Maintenance Multitechnique – Cdd</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>RATP</td><td>Mainteneur : Maintenance L14 - Service Mixte F/h</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>Eiffage</td><td>Technicien De Maintenance Cvc ( 40 ) F/h</td><td>Bordeaux</td><td>2026-12-18</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>External Career Site PROSOL</td><td>Vendeur h/f</td><td>Annecy</td><td>2026-12-18</td></tr>
+<tr><td>H&M</td><td>Conseiller(ère) De Vente - 16h Cdi H/f/x</td><td>Nice</td><td>2026-12-18</td></tr>
+<tr><td>Cultura / Cultura Group</td><td>Conseiller De Vente Livre (f/h) - Cdd</td><td>Lille</td><td>2026-12-18</td></tr>
+<tr><td>Gianni Versace</td><td>Cdd 35h (shop Sales Associate) - Galeries Lafayette Accesoires</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>Nike Inc</td><td>Athlete Nike (vendeur.se En Magasin) – H / F Cdi 25h</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>Swarovski Australia</td><td>Stage - Conseiller De Vente (f/h/x) 35h - Centre Commerciale Forum Des Halles</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>La Casa de las Carcasas</td><td>Vendeur (h/f) - Cdd 24h - Louvroil</td><td>🇫🇷 Louvroil</td><td>2026-12-18</td></tr>
+<tr><td>Valeor</td><td>Directeur De Magasin Adjoint H/f</td><td>AäSgard Lorient</td><td>2026-12-18</td></tr>
+<tr><td>Sopra Steria</td><td>Executive Assistant</td><td>Paris</td><td>2026-12-18</td></tr>
+<tr><td>Intermarche</td><td>Coordinateur Approvisionnement Gel F/h</td><td>Vert</td><td>2026-12-18</td></tr>
 </table>

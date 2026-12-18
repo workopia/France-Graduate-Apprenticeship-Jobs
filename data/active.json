@@ -1,7 +1,37 @@
 {
- "asOf": "2026-12-17",
- "count": 828,
+ "asOf": "2026-12-18",
+ "count": 829,
  "jobs": {
+  "2a90ad0b16087f7f503d51a7a95fecb4": {
+   "id": "2a90ad0b16087f7f503d51a7a95fecb4",
+   "company": "TotalEnergies",
+   "role": "Stage- Hse Ms Eomc-h/f",
+   "location": "Paris +1"
+  },
+  "0a47e0a409dfbcc3e13b4643cbcbe416": {
+   "id": "0a47e0a409dfbcc3e13b4643cbcbe416",
+   "company": "CFM",
+   "role": "Internship - Talent Acquisition And Talent Management",
+   "location": "Paris"
+  },
+  "62fd094fd6fa8194f254645b284324cc": {
+   "id": "62fd094fd6fa8194f254645b284324cc",
+   "company": "Pernod Ricard",
+   "role": "Global Procurement Intern - Capex & Logistics - Pernod Ricard - Paris - 6 Months (march To August 2027)",
+   "location": "Paris"
+  },
+  "41849ec8876f27bb16b430d0de3846f5": {
+   "id": "41849ec8876f27bb16b430d0de3846f5",
+   "company": "Nokia",
+   "role": "Internship - High Speed Photodiode Interconnects",
+   "location": "France"
+  },
+  "14eec3854705c4173d7084607cfb7814": {
+   "id": "14eec3854705c4173d7084607cfb7814",
+   "company": "Sia Partners",
+   "role": "Final Year Internship Consultant - Energy, Utilities & Low Carbon Solutions",
+   "location": "Paris"
+  },
   "c78a8befc6f080ff8a14c9e362cfadd9": {
    "id": "c78a8befc6f080ff8a14c9e362cfadd9",
    "company": "Eiffage Énergie Systèmes",
@@ -11,6 +41,12 @@
   "ffb83f3ccab5a61e237caf3b419ed6e1": {
    "id": "ffb83f3ccab5a61e237caf3b419ed6e1",
    "company": "Wabtec Corporation",
+   "role": "Alternant(e) Ressources Humaines",
+   "location": "Paris"
+  },
+  "4ee88fedc5f6449796d2638b1600207b": {
+   "id": "4ee88fedc5f6449796d2638b1600207b",
+   "company": "Westinghouse Air Brake Technologies",
    "role": "Alternant(e) Ressources Humaines",
    "location": "Paris"
   },
@@ -446,42 +482,6 @@
    "role": "Business Law Intern",
    "location": "Paris"
   },
-  "364aad7899c95265e557b2f553c8db21": {
-   "id": "364aad7899c95265e557b2f553c8db21",
-   "company": "Balenciaga",
-   "role": "Balenciaga - Events Intern - March 2027 (f/m)",
-   "location": "Paris"
-  },
-  "46bb3916bf75520cbc8331f689335875": {
-   "id": "46bb3916bf75520cbc8331f689335875",
-   "company": "Balenciaga",
-   "role": "Balenciaga - Assistant Packaging Intern - March 2027 (f/m)",
-   "location": "Paris"
-  },
-  "42b230123dfbdb89b3b929520bd8a787": {
-   "id": "42b230123dfbdb89b3b929520bd8a787",
-   "company": "Provident Label Group",
-   "role": "Assistant.e Graphiste F/h / Nb - Stage",
-   "location": "Paris"
-  },
-  "188117647f6f2728fc2560de27443974": {
-   "id": "188117647f6f2728fc2560de27443974",
-   "company": "Evok Collection",
-   "role": "Stagiaire Finance Et Contrôle De Gestion F/h - 2027 / Evok Collection",
-   "location": "Paris"
-  },
-  "7816563be3e46459c18e17c66e2a0972": {
-   "id": "7816563be3e46459c18e17c66e2a0972",
-   "company": "Bosch Rexroth",
-   "role": "Stagiaire Développeur Full Stack F/h",
-   "location": "Lyon"
-  },
-  "6778dbbb7c8cc44ee7d4ee9c485c5b95": {
-   "id": "6778dbbb7c8cc44ee7d4ee9c485c5b95",
-   "company": "Pandora Jewellery",
-   "role": "Retail Excellence Intern",
-   "location": "Paris"
-  },
   "a5b5edaf2a7c5dfee20157bd06cac72b": {
    "id": "a5b5edaf2a7c5dfee20157bd06cac72b",
    "company": "InterDigital",
@@ -854,12 +854,6 @@
    "role": "Apprenti Ingénieur – H/f",
    "location": "Toulouse"
   },
-  "a2d3fc0463ae3a206d118f22ae41c922": {
-   "id": "a2d3fc0463ae3a206d118f22ae41c922",
-   "company": "Chanel",
-   "role": "Apprenticeship – Data Office – Chanel Europe – January 2027 – M/f/d",
-   "location": "Paris"
-  },
   "49a68ca35ea6b68a7cbbda4edce5a768": {
    "id": "49a68ca35ea6b68a7cbbda4edce5a768",
    "company": "TotalEnergies",
@@ -882,6 +876,18 @@
    "id": "bd705d67f22d2324989a8d5c8abeef2c",
    "company": "Hyatt Hotels Corporation",
    "role": "Stage : Pâtisserie",
+   "location": "Paris"
+  },
+  "47b6c7b3adfe4ee76a1947324e2d0972": {
+   "id": "47b6c7b3adfe4ee76a1947324e2d0972",
+   "company": "SCOR",
+   "role": "Applied Ai Engineer Intern",
+   "location": "Paris"
+  },
+  "a4cb78212f7d6b350568ca91b6611f17": {
+   "id": "a4cb78212f7d6b350568ca91b6611f17",
+   "company": "Nokia",
+   "role": "Internship Integrated High-speed Circuits Design",
    "location": "Paris"
   },
   "6c6bc6ca503824a258faac8000adc958": {
@@ -1352,18 +1358,6 @@
    "role": "Stage – Ingénieur Fiabilisation Et Industrialisation D’outils D’ingénierie – F/h",
    "location": "Paris"
   },
-  "b23bcf8e61b6810c140968bd3bb201b6": {
-   "id": "b23bcf8e61b6810c140968bd3bb201b6",
-   "company": "THALES",
-   "role": "Stage – Technicien Conception Et Fabrication D'outillages Pour Bancs De Tests Rf -f/h",
-   "location": "Toulouse"
-  },
-  "1eda646655d5b6936a6553eaedf54189": {
-   "id": "1eda646655d5b6936a6553eaedf54189",
-   "company": "Sopra Steria",
-   "role": "Stage Ingénieur(e) Business Automation - Paris",
-   "location": "Paris"
-  },
   "ffc1b411c8bf1a9b5dbe1c874d4c3ec7": {
    "id": "ffc1b411c8bf1a9b5dbe1c874d4c3ec7",
    "company": "Jobgether",
@@ -1381,6 +1375,24 @@
    "company": "ADP",
    "role": "Alternance support de proximite IT (H/F)",
    "location": "Paris"
+  },
+  "9b804de7c969b0579925a980feacc716": {
+   "id": "9b804de7c969b0579925a980feacc716",
+   "company": "Orange",
+   "role": "Ingénieur Back-end, Api, Cloud Et Bases De Données F/h",
+   "location": "Moulineaux"
+  },
+  "83e783c9801fe0c8f0bd7fcbedca71a4": {
+   "id": "83e783c9801fe0c8f0bd7fcbedca71a4",
+   "company": "Harmattan AI",
+   "role": "Software Engineer - Core Platform",
+   "location": "Paris"
+  },
+  "b098907f9a71b7d142ba8bcb935ed1db": {
+   "id": "b098907f9a71b7d142ba8bcb935ed1db",
+   "company": "Jobgether",
+   "role": "Quantum Software Engineer (part-time)",
+   "location": "France"
   },
   "20ec612599909faf806b994eb9bddc0a": {
    "id": "20ec612599909faf806b994eb9bddc0a",
@@ -1844,24 +1856,6 @@
    "role": "Ingénieur Développement Logiciel – Alspa Ingenierie Controcad (h/f)",
    "location": "Paris"
   },
-  "fc78adb00dc821f17f082b508215b881": {
-   "id": "fc78adb00dc821f17f082b508215b881",
-   "company": "Mistral AI",
-   "role": "Software Engineer, Frontend",
-   "location": "Paris"
-  },
-  "104e9d808a2cae7c6674f7a837dfaaf2": {
-   "id": "104e9d808a2cae7c6674f7a837dfaaf2",
-   "company": "Orange",
-   "role": "Ingénieur Support Infrastructure (h/f)",
-   "location": "Paris"
-  },
-  "067758bf5dafdeda4faafe824e74f676": {
-   "id": "067758bf5dafdeda4faafe824e74f676",
-   "company": "academiespatiale.fr",
-   "role": "Stage -une Ingénieure / Un Ingénieur En Refonte Et Portage Applicatif Java / Mongodb (data Management)",
-   "location": "Mantes La Jolie"
-  },
   "0bbd9f4d0f19b4c7272a623614ea9f1c": {
    "id": "0bbd9f4d0f19b4c7272a623614ea9f1c",
    "company": "nowtilus.tv",
@@ -2114,6 +2108,24 @@
    "role": "Niq Early Career Program: Stage - Business & Data Analyst F/h",
    "location": "Paris"
   },
+  "323a4930855e42257109796148050040": {
+   "id": "323a4930855e42257109796148050040",
+   "company": "Arkema S.A.",
+   "role": "Stage - Développement De L'ia Agentique À La Direction Technique (h/f/x)",
+   "location": "Pierre"
+  },
+  "c4c2c8e91a307de349980ed58052d64e": {
+   "id": "c4c2c8e91a307de349980ed58052d64e",
+   "company": "Arkema S.A.",
+   "role": "Stage-utilisation De La Data Science Pour La Caractérisation Et La Formulation D'adhésif Polyoléfine",
+   "location": "Venette"
+  },
+  "3c4ddcc57ab1340ee53766741a8d0484": {
+   "id": "3c4ddcc57ab1340ee53766741a8d0484",
+   "company": "Roche",
+   "role": "Thèse Cifre Data Science / Llm En Pharmacovigilance Oncologique (ico X Roche)",
+   "location": "Paris"
+  },
   "3890f3538dd67e9b554a360b03158fab": {
    "id": "3890f3538dd67e9b554a360b03158fab",
    "company": "Accenture",
@@ -2130,6 +2142,12 @@
    "id": "aebf941d22bd0231aa368ed2cb9faa12",
    "company": "Mistral AI",
    "role": "Ai Scientist - Ai4science (domain Experts)",
+   "location": "Paris"
+  },
+  "8370bd02eb21a369cb7ba8cde8bea0f3": {
+   "id": "8370bd02eb21a369cb7ba8cde8bea0f3",
+   "company": "Amazon",
+   "role": "Applied Scientist, European International Technology, Selection Circularity",
    "location": "Paris"
   },
   "9dce0f586ee44635ee35ad6a5f533b15": {
@@ -2570,29 +2588,23 @@
    "role": "Stage De Recherche : Ia Agentique & Compression De Modèles Edge Ai (f/h)",
    "location": "Paris"
   },
-  "f0c869755e2220312426a46d6237af5f": {
-   "id": "f0c869755e2220312426a46d6237af5f",
-   "company": "Seppic Inc",
-   "role": "Stage Data Analyst H/f",
+  "49e0f31479ecfe062fe15f69091c9614": {
+   "id": "49e0f31479ecfe062fe15f69091c9614",
+   "company": "Air Liquide Healthcare",
+   "role": "Stagiaire Controleur Financier",
+   "location": "Paris"
+  },
+  "ecc42054785ed417c4415f2369114fb6": {
+   "id": "ecc42054785ed417c4415f2369114fb6",
+   "company": "Sia Partners",
+   "role": "Final Year Internship - Cio, Data & Ai Advisory",
+   "location": "Paris"
+  },
+  "5a4f3f8aa7c45e90992750dd37542a37": {
+   "id": "5a4f3f8aa7c45e90992750dd37542a37",
+   "company": "Sia Partners",
+   "role": "Final Year Internship - Consultant - Cio, Data & Ai Advisory",
    "location": "Lyon"
-  },
-  "e73a00965d6b3edbbc4d5b4692bcb261": {
-   "id": "e73a00965d6b3edbbc4d5b4692bcb261",
-   "company": "Seppic Inc",
-   "role": "Stage – Développement D’outil Ia & Python Pour La Capture Du Co2 H/f",
-   "location": "Les Loges"
-  },
-  "9bdbd57b77cddd8103ce728f397c3ce5": {
-   "id": "9bdbd57b77cddd8103ce728f397c3ce5",
-   "company": "Artefact",
-   "role": "R&d - Fairness In Deep Learning",
-   "location": "Paris +1"
-  },
-  "c56f928a7ba88931bae9d3766eb1ce14": {
-   "id": "c56f928a7ba88931bae9d3766eb1ce14",
-   "company": "Artefact",
-   "role": "Ai Applied Engineer",
-   "location": "9th Arrondissement Of Paris +2"
   },
   "b19d8c664278a9a4501a8095f2828c9e": {
    "id": "b19d8c664278a9a4501a8095f2828c9e",
@@ -2654,12 +2666,6 @@
    "role": "Balenciaga - Stagiaire Controlling & Consolidation Analyst - Mars 2027 - H/f",
    "location": "Paris"
   },
-  "ef96e1884ae70a2171e78e4ce92a5edc": {
-   "id": "ef96e1884ae70a2171e78e4ce92a5edc",
-   "company": "Sia Partners",
-   "role": "Final Year Internship - Cio, Data & Ai Advisory",
-   "location": "Paris"
-  },
   "7a56271da43c3ea126d6888d4837274e": {
    "id": "7a56271da43c3ea126d6888d4837274e",
    "company": "Sia Partners",
@@ -2670,12 +2676,6 @@
    "id": "16a2c3ac859c46871e681199b4862467",
    "company": "Sia Partners",
    "role": "Final Year Internship Consultant - Banking",
-   "location": "Lyon +1"
-  },
-  "45847451c410f9a1c5daf6e420110190": {
-   "id": "45847451c410f9a1c5daf6e420110190",
-   "company": "Sia Partners",
-   "role": "Final Year Internship - Consultant - Cio, Data & Ai Advisory",
    "location": "Lyon +1"
   },
   "ae4fb0ccb5212556fda166bdb11c8109": {
@@ -2876,6 +2876,12 @@
    "role": "Consultant(e) Stagiaire - Transformation des Systèmes d'Information - Finance - Supply Chain - IBM France - H/F",
    "location": "Paris"
   },
+  "22a14ed09cce10adf378eacec956b705": {
+   "id": "22a14ed09cce10adf378eacec956b705",
+   "company": "IBM",
+   "role": "Consultant.e stagiaire - Transformation digitale du secteur financier - IBM France - H/F",
+   "location": "Paris"
+  },
   "749cef944e81e111c26bf9ead4066807": {
    "id": "749cef944e81e111c26bf9ead4066807",
    "company": "Emerald Global Education GmbH",
@@ -2940,6 +2946,18 @@
    "id": "7b273d5563f8e272d3298e2d435c5fdf",
    "company": "IBM",
    "role": "Apprenti(e) Consultant - Transformation des Systèmes d'Information - Finance - Supply Chain - IBM France - H/F",
+   "location": "Paris"
+  },
+  "3b55d1b126010a78ceea849cd9071a7d": {
+   "id": "3b55d1b126010a78ceea849cd9071a7d",
+   "company": "Sopra Steria",
+   "role": "Stage - Ingénieur/e Business Analyst - Energie & Telecom - Ile De France",
+   "location": "Paris"
+  },
+  "1c2df0f0361515eb7ba029d5d2025356": {
+   "id": "1c2df0f0361515eb7ba029d5d2025356",
+   "company": "sefe",
+   "role": "French Certificates Portfolio & Compliance Specialist",
    "location": "Paris"
   },
   "6749329fd24ab1a95267b861ba12ce2b": {
@@ -3030,12 +3048,6 @@
    "id": "2cb6b3c889e11cc214df266af30e5b95",
    "company": "Unilever",
    "role": "Financial Accountant Foods France",
-   "location": "Paris"
-  },
-  "29d5ab9fbdd2fe47a014ab922540e686": {
-   "id": "29d5ab9fbdd2fe47a014ab922540e686",
-   "company": "Sefe",
-   "role": "French Certificates Portfolio & Compliance Specialist",
    "location": "Paris"
   },
   "d0a004576696eb1e1cdda1838dee6d68": {
@@ -3416,14 +3428,8 @@
    "role": "Stage - Assistant Business Analyst H/f",
    "location": "Paris"
   },
-  "1af783092567ba830b17f0060cc13c54": {
-   "id": "1af783092567ba830b17f0060cc13c54",
-   "company": "Sopra Steria",
-   "role": "Stage - Business Analyst - Services Financiers - Paris",
-   "location": "Paris"
-  },
-  "d65588769aa269a57220bcb85ab7af53": {
-   "id": "d65588769aa269a57220bcb85ab7af53",
+  "21e6b12df2bad448dc4ff1dbb963eca8": {
+   "id": "21e6b12df2bad448dc4ff1dbb963eca8",
    "company": "Eurofins Scientific",
    "role": "Infirmier(e) Préleveur(se) F/h",
    "location": "Saint"
@@ -3530,6 +3536,66 @@
    "role": "Clinical Research Associate (level I Or Ii) - Fsp - Paris, Lyon, Bordeaux",
    "location": "Paris"
   },
+  "10b58852750e9a67e92408951fc06e1c": {
+   "id": "10b58852750e9a67e92408951fc06e1c",
+   "company": "Orange",
+   "role": "Stagiaire Technicien-ne Service Client Sav F/h",
+   "location": "Toulouse"
+  },
+  "79f7f591d947dab5db4cbb9f29d54def": {
+   "id": "79f7f591d947dab5db4cbb9f29d54def",
+   "company": "KONE Corporation",
+   "role": "Technicien Maintenance Ascenseurs H/f À Paris 17e Et Clichy (92)",
+   "location": "Colombes +2"
+  },
+  "b719079179c6ab43873b58b32f74830f": {
+   "id": "b719079179c6ab43873b58b32f74830f",
+   "company": "KONE Corporation",
+   "role": "Technicien Maintenance Ascenseur H/f À L'aéroport Paris-charles-de-gaulle",
+   "location": "Paris"
+  },
+  "5ee779cf449da8254aec2ae78655d58c": {
+   "id": "5ee779cf449da8254aec2ae78655d58c",
+   "company": "KONE Corporation",
+   "role": "Technicien Maintenance Ascenseurs H/f À Vélizy-villacoublay (78)",
+   "location": "Paris"
+  },
+  "a74f8d374fa86281752d9447219acd39": {
+   "id": "a74f8d374fa86281752d9447219acd39",
+   "company": "KONE Corporation",
+   "role": "Technicien Maintenance Ascenseurs H/f À Paris Centre",
+   "location": "Paris"
+  },
+  "fa23fae22bd4dd487d60f90c570727f7": {
+   "id": "fa23fae22bd4dd487d60f90c570727f7",
+   "company": "KONE Corporation",
+   "role": "Technicien Maintenance Ascenseurs H/f À Paris",
+   "location": "Paris"
+  },
+  "8741a15975d2bbf050485d0d1fd1f9c5": {
+   "id": "8741a15975d2bbf050485d0d1fd1f9c5",
+   "company": "Henry Schein",
+   "role": "Technicien De Maintenance Itinérant",
+   "location": "Paris"
+  },
+  "5be267f603355aacb53fa719a8641e0a": {
+   "id": "5be267f603355aacb53fa719a8641e0a",
+   "company": "Demant AS",
+   "role": "Technicien Sav Itinérant H/f",
+   "location": "Paris"
+  },
+  "c1a833e42d24ddf1ac18841265b78faa": {
+   "id": "c1a833e42d24ddf1ac18841265b78faa",
+   "company": "Otis",
+   "role": "Technicien De Maintenance (h/f)",
+   "location": "Lyon"
+  },
+  "4ab07477d6cb91c86db74175ce878b3a": {
+   "id": "4ab07477d6cb91c86db74175ce878b3a",
+   "company": "Aubert & Duval",
+   "role": "Technicien Méthode Maintenance (f/h)",
+   "location": "Fr"
+  },
   "190b9e7b0590006fe14e7b9c7c59e358": {
    "id": "190b9e7b0590006fe14e7b9c7c59e358",
    "company": "Carrier Corporation",
@@ -3572,12 +3638,6 @@
    "role": "Technicien De Maintenance (h/f) - Nsa",
    "location": "Ecoparc"
   },
-  "c7e2e88137a820d1e5a8109957cbde0b": {
-   "id": "c7e2e88137a820d1e5a8109957cbde0b",
-   "company": "Otis",
-   "role": "Technicien De Maintenance (h/f)",
-   "location": "68 Rue De La Folie Regnault"
-  },
   "09acf42a78ed4e6c00310ea2d0fe7cd1": {
    "id": "09acf42a78ed4e6c00310ea2d0fe7cd1",
    "company": "NSA",
@@ -3608,6 +3668,24 @@
    "role": "Alternant Technicien H/f Rennes (35)",
    "location": "Rennes"
   },
+  "42ccfd9c497970fffed13de03f43476c": {
+   "id": "42ccfd9c497970fffed13de03f43476c",
+   "company": "Suez Group",
+   "role": "Technicien assainissement - H/F",
+   "location": "Brie Comte Robert"
+  },
+  "dccba89c0eca3f60306f7ea8e024e1a3": {
+   "id": "dccba89c0eca3f60306f7ea8e024e1a3",
+   "company": "Suez Group",
+   "role": "Electromécanicien H/F",
+   "location": "Trappes"
+  },
+  "c0d70f1a983f94557e7cfc938f7caf93": {
+   "id": "c0d70f1a983f94557e7cfc938f7caf93",
+   "company": "Suez Group",
+   "role": "Technicien de Maintenance électromécanique H/F",
+   "location": "Paris"
+  },
   "d3f6b75a675fdae362336447b1c18c05": {
    "id": "d3f6b75a675fdae362336447b1c18c05",
    "company": "Sysco - Food service, distributors &wholesalers",
@@ -3637,12 +3715,6 @@
    "company": "PPD (Thermo Fisher) UK",
    "role": "Alternant Méthode Maintenance Et Fiabilisation",
    "location": "Bourgoin"
-  },
-  "a8d6cf031260242286c459e6dcf07f58": {
-   "id": "a8d6cf031260242286c459e6dcf07f58",
-   "company": "Suez Group",
-   "role": "Electromécanicien (H/F)",
-   "location": "Chalon Sur Saone"
   },
   "e9ac905b7f1a976079ab7ea1f0edfc8a": {
    "id": "e9ac905b7f1a976079ab7ea1f0edfc8a",
@@ -3944,71 +4016,53 @@
    "role": "Technicien De Maintenance N1",
    "location": "Toulouse"
   },
-  "753fabf75ccb87216701b61fa26adcdb": {
-   "id": "753fabf75ccb87216701b61fa26adcdb",
-   "company": "Airi Quideer",
-   "role": "Chargé(e) De Maintenance Mécanique Pluriannuelle (h/f)",
-   "location": "Richemont"
+  "ebe4a8ceea59374b47742f45c2e9e348": {
+   "id": "ebe4a8ceea59374b47742f45c2e9e348",
+   "company": "PVH Corp.",
+   "role": "Conseiller.ère De Vente - Stage",
+   "location": "ElyséEs"
   },
-  "615c92fa82c3243c277d4196121b8376": {
-   "id": "615c92fa82c3243c277d4196121b8376",
-   "company": "Veolia Environnement SA",
-   "role": "Technicien De Maintenance Électromécanique Itinérant - H/f",
-   "location": "Saint"
+  "be5003b721e5c5cdcec6a8ea10947b2e": {
+   "id": "be5003b721e5c5cdcec6a8ea10947b2e",
+   "company": "Boulanger",
+   "role": "Vendeur Conseil - Cdi Temps Partiel 28h H/f",
+   "location": "Lille"
   },
-  "09350e1cf94b452c92700590b740a449": {
-   "id": "09350e1cf94b452c92700590b740a449",
-   "company": "Sofitel Sydney Wentworth",
-   "role": "Responsable Technique (h/f/x)",
-   "location": "Hauconcourt"
-  },
-  "9224fbb279d186644e3736945f5584b6": {
-   "id": "9224fbb279d186644e3736945f5584b6",
-   "company": "SGS UK",
-   "role": "Technicien En Surveillance Des End Automatisés H/f",
+  "ce209b5cfd3c2dc9743a9b7ae045a3c8": {
+   "id": "ce209b5cfd3c2dc9743a9b7ae045a3c8",
+   "company": "H&M",
+   "role": "Vendeurs (f/h) - Cdd 35h - Villeneuve La Garenne",
    "location": "Paris"
   },
-  "1d4c3c686cbd909f7e86c35829ac62cd": {
-   "id": "1d4c3c686cbd909f7e86c35829ac62cd",
-   "company": "Rotork Australia",
-   "role": "Alternant(e) Technicien(ne) Service Et Maintenance Industrielle (h/f)",
+  "4e6629cc933d7e35152194b3e3eb7b0c": {
+   "id": "4e6629cc933d7e35152194b3e3eb7b0c",
+   "company": "H&M",
+   "role": "Conseiller(ère) De Vente - 16h Cdi H/f/x",
    "location": "Paris"
   },
-  "b15c3c85d572da7ca9e551b0c23f889d": {
-   "id": "b15c3c85d572da7ca9e551b0c23f889d",
-   "company": "Nordex SE",
-   "role": "Technicien De Maintenance Préventive Itinérant",
-   "location": "Ardennes"
+  "d3b48e837ea9b5fa1d54541a37feca39": {
+   "id": "d3b48e837ea9b5fa1d54541a37feca39",
+   "company": "Mango",
+   "role": "Multifunctional Sales Associate",
+   "location": "Lille"
   },
-  "41d0adf6f326b69a2dd49311a2db80b8": {
-   "id": "41d0adf6f326b69a2dd49311a2db80b8",
-   "company": "Keolis",
-   "role": "Technicien De Maintenance Ferroviaire F/h",
-   "location": "Paris"
-  },
-  "3c5764789947f6da2d3ccc999bb9a597": {
-   "id": "3c5764789947f6da2d3ccc999bb9a597",
-   "company": "Mt",
-   "role": "Ingénieur Service Terrain - Analyse Thermique (h/f)",
+  "e41a9757d0249d947eda9a921f4e6342": {
+   "id": "e41a9757d0249d947eda9a921f4e6342",
+   "company": "Under Armour",
+   "role": "Sales Associate (h/f), Pt (30 Hours) - Lyon",
    "location": "Lyon"
   },
-  "513c4553c11ac5f9a1de682f8aa77235": {
-   "id": "513c4553c11ac5f9a1de682f8aa77235",
-   "company": "Equinix",
-   "role": "Technicien(ne) De Maintenance Multitechnique – Cdd",
+  "6683bc51b0a97b245cd40b6aa64f2e7c": {
+   "id": "6683bc51b0a97b245cd40b6aa64f2e7c",
+   "company": "Conforama",
+   "role": "Vendeur (h/f) - Cdd",
    "location": "Paris"
   },
-  "713c9917c0d7d00870e0a020109cf100": {
-   "id": "713c9917c0d7d00870e0a020109cf100",
-   "company": "RATP",
-   "role": "Mainteneur : Maintenance L14 - Service Mixte F/h",
+  "cbc7aee6b660ffc832d53a5fa5672460": {
+   "id": "cbc7aee6b660ffc832d53a5fa5672460",
+   "company": "External Career Site PROSOL",
+   "role": "Vendeur h/f",
    "location": "Paris"
-  },
-  "3a9b31e0791c227937c8a8ebd7a4c643": {
-   "id": "3a9b31e0791c227937c8a8ebd7a4c643",
-   "company": "Eiffage",
-   "role": "Technicien De Maintenance Cvc ( 40 ) F/h",
-   "location": "Bordeaux"
   },
   "72d3c106caf0d33a494ea00ecff5b104": {
    "id": "72d3c106caf0d33a494ea00ecff5b104",
@@ -4016,23 +4070,11 @@
    "role": "Vendeur h/f",
    "location": "Paris"
   },
-  "84f279040e6f463cd0499468f1f1c9d9": {
-   "id": "84f279040e6f463cd0499468f1f1c9d9",
-   "company": "Mango",
-   "role": "Multifunctional Sales Associate",
-   "location": "Paris"
-  },
   "309f5e7ad482370788dd81f6c64cd48f": {
    "id": "309f5e7ad482370788dd81f6c64cd48f",
    "company": "APM.MC Australia",
    "role": "Apm Monaco -conseiller/ère De Vente (h/f) - Cdi Temps-plein - Champs Elysées",
    "location": "Paris"
-  },
-  "c84e9a8ab18c0ec5777c63d1145cef1a": {
-   "id": "c84e9a8ab18c0ec5777c63d1145cef1a",
-   "company": "External Career Site PROSOL",
-   "role": "Vendeur h/f",
-   "location": "Annecy"
   },
   "b2cbe3c93d79485ca0b8332e2352ab22": {
    "id": "b2cbe3c93d79485ca0b8332e2352ab22",
@@ -4093,12 +4135,6 @@
    "company": "Cultura / Cultura Group",
    "role": "Conseiller De Vente Livre (h/f)",
    "location": "Paris"
-  },
-  "ad1b1cc20f2fc3129bda16ad06caf2e5": {
-   "id": "ad1b1cc20f2fc3129bda16ad06caf2e5",
-   "company": "H&M",
-   "role": "Conseiller(ère) De Vente - 16h Cdi H/f/x",
-   "location": "Nice"
   },
   "be29f43343ed8d1bcdfbc68bbac69b29": {
    "id": "be29f43343ed8d1bcdfbc68bbac69b29",
@@ -4460,35 +4496,23 @@
    "role": "Cdi - Conseiller De Vente (h/f/x) 15h - Outlet Roubaix",
    "location": "Lille"
   },
-  "42f6609c40122f90d3145231f0d5b924": {
-   "id": "42f6609c40122f90d3145231f0d5b924",
-   "company": "Cultura / Cultura Group",
-   "role": "Conseiller De Vente Livre (f/h) - Cdd",
-   "location": "Lille"
+  "66cfe26fd340bf64765a096a6bdd9398": {
+   "id": "66cfe26fd340bf64765a096a6bdd9398",
+   "company": "Valeor",
+   "role": "Directeur De Magasin Adjoint H/f",
+   "location": "Aasgard Amiens"
   },
-  "066fd668bfa57290064c580753e70476": {
-   "id": "066fd668bfa57290064c580753e70476",
-   "company": "Gianni Versace",
-   "role": "Cdd 35h (shop Sales Associate) - Galeries Lafayette Accesoires",
+  "e5ac07490d62449faba1201fc68e2fd3": {
+   "id": "e5ac07490d62449faba1201fc68e2fd3",
+   "company": "Fever",
+   "role": "Junior Event Producer",
    "location": "Paris"
   },
-  "e8ea11e9d412c484d20f447b67b5d9e6": {
-   "id": "e8ea11e9d412c484d20f447b67b5d9e6",
-   "company": "Nike Inc",
-   "role": "Athlete Nike (vendeur.se En Magasin) – H / F Cdi 25h",
+  "d83dbb8d62dee91f4ab460c276c5a5be": {
+   "id": "d83dbb8d62dee91f4ab460c276c5a5be",
+   "company": "Sopra Steria",
+   "role": "Executive Assistant",
    "location": "Paris"
-  },
-  "f0b1b8214a5fd3f2e433bb6cad268dba": {
-   "id": "f0b1b8214a5fd3f2e433bb6cad268dba",
-   "company": "Swarovski Australia",
-   "role": "Stage - Conseiller De Vente (f/h/x) 35h - Centre Commerciale Forum Des Halles",
-   "location": "Paris"
-  },
-  "5a3a774c8de08ab3dd2d8972c2899de4": {
-   "id": "5a3a774c8de08ab3dd2d8972c2899de4",
-   "company": "La Casa de las Carcasas",
-   "role": "Vendeur (h/f) - Cdd 24h - Louvroil",
-   "location": "🇫🇷 Louvroil"
   },
   "0925aa61affe6a8167d4221352c45cd1": {
    "id": "0925aa61affe6a8167d4221352c45cd1",
@@ -4772,12 +4796,6 @@
    "role": "Assistant Marketing F/h - Stage F/h/nb",
    "location": "Paris"
   },
-  "9abbb3e7a2440a417416fa1768283bbc": {
-   "id": "9abbb3e7a2440a417416fa1768283bbc",
-   "company": "Valeor",
-   "role": "Directeur De Magasin Adjoint H/f",
-   "location": "AäSgard Lorient"
-  },
   "0fff31d10311ee9ef62d3bc3d1a7a98e": {
    "id": "0fff31d10311ee9ef62d3bc3d1a7a98e",
    "company": "Private Equity Insights",
@@ -4848,12 +4866,6 @@
    "id": "8b3d3d88cddd345b62fdb77b0a12cdb2",
    "company": "PepsiCo Inc",
    "role": "Coordinateur Pénalités Et Litiges Logistiques, Cdd, H/f",
-   "location": "Paris"
-  },
-  "5570b0dd393518292ffa5a53f053291f": {
-   "id": "5570b0dd393518292ffa5a53f053291f",
-   "company": "Sopra Steria",
-   "role": "Executive Assistant",
    "location": "Paris"
   },
   "e3ecb0d5669ccefbf5fd43f2304c9184": {
@@ -4963,12 +4975,6 @@
    "company": "Rexel",
    "role": "Chargé(e) Administratif Rh F/h - 69",
    "location": "Lyon"
-  },
-  "5025756e69c197bba9ec322716ee5582": {
-   "id": "5025756e69c197bba9ec322716ee5582",
-   "company": "Intermarche",
-   "role": "Coordinateur Approvisionnement Gel F/h",
-   "location": "Vert"
   }
  }
 }
