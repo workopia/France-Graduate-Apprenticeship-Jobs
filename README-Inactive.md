@@ -12375,4 +12375,47 @@
 <tr><td>Valeor</td><td>Directeur De Magasin Adjoint H/f</td><td>AäSgard Lorient</td><td>2026-12-18</td></tr>
 <tr><td>Sopra Steria</td><td>Executive Assistant</td><td>Paris</td><td>2026-12-18</td></tr>
 <tr><td>Intermarche</td><td>Coordinateur Approvisionnement Gel F/h</td><td>Vert</td><td>2026-12-18</td></tr>
+<tr><td>Tiffany 2</td><td>Internship - Public Relations Coordinator Europe (f/m)</td><td>Paris</td><td>2026-12-19</td></tr>
+<tr><td>TotalEnergies</td><td>Stagiaire Qualité</td><td>France</td><td>2026-12-19</td></tr>
+<tr><td>Reckitt</td><td>Mkt Intern Ifcn</td><td>Massy</td><td>2026-12-19</td></tr>
+<tr><td>ANINE BING</td><td>Intern Designer (woven - Wrtw)</td><td>Paris</td><td>2026-12-19</td></tr>
+<tr><td>Entrust</td><td>Applied Science Intern - Paris, France</td><td>Paris (Onfido)</td><td>2026-12-19</td></tr>
+<tr><td>Cadence Design Systems</td><td>Physical Security Engineer - Internship</td><td>Cesson Sevigne 01 +1</td><td>2026-12-19</td></tr>
+<tr><td>Cadence Design Systems</td><td>Digital Verification Intern</td><td>Cesson Sevigne 01 +1</td><td>2026-12-19</td></tr>
+<tr><td>Sonepar Group</td><td>Business Law Intern</td><td>Paris</td><td>2026-12-19</td></tr>
+<tr><td>Honeywell Aerospace</td><td>Apprenti Ingénieur – H/f</td><td>Toulouse</td><td>2026-12-19</td></tr>
+<tr><td>dacia</td><td>Cs27 Bac+5 - Développement Logiciel Pour Réaliser Des Mesures Eis D’une Batterie Haute Tension Dans Le Calculateur Bms (h/f)</td><td>Paris</td><td>2026-12-19</td></tr>
+<tr><td>Arabelle Solutions</td><td>Ingénieur Développement Logiciel – Alspa Ingenierie Controcad (h/f)</td><td>Paris</td><td>2026-12-19</td></tr>
+<tr><td>AXA UK</td><td>Stagiaire Actuaire / Data Scientist (f/h) - Stage</td><td>Nanterre +1</td><td>2026-12-19</td></tr>
+<tr><td>Novartis</td><td>Stg - Ai Solutions & Automation Engineer</td><td>Paris</td><td>2026-12-19</td></tr>
+<tr><td>VIE-INDIA</td><td>#digitalcampus Ai Platform Engineer H/f</td><td>Marseille Area</td><td>2026-12-19</td></tr>
+<tr><td>dacia</td><td>Data Scientist/analyst - Bac +5 - Stage (h/f)</td><td>Boulogne-Billancourt +1</td><td>2026-12-19</td></tr>
+<tr><td>Valeo Service</td><td>Stage : Innovation Lab Designer – Ai & Creative Exploration (f/h)</td><td>Paris</td><td>2026-12-19</td></tr>
+<tr><td>Valeo Service</td><td>Stage De Recherche : Ia Agentique & Compression De Modèles Edge Ai (f/h)</td><td>Paris</td><td>2026-12-19</td></tr>
+<tr><td>Synechron</td><td>Business Analyst - Front Office - (f/h/x)</td><td>Paris</td><td>2026-12-19</td></tr>
+<tr><td>Hermès International</td><td>Stage - Assistant Business Analyst H/f</td><td>Paris</td><td>2026-12-19</td></tr>
+<tr><td>Suez Group</td><td>Technicien de maintenance (H/F)</td><td>Lyon</td><td>2026-12-19</td></tr>
+<tr><td>Bosch Group</td><td>Technicien De Maintenance Chauffage / Froid Caen F/h/n</td><td>Caen</td><td>2026-12-19</td></tr>
+<tr><td>Hitachi Metals</td><td>Responsable De Travaux D’installation</td><td>Paris</td><td>2026-12-19</td></tr>
+<tr><td>Intermarche</td><td>Technicien(ne) De Maintenance H/f</td><td>Rennes</td><td>2026-12-19</td></tr>
+<tr><td>Intermarche</td><td>Technicien De Maintenance H/f (35h - Matin/après-midi)</td><td>Cornillé</td><td>2026-12-19</td></tr>
+<tr><td>KONE France</td><td>Spécialiste Travaux / Réparateur Maintenance Ascenseurs (h/f)</td><td>Paris</td><td>2026-12-19</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Electromécanicien (h/f)</td><td>Toulouse</td><td>2026-12-19</td></tr>
+<tr><td>KONE France</td><td>Technicien De Maintenance Ascenseurs H/f</td><td>Sainghin-En-MéLantois</td><td>2026-12-19</td></tr>
+<tr><td>Siemens AG</td><td>Technicien Maintenance En Systèmes De Sécurité Incendie (ssi) Et Sûreté 33 H/f</td><td>Bordeaux</td><td>2026-12-19</td></tr>
+<tr><td>Eiffage</td><td>Technicien De Maintenance Électricité Ht F/h</td><td>Lyon</td><td>2026-12-19</td></tr>
+<tr><td>Howmet Aerospace</td><td>Technicien De Maintenance N1</td><td>Toulouse</td><td>2026-12-19</td></tr>
+<tr><td>Howmet International</td><td>Technicien De Maintenance N1</td><td>Toulouse</td><td>2026-12-19</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate</td><td>Lille</td><td>2026-12-19</td></tr>
+<tr><td>Grand Frais</td><td>Vendeur h/f</td><td>Paris</td><td>2026-12-19</td></tr>
+<tr><td>Boulanger</td><td>Vendeur Conseil - Cdd Temps Partiel H/f</td><td>Nice</td><td>2026-12-19</td></tr>
+<tr><td>Cultura / Cultura Group</td><td>Conseiller(e) De Vente Pce</td><td>Paris</td><td>2026-12-19</td></tr>
+<tr><td>Unibail-Rodamco-Westfield</td><td>Stagiaire Analyste Développement Retail France – (f/h)</td><td>Urw</td><td>2026-12-19</td></tr>
+<tr><td>Boulanger</td><td>Vendeur Conseil - Cdd Temps Plein H/f</td><td>Paris</td><td>2026-12-19</td></tr>
+<tr><td>H&M</td><td>Vendeurs (f/h) - Cdd 35h - Villeneuve D'ascq</td><td>Lille</td><td>2026-12-19</td></tr>
+<tr><td>H&M</td><td>Vendeurs (f/h) - Cdi 25h - Arcueil</td><td>Paris</td><td>2026-12-19</td></tr>
+<tr><td>La Casa de las Carcasas</td><td>Vendeur (h/f) - Cdi 20h - Levallois</td><td>Paris</td><td>2026-12-19</td></tr>
+<tr><td>Swarovski Australia</td><td>Cdi - Conseiller De Vente (h/f/x) 15h - Outlet Roubaix</td><td>Lille</td><td>2026-12-19</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Assistant(e) Administratif & Commercial H/f</td><td>Lyon</td><td>2026-12-19</td></tr>
+<tr><td>Rexel</td><td>Chargé(e) Administratif Rh F/h - 69</td><td>Lyon</td><td>2026-12-19</td></tr>
 </table>
