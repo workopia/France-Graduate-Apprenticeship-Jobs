@@ -12418,4 +12418,39 @@
 <tr><td>Swarovski Australia</td><td>Cdi - Conseiller De Vente (h/f/x) 15h - Outlet Roubaix</td><td>Lille</td><td>2026-12-19</td></tr>
 <tr><td>Veolia Environnement SA</td><td>Assistant(e) Administratif & Commercial H/f</td><td>Lyon</td><td>2026-12-19</td></tr>
 <tr><td>Rexel</td><td>Chargé(e) Administratif Rh F/h - 69</td><td>Lyon</td><td>2026-12-19</td></tr>
+<tr><td>SAP SE</td><td>Internship - Solution Sales Executive F/m</td><td>Levallois +1</td><td>2026-12-20</td></tr>
+<tr><td>Harmattan AI</td><td>Hr People Ops Intern</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Summitonevanderbilt</td><td>Marketing & Sales Intern</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Sopra Steria</td><td>Stage Démonstrateur Scada / Smart Factory - Colomiers</td><td>Toulouse</td><td>2026-12-20</td></tr>
+<tr><td>Coty</td><td>Apprentice / Global Merchandising - Hugo Boss And/or Core Brands Fragrances</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>NBC UNIVERSAL</td><td>Operations Apprentice</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>THALES</td><td>Stage – Ingénieur Fiabilisation Et Industrialisation D’outils D’ingénierie – F/h</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>HelloFresh</td><td>Growth Strategy Data Analyst - Intern (M/F/N)</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Hitachi Rail GTS France SAS</td><td>Stage – Ingénieur Data Scientist Agentic Ai H/f</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Hitachi Rail GTS France SAS</td><td>Stage – Ingénieur Agentic Ai Optimisation Trafic Ferroviaire H/f</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Harmattan AI</td><td>Radar Algorithm Engineer – Data Fusion</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Talan</td><td>Ingénieur De Développement Nlp/llm F/h</td><td>Lyon +1</td><td>2026-12-20</td></tr>
+<tr><td>Hitachi Metals</td><td>Stage – Ingénieur Ia / Computer Vision – Génération De Données Vidéos Synthétiques H/f</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>GE HealthCare Technologies</td><td>Ingénieur(e) Doctorant(e) Cifre — Intelligence Artificielle Pour La Mammographie</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Accor</td><td>B2B Sales & Care – Business Analyst Intern - M/F/X</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Sopra Steria</td><td>Business Analyst - Energie & Telecom - Nantes</td><td>Saint</td><td>2026-12-20</td></tr>
+<tr><td>Synechron</td><td>Business Analyst - Risk - Paris (f/h/x)</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Otis</td><td>Régleur (h/f)</td><td>Lyon</td><td>2026-12-20</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Technicien De Maintenance (f/h/x)</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Fortrea</td><td>Site Budget & Contract Maintenance Specialist - Fsp</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Bosch Group</td><td>Technicien Réparateur Sav Power Tools (h/f/n)</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Technicien De Maintenance (h/f/nb)</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Boulanger</td><td>Vendeur Conseil - Cdd H/f</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Boulanger</td><td>Vendeur / Vendeuse Cdd - Temps Partiel [30 Heures ] (h/f)</td><td>Nice</td><td>2026-12-20</td></tr>
+<tr><td>H&M</td><td>Vendeurs (f/h) - Cdd 35h - Parly</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>H&M</td><td>Vendeurs (f/h) - Cdd 35h - Belle Epine</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>VF Corporation</td><td>Sales Associate - Vendeur (h/f) Cdi 35h - Vans - Les Clayes-sous-bois</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>santecie</td><td>Assistant(e) Administratif(ve)</td><td>Champigny Sur Marne</td><td>2026-12-20</td></tr>
+<tr><td>SEDGWICK</td><td>Coordinateur Compétences & Habilitations H/f</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Chanel</td><td>Stage - Assistant(e) Juridique Marché France H/f - Juillet 2027</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Wondergroupcareers</td><td>Assistant Achats</td><td>Paris</td><td>2026-12-20</td></tr>
+<tr><td>Medpace</td><td>Administrative Assistant - Contracts Team</td><td>Lyon +1</td><td>2026-12-20</td></tr>
+<tr><td>Repco Australia - A Division of GPC Asia Pacific</td><td>Assistant Administratif Sav H/f</td><td>Tours</td><td>2026-12-20</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Assistant Technico Administratif H/f</td><td>Aix En Provence</td><td>2026-12-20</td></tr>
 </table>
