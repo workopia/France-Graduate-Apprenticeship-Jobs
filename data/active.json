@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-20",
- "count": 826,
+ "asOf": "2026-12-21",
+ "count": 816,
  "jobs": {
   "f5420601c5d989cc79ed8d24907f5f15": {
    "id": "f5420601c5d989cc79ed8d24907f5f15",
@@ -800,48 +800,6 @@
    "role": "Apprenti(e) Gouvernant(e) (h/f)",
    "location": "Paris"
   },
-  "b193db2199317c9b3fd20836728a5640": {
-   "id": "b193db2199317c9b3fd20836728a5640",
-   "company": "Siemens",
-   "role": "Apprenti Ingénieur Essais Ferroviaires F/H",
-   "location": "Paris"
-  },
-  "a919bab955863eeb46583a05aaa52450": {
-   "id": "a919bab955863eeb46583a05aaa52450",
-   "company": "Siemens",
-   "role": "Apprenti(e) Ingénieur(e) Automaticien Essais / Ingénieur(e) IVV (F/H)",
-   "location": "Paris"
-  },
-  "b8f0e039b9147b666a02132db7f19b38": {
-   "id": "b8f0e039b9147b666a02132db7f19b38",
-   "company": "Honeywell Aerospace",
-   "role": "Apprenti Technicien – H/f",
-   "location": "Toulouse"
-  },
-  "675561c05534dd58223118230ad11a7f": {
-   "id": "675561c05534dd58223118230ad11a7f",
-   "company": "Honeywell International",
-   "role": "Apprenti Ingénieur – H/f",
-   "location": "Toulouse"
-  },
-  "a997daef8283aa318189a060f64bfa1d": {
-   "id": "a997daef8283aa318189a060f64bfa1d",
-   "company": "Malt",
-   "role": "Data Protection And Compliance Legal - Apprenticeship",
-   "location": "Paris"
-  },
-  "1a79cf3cff77857522df4793e9489ecb": {
-   "id": "1a79cf3cff77857522df4793e9489ecb",
-   "company": "SAP SE",
-   "role": "Apprenticeship - Sales Executive Associate F/m",
-   "location": "Paris"
-  },
-  "c7da50b97a10b085c8a10c849b6c8226": {
-   "id": "c7da50b97a10b085c8a10c849b6c8226",
-   "company": "Dyson",
-   "role": "E-commerce Apprentice",
-   "location": "Paris"
-  },
   "49a68ca35ea6b68a7cbbda4edce5a768": {
    "id": "49a68ca35ea6b68a7cbbda4edce5a768",
    "company": "TotalEnergies",
@@ -1352,12 +1310,6 @@
    "role": "Graduate Software Engineer, Open Source And Linux, Canonical Ubuntu",
    "location": "France"
   },
-  "6b45a90d2dbd6fb06c9b085fc2bbe6a0": {
-   "id": "6b45a90d2dbd6fb06c9b085fc2bbe6a0",
-   "company": "ATR (Airbus/Leonardo)",
-   "role": "Early Career - Embedded Software Engineer (m/f)",
-   "location": "Toulouse"
-  },
   "2c3b6e831993f3e08ea5f9e7d3423861": {
    "id": "2c3b6e831993f3e08ea5f9e7d3423861",
    "company": "ADP",
@@ -1411,6 +1363,12 @@
    "company": "Thales Group",
    "role": "Swe - Inégnieur En Développement Logiciel (f/h)",
    "location": "Mantes La Jolie"
+  },
+  "6b8bacef4f04ac505faccdb64d11877d": {
+   "id": "6b8bacef4f04ac505faccdb64d11877d",
+   "company": "CGI",
+   "role": "Développeur(se) Back-end Java (cloud Aws / Kubernetes / Azure) F/h",
+   "location": "Paris"
   },
   "cbdfd1e2b04960577de2f31c9123aa4f": {
    "id": "cbdfd1e2b04960577de2f31c9123aa4f",
@@ -1838,12 +1796,6 @@
    "role": "Stage - Développement Web React F/h",
    "location": "Paris"
   },
-  "7aa0089b8d743978df53471f0335d859": {
-   "id": "7aa0089b8d743978df53471f0335d859",
-   "company": "THALES",
-   "role": "Stage – Ingénieur Cybersécurité Logicielle & Obfuscation D’exécutables – F/h",
-   "location": "Paris"
-  },
   "0bbd9f4d0f19b4c7272a623614ea9f1c": {
    "id": "0bbd9f4d0f19b4c7272a623614ea9f1c",
    "company": "nowtilus.tv",
@@ -2083,6 +2035,12 @@
    "company": "NIQ",
    "role": "Niq Early Career Program: Stage - Business & Data Analyst F/h",
    "location": "Paris"
+  },
+  "704fdf75ef291ad6d46060e796c99959": {
+   "id": "704fdf75ef291ad6d46060e796c99959",
+   "company": "AbbVie",
+   "role": "Ai And Data Transfer Specialist",
+   "location": "Martillac"
   },
   "b885130a753a484b37e9dff7b56db180": {
    "id": "b885130a753a484b37e9dff7b56db180",
@@ -2558,12 +2516,6 @@
    "role": "Gnc Engineer - Reinforcement Learning",
    "location": "Paris"
   },
-  "74eee9df5a32c96266aa3265374ef2af": {
-   "id": "74eee9df5a32c96266aa3265374ef2af",
-   "company": "Hitachi Rail GTS France SAS",
-   "role": "Stage – Ingénieur Data Scientist Et Simulation H/f",
-   "location": "Paris"
-  },
   "49e0f31479ecfe062fe15f69091c9614": {
    "id": "49e0f31479ecfe062fe15f69091c9614",
    "company": "Air Liquide Healthcare",
@@ -2814,18 +2766,6 @@
    "id": "06182101f48bd5591a9c5193dee52786",
    "company": "Accenture",
    "role": "Consultant Stagiaire Financial Services - Banking & Capital Markets - F/h",
-   "location": "Paris"
-  },
-  "d2ffd71532242f618d3a271934d5b2e7": {
-   "id": "d2ffd71532242f618d3a271934d5b2e7",
-   "company": "Hilton Worldwide",
-   "role": "Intern Income Auditor",
-   "location": "Paris"
-  },
-  "65f4f263ffe56b3bf2985511f094fa51": {
-   "id": "65f4f263ffe56b3bf2985511f094fa51",
-   "company": "Hilton",
-   "role": "Intern Income Auditor",
    "location": "Paris"
   },
   "84023ad1e442646887e01094e766feb4": {
@@ -3596,6 +3536,12 @@
    "role": "Electromécanicien F/h",
    "location": "La Possession"
   },
+  "a8d6cf031260242286c459e6dcf07f58": {
+   "id": "a8d6cf031260242286c459e6dcf07f58",
+   "company": "Suez Group",
+   "role": "Electromécanicien (H/F)",
+   "location": "Chalon Sur Saone"
+  },
   "0139d6711a737cfc22f08913d9e855f4": {
    "id": "0139d6711a737cfc22f08913d9e855f4",
    "company": "Bluegreen Vacations",
@@ -3751,12 +3697,6 @@
    "company": "Suez Group",
    "role": "Technicien assainissement - H/F",
    "location": "Brie Comte Robert"
-  },
-  "dccba89c0eca3f60306f7ea8e024e1a3": {
-   "id": "dccba89c0eca3f60306f7ea8e024e1a3",
-   "company": "Suez Group",
-   "role": "Electromécanicien H/F",
-   "location": "Trappes"
   },
   "c0d70f1a983f94557e7cfc938f7caf93": {
    "id": "c0d70f1a983f94557e7cfc938f7caf93",
@@ -3997,6 +3937,12 @@
    "company": "STMicroelectronics",
    "role": "Technicien De Maintenance Implant Équipe 2x8 F/h",
    "location": "Rousset"
+  },
+  "bd693d5f247c191ede4b6ae99bb10649": {
+   "id": "bd693d5f247c191ede4b6ae99bb10649",
+   "company": "Cultura / Cultura Group",
+   "role": "Conseiller De Vente Service H/f",
+   "location": "Lyon"
   },
   "22e313a3b6712ea2ffdf1068e7bb3e20": {
    "id": "22e313a3b6712ea2ffdf1068e7bb3e20",
@@ -4471,12 +4417,6 @@
    "company": "Nike Inc",
    "role": "Athlete Nike (vendeur En Magasin) – H / F Cdd 30h",
    "location": "Bordeaux"
-  },
-  "72fa2b1347b1763935804d87c9acd969": {
-   "id": "72fa2b1347b1763935804d87c9acd969",
-   "company": "Gucci",
-   "role": "Gucci - Vendeur / Vendeuse - Montaigne",
-   "location": "Paris"
   },
   "de643aa0cd2eb8ed60dda2334b093389": {
    "id": "de643aa0cd2eb8ed60dda2334b093389",

@@ -12453,4 +12453,18 @@
 <tr><td>Medpace</td><td>Administrative Assistant - Contracts Team</td><td>Lyon +1</td><td>2026-12-20</td></tr>
 <tr><td>Repco Australia - A Division of GPC Asia Pacific</td><td>Assistant Administratif Sav H/f</td><td>Tours</td><td>2026-12-20</td></tr>
 <tr><td>Veolia Environnement SA</td><td>Assistant Technico Administratif H/f</td><td>Aix En Provence</td><td>2026-12-20</td></tr>
+<tr><td>Siemens</td><td>Apprenti Ingénieur Essais Ferroviaires F/H</td><td>Paris</td><td>2026-12-21</td></tr>
+<tr><td>Siemens</td><td>Apprenti(e) Ingénieur(e) Automaticien Essais / Ingénieur(e) IVV (F/H)</td><td>Paris</td><td>2026-12-21</td></tr>
+<tr><td>Honeywell Aerospace</td><td>Apprenti Technicien – H/f</td><td>Toulouse</td><td>2026-12-21</td></tr>
+<tr><td>Honeywell International</td><td>Apprenti Ingénieur – H/f</td><td>Toulouse</td><td>2026-12-21</td></tr>
+<tr><td>Malt</td><td>Data Protection And Compliance Legal - Apprenticeship</td><td>Paris</td><td>2026-12-21</td></tr>
+<tr><td>SAP SE</td><td>Apprenticeship - Sales Executive Associate F/m</td><td>Paris</td><td>2026-12-21</td></tr>
+<tr><td>Dyson</td><td>E-commerce Apprentice</td><td>Paris</td><td>2026-12-21</td></tr>
+<tr><td>ATR (Airbus/Leonardo)</td><td>Early Career - Embedded Software Engineer (m/f)</td><td>Toulouse</td><td>2026-12-21</td></tr>
+<tr><td>THALES</td><td>Stage – Ingénieur Cybersécurité Logicielle & Obfuscation D’exécutables – F/h</td><td>Paris</td><td>2026-12-21</td></tr>
+<tr><td>Hitachi Rail GTS France SAS</td><td>Stage – Ingénieur Data Scientist Et Simulation H/f</td><td>Paris</td><td>2026-12-21</td></tr>
+<tr><td>Hilton Worldwide</td><td>Intern Income Auditor</td><td>Paris</td><td>2026-12-21</td></tr>
+<tr><td>Hilton</td><td>Intern Income Auditor</td><td>Paris</td><td>2026-12-21</td></tr>
+<tr><td>Suez Group</td><td>Electromécanicien H/F</td><td>Trappes</td><td>2026-12-21</td></tr>
+<tr><td>Gucci</td><td>Gucci - Vendeur / Vendeuse - Montaigne</td><td>Paris</td><td>2026-12-21</td></tr>
 </table>
