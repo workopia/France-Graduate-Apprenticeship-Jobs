@@ -12467,4 +12467,29 @@
 <tr><td>Hilton</td><td>Intern Income Auditor</td><td>Paris</td><td>2026-12-21</td></tr>
 <tr><td>Suez Group</td><td>Electromécanicien H/F</td><td>Trappes</td><td>2026-12-21</td></tr>
 <tr><td>Gucci</td><td>Gucci - Vendeur / Vendeuse - Montaigne</td><td>Paris</td><td>2026-12-21</td></tr>
+<tr><td>Sia Partners</td><td>Stage De Fin D'études - Cybersecurity & Ai Trust</td><td>Paris</td><td>2026-12-22</td></tr>
+<tr><td>Egis Group</td><td>Stage Bac+5 - Etudes Fonctionnelles Et Exploitation Des Transports - H/f</td><td>Paris</td><td>2026-12-22</td></tr>
+<tr><td>Egis in ANZ</td><td>Stage Bac+5 - Etudes Fonctionnelles Et Exploitation Des Transports - H/f</td><td>Paris</td><td>2026-12-22</td></tr>
+<tr><td>Intermarche</td><td>Stage - Chargé D'etudes Qualité H/f</td><td>Vert</td><td>2026-12-22</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Apprenti(e) Gouvernant(e) (h/f)</td><td>Paris</td><td>2026-12-22</td></tr>
+<tr><td>Suez Group</td><td>Stagiaire Ingénieur Etude GC (H/F)</td><td>Paris</td><td>2026-12-22</td></tr>
+<tr><td>THALES</td><td>Stage : Ingénieur Électronique Informatique F/m</td><td>Marseille</td><td>2026-12-22</td></tr>
+<tr><td>THALES</td><td>Ingénieur Développement Logiciel Segment Sol - F/h</td><td>Toulouse</td><td>2026-12-22</td></tr>
+<tr><td>Siemens Mobility SAS</td><td>Stage - Développement Web React F/h</td><td>Paris</td><td>2026-12-22</td></tr>
+<tr><td>CMA CGM Group</td><td>Stagiaire Data Scientist - Prédiction Des Taux De Fret</td><td>Marseille</td><td>2026-12-22</td></tr>
+<tr><td>Orange</td><td>Stage - Ingénieur Ia Jumeau Numérique Du Réseau F/h</td><td>Paris</td><td>2026-12-22</td></tr>
+<tr><td>Jobgether</td><td>Ai Research Lab Co-founder / Cto</td><td>France</td><td>2026-12-22</td></tr>
+<tr><td>Onepoint</td><td>Stage De Fin D'études - Ingénieur Ia Agentique F/h</td><td>Paris</td><td>2026-12-22</td></tr>
+<tr><td>Thales Group</td><td>Stage – Ingénieur Robustesse De L’explicabilité (xai) Face Aux Attaques Adversariales En Vision Par Ordinateur (h/f) - 6 Mois</td><td>Paris</td><td>2026-12-22</td></tr>
+<tr><td>Philips Healthcare</td><td>Stage Ai Scientist – Medical Synthetic Data Generation</td><td>Paris</td><td>2026-12-22</td></tr>
+<tr><td>Safran</td><td>Junior Deep Learning Scientist (h/f)</td><td>Paris</td><td>2026-12-22</td></tr>
+<tr><td>Harmattan AI</td><td>Gnc Engineer - Reinforcement Learning</td><td>Paris</td><td>2026-12-22</td></tr>
+<tr><td>Talan</td><td>Business Analyst Trade Finance - H/f</td><td>Paris</td><td>2026-12-22</td></tr>
+<tr><td>Thermo Fisher Scientific</td><td>Clinical Research Associate (level I Or Ii) - Fsp - Paris, Lyon, Bordeaux</td><td>Paris</td><td>2026-12-22</td></tr>
+<tr><td>KONE Corporation</td><td>Technicien De Maintenance Ascenseurs H/f</td><td>Lyon</td><td>2026-12-22</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien Usines Exploitation (h/f)</td><td>Nevers</td><td>2026-12-22</td></tr>
+<tr><td>STMicroelectronics</td><td>Technicien De Maintenance Implant Équipe 2x8 F/h</td><td>Rousset</td><td>2026-12-22</td></tr>
+<tr><td>APM.MC Australia</td><td>Conseiller/ère De Vente (h/f) - Cdi Temps-plein - Beaugrenelle</td><td>Paris</td><td>2026-12-22</td></tr>
+<tr><td>Nike Inc</td><td>Athlete Nike (vendeur En Magasin) – H / F Cdd 30h</td><td>Bordeaux</td><td>2026-12-22</td></tr>
+<tr><td>Roche</td><td>Assistant Administrative (f/h/d)</td><td>Grenoble</td><td>2026-12-22</td></tr>
 </table>
