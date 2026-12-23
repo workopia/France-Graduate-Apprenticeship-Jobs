@@ -12492,4 +12492,62 @@
 <tr><td>APM.MC Australia</td><td>Conseiller/ère De Vente (h/f) - Cdi Temps-plein - Beaugrenelle</td><td>Paris</td><td>2026-12-22</td></tr>
 <tr><td>Nike Inc</td><td>Athlete Nike (vendeur En Magasin) – H / F Cdd 30h</td><td>Bordeaux</td><td>2026-12-22</td></tr>
 <tr><td>Roche</td><td>Assistant Administrative (f/h/d)</td><td>Grenoble</td><td>2026-12-22</td></tr>
+<tr><td>L'Occitane</td><td>Logistics Operations Intern (6-month Internship)</td><td>Paris +1</td><td>2026-12-23</td></tr>
+<tr><td>S&P Global Market Intelligence</td><td>Sales Support Intern</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Balenciaga</td><td>Balenciaga - E-merchandiser Intern - February 2027 (f/m)</td><td>Paris +1</td><td>2026-12-23</td></tr>
+<tr><td>Latecoere</td><td>Juriste Stagiaire</td><td>Toulouse +1</td><td>2026-12-23</td></tr>
+<tr><td>Oliver Wyman</td><td>Oliver Wyman - Stage 2a Polytechnique - Paris (france)</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Harmattan AI</td><td>Manufacturing Operations Intern</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>dacia</td><td>Cs27 - Stage - Bac+5 - Modèle De Coût Outillage Fournisseur - H/f</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>ReedPOP Group</td><td>Stagiaire</td><td>France</td><td>2026-12-23</td></tr>
+<tr><td>GE Vernova</td><td>Stagiaire</td><td>Champigneulle</td><td>2026-12-23</td></tr>
+<tr><td>lactalisexperience</td><td>Stagiaire Ressources Humaines (h/f) - 6 Mois Raival (55)</td><td>Meuse</td><td>2026-12-23</td></tr>
+<tr><td>Tiffany 2</td><td>Internship - Visual Merchandising Europe (f/m)</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Bosch Rexroth</td><td>Apprenti(e) Assistant(e) Gestionnaire Commercial(e) Et Automatisation H/f/n</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Airbus SE</td><td>Stage 2027 - Acs Intégrateur Électrique Et Architecte Expérience Numérique (h/f)</td><td>Toulouse</td><td>2026-12-23</td></tr>
+<tr><td>Valeo</td><td>Stagiaire Ingénieur(e) Banc D'essai Stdm</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>THALES</td><td>Stage - Développement D'un Outil D'intégration Sur Pc Industriel - F/h</td><td>Mantes La Jolie</td><td>2026-12-23</td></tr>
+<tr><td>THALES</td><td>Ingénieur Développement Logiciel (f/h)</td><td>Toulouse</td><td>2026-12-23</td></tr>
+<tr><td>GE HealthCare UK</td><td>Ingénieur(e) Logiciel – Développement & Conception De Solutions Médicales</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>THALES</td><td>Ingénieur Développement Logiciel Simulation F/h</td><td>Mantes La Jolie</td><td>2026-12-23</td></tr>
+<tr><td>NielsenIQ</td><td>Niq Early Career Program: Stage - Business & Data Analyst F/h</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>NIQ</td><td>Niq Early Career Program: Stage - Business & Data Analyst F/h</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>STMicroelectronics</td><td>Cdi - Ingénieur Data Scientist Ia Et Robotique F/h</td><td>Rousset +1</td><td>2026-12-23</td></tr>
+<tr><td>EssenceMediacom Holdings Limited</td><td>Stage Chef De Projet Business Intelligence F/h</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Thales Group</td><td>Llm Engineer — Confirmé</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Accenture</td><td>Data Analyst - Manufacturing Engineering & Quality</td><td>Toulouse</td><td>2026-12-23</td></tr>
+<tr><td>Accenture</td><td>Consultant Stagiaire Energy & Utilities - F/h</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Accenture</td><td>Consultant Stagiaire Financial Services - Banking & Capital Markets - F/h</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Talan</td><td>Business Analyst Risque De Marché - H/f</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Talan</td><td>Post Trade Business Analyst - H/f</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>SPORTFIVE</td><td>Advisory Analyst F/h</td><td>Boulogne +1</td><td>2026-12-23</td></tr>
+<tr><td>CGI</td><td>Business Analyst It - Services Financiers F/h</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Orange</td><td>Stage - Business Analyst Finops F/h</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Jobgether</td><td>Business Analyst - Health Insurance</td><td>France</td><td>2026-12-23</td></tr>
+<tr><td>Otis</td><td>Technicien De Maintenance (h/f)</td><td>Lyon</td><td>2026-12-23</td></tr>
+<tr><td>NSA</td><td>Technicien De Maintenance - Nsa (h/f)</td><td>507 Ave De La Paix</td><td>2026-12-23</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien(ne) D'exploitation Et Maintenance Expérimenté(e) Dansl E Traitement D’eau - Rennes (35)</td><td>Domagné</td><td>2026-12-23</td></tr>
+<tr><td>Airi Quideer</td><td>Ingénieur Maintenance Et Intervention H/f</td><td>Grenoble</td><td>2026-12-23</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien De Maintenance Cvc – Frigoriste H/f</td><td>Bessé</td><td>2026-12-23</td></tr>
+<tr><td>Eiffage</td><td>Technicien Maintenance En Électricite Et Instrumentation H/f</td><td>Les Roches</td><td>2026-12-23</td></tr>
+<tr><td>Eiffage</td><td>Conducteur De Travaux Maintenance Électrique F/h</td><td>Nantes</td><td>2026-12-23</td></tr>
+<tr><td>Suez Group</td><td>Technicien.ne de traitement</td><td>Rennes</td><td>2026-12-23</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Électromécanicien H/f</td><td>Sillery</td><td>2026-12-23</td></tr>
+<tr><td>Keolis</td><td>Magasinier Atelier Maintenancef/h</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>H&M</td><td>Vendeurs (f/h) - Cdi 25h - Chambourcy</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Maisons du Monde</td><td>Conseiller(e) De Vente</td><td>Toulouse</td><td>2026-12-23</td></tr>
+<tr><td>La Fee Maraboutee</td><td>Conseiller/ère De Vente</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Capri Holdings Limited</td><td>Seasonal Sales Associate 28h Decembre/janvier</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Skechers</td><td>Conseiller De Vente H/f</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>santecie</td><td>Assistant(e) Administratif(ve)</td><td>Toulouse +1</td><td>2026-12-23</td></tr>
+<tr><td>FUGA</td><td>Stage – Assistant Commercial Événementiel (h/f)</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Egis Group</td><td>Stage Assistant Support Aux Achats H/f</td><td>Lyon +1</td><td>2026-12-23</td></tr>
+<tr><td>Egis in ANZ</td><td>Stage Assistant Support Aux Achats H/f</td><td>Lyon +1</td><td>2026-12-23</td></tr>
+<tr><td>MSX International Ltd</td><td>Copy Of Coordinateur Support Pro One</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>MSX International Ltd</td><td>Coordinateur Support Pro One</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>MSX International Ltd</td><td>Coordinateur Support Pro One (h/f)</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Emerald Global Education GmbH</td><td>Alternance – Assistant(e) Ressources Humaines (h/f)</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>Emerald Global Education GmbH</td><td>Alternance – Assistant(e) Rh Fonction Publique (h/f)</td><td>Paris</td><td>2026-12-23</td></tr>
+<tr><td>MSD</td><td>Chargé(e) Accueil / Assistant(e) De Direction H/f</td><td>Brittany</td><td>2026-12-23</td></tr>
 </table>
