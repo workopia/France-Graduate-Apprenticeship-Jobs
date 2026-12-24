@@ -12550,4 +12550,42 @@
 <tr><td>Emerald Global Education GmbH</td><td>Alternance – Assistant(e) Ressources Humaines (h/f)</td><td>Paris</td><td>2026-12-23</td></tr>
 <tr><td>Emerald Global Education GmbH</td><td>Alternance – Assistant(e) Rh Fonction Publique (h/f)</td><td>Paris</td><td>2026-12-23</td></tr>
 <tr><td>MSD</td><td>Chargé(e) Accueil / Assistant(e) De Direction H/f</td><td>Brittany</td><td>2026-12-23</td></tr>
+<tr><td>West</td><td>Stagiaire Informatique</td><td>Le Nouvion +1</td><td>2026-12-24</td></tr>
+<tr><td>Lactalis Group</td><td>Stagiaire Ressources Humaines (h/f) - 6 Mois Raival (55)</td><td>Raival</td><td>2026-12-24</td></tr>
+<tr><td>Technip Energies</td><td>Internship - Cybersecurity - Vulnerability Management - F/m</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>Technip Energies</td><td>Internship - Sustainability Reporting & Communications - F/h</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>SCOR</td><td>Junior Analyst Intern - Financial Solutions Transaction - Emea</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>Orange</td><td>Stage - Ingénieur(e) Harness - Agents Ia Pour Home Gateway F/h</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>tcschoolhome.fr</td><td>Apprenti(e) Employé Libre-service Rayon Épicerie (h/f)</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>tcschoolhome.fr</td><td>Apprenti(e) Employé Commercial Rayon Frais (h/f)</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>Honeywell International</td><td>Apprenti Technicien – H/f</td><td>Toulouse</td><td>2026-12-24</td></tr>
+<tr><td>THALES</td><td>Stage - Ingénieur Télécom Spatial 5g Ntn -f/h</td><td>Toulouse</td><td>2026-12-24</td></tr>
+<tr><td>Qualcomm France S.A.R.L.</td><td>Software Engineer - Qualcomm - Guyancourt, France</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>Qualcomm</td><td>Software Engineer - Qualcomm - Guyancourt, France</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>Virtuos Digital Ltd.</td><td>Stage 6 Mois – Software Engineer</td><td>Mantes La Jolie</td><td>2026-12-24</td></tr>
+<tr><td>THALES</td><td>Ingénieur(e) Développeur Produits Cryptographiques En C++/rust (f/h)</td><td>Toulouse</td><td>2026-12-24</td></tr>
+<tr><td>Guerbet</td><td>Villepinte Analyste De Profitabilité Et Données Alternance</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>dacia</td><td>Ap26 Bac+5 Alternance Data Analytics Et Ia Audit Interne H/f</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>Sanofi</td><td>Stage 6 Mois En Analyse Et Consolidation Financière</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>AlixPartners</td><td>Strategic Finance Business Partner</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>Eiffage Énergie Systèmes</td><td>Technicien De Maintenance Électrotechnique F/h</td><td>Orleans</td><td>2026-12-24</td></tr>
+<tr><td>Fritz Egger GmbH & Co. OG</td><td>Mécanicien Industriel H/f</td><td>Rion De Landes</td><td>2026-12-24</td></tr>
+<tr><td>Centumtns</td><td>Agent De Maintenance H/f Cdi</td><td>Lyon</td><td>2026-12-24</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Technicien De Maintenance Électrique En 5x8 H/f</td><td>Bessé</td><td>2026-12-24</td></tr>
+<tr><td>Vandemoortele NV</td><td>Technicien De Maintenance -h/f</td><td>GarancièRes En Beauce</td><td>2026-12-24</td></tr>
+<tr><td>Eiffage</td><td>Technicien De Maintenance Cvc F/h</td><td>Toulouse +1</td><td>2026-12-24</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Technicien De Maintenance En Hôtellerie Restauration (f/h/x)</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>Eiffage</td><td>Technicien De Maintenance Cvc - 64 F/h</td><td>Bayonne +1</td><td>2026-12-24</td></tr>
+<tr><td>Carglass</td><td>Technicien Vitrage H/f - St Maur</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>Kiabi</td><td>_conseiller De Vente Evolutif (h/f/nb)</td><td>France</td><td>2026-12-24</td></tr>
+<tr><td>External Career Site PROSOL</td><td>Vendeur h/f</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>Biofrais</td><td>Vendeur h/f</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>Conforama</td><td>Vendeur Meuble (h/f) Cdd</td><td>Toulouse</td><td>2026-12-24</td></tr>
+<tr><td>Cultura / Cultura Group</td><td>Conseiller De Vente Librairie (f/h)</td><td>Nice</td><td>2026-12-24</td></tr>
+<tr><td>Valeor</td><td>Directeur De Magasin Adjoint H/f</td><td>Aasgard Amiens</td><td>2026-12-24</td></tr>
+<tr><td>Emerald Global Education GmbH</td><td>Alternance - Assistant Trade Marketing (h/f)</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>EM Lyon</td><td>Coordinateur/ Coordinatrice De Pédagogie Et Programme F/h</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>Chubb Corp</td><td>Assistant Aministratif Protection Incendie</td><td>Parc Innovalia Bat G</td><td>2026-12-24</td></tr>
+<tr><td>PepsiCo Inc</td><td>Coordinateur Pénalités Et Litiges Logistiques, Cdd, H/f</td><td>Paris</td><td>2026-12-24</td></tr>
+<tr><td>ACCO Brands</td><td>Coordinateur-ice Business Région Europe Centrale</td><td>Vagney</td><td>2026-12-24</td></tr>
 </table>
