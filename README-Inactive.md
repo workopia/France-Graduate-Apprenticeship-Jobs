@@ -12588,4 +12588,22 @@
 <tr><td>Chubb Corp</td><td>Assistant Aministratif Protection Incendie</td><td>Parc Innovalia Bat G</td><td>2026-12-24</td></tr>
 <tr><td>PepsiCo Inc</td><td>Coordinateur Pénalités Et Litiges Logistiques, Cdd, H/f</td><td>Paris</td><td>2026-12-24</td></tr>
 <tr><td>ACCO Brands</td><td>Coordinateur-ice Business Région Europe Centrale</td><td>Vagney</td><td>2026-12-24</td></tr>
+<tr><td>STMicroelectronics</td><td>Stage - Lean, Amélioration Continue, 5s – F/h</td><td>Grenoble</td><td>2026-12-25</td></tr>
+<tr><td>STMicroelectronics</td><td>Stage - Combiner Ia Et Fuzzing - F/h</td><td>Rennes</td><td>2026-12-25</td></tr>
+<tr><td>Onepoint</td><td>Stage De Fin D'études - Transformation Métier Et Erp</td><td>Paris</td><td>2026-12-25</td></tr>
+<tr><td>Hyatt Hotels Corporation</td><td>Stage : Pâtisserie</td><td>Paris</td><td>2026-12-25</td></tr>
+<tr><td>Accenture</td><td>Ai Native Software Engineer</td><td>Saint</td><td>2026-12-25</td></tr>
+<tr><td>Orange</td><td>Chercheur En Sécurité Des Systèmes D'intelligence Artificielle F/h</td><td>Paris</td><td>2026-12-25</td></tr>
+<tr><td>Orange</td><td>Ai Engineer - Agentic</td><td>Paris</td><td>2026-12-25</td></tr>
+<tr><td>TotalEnergies</td><td>Stage - Data Scientist–pricing Des Carburants En Stations-service H/f</td><td>NANTERRE +2</td><td>2026-12-25</td></tr>
+<tr><td>Linklaters LLP</td><td>Département Restructurations Et Entreprises En Difficulté - Stage Juillet/décembre 2027</td><td>Paris</td><td>2026-12-25</td></tr>
+<tr><td>Schneider Electric</td><td>Stage - Business Analyst Au Service De La Transition Énergétique F/h</td><td>Paris</td><td>2026-12-25</td></tr>
+<tr><td>Fortrea</td><td>Intern Cra - Fso</td><td>Paris</td><td>2026-12-25</td></tr>
+<tr><td>Eiffageconstruction</td><td>Technicien De Maintenance Cvc F/h</td><td>Toulouse +1</td><td>2026-12-25</td></tr>
+<tr><td>Thales Group</td><td>Technicien Maintenance Industrielle (cdic) - Projet Iris² - F/h</td><td>Toulouse</td><td>2026-12-25</td></tr>
+<tr><td>Otis</td><td>Technicien De Maintenance - Portes (h/f)</td><td>Marseille</td><td>2026-12-25</td></tr>
+<tr><td>PROSOL</td><td>Vendeur h/f</td><td>Toulouse</td><td>2026-12-25</td></tr>
+<tr><td>santecie</td><td>Assistant(e) Administratif(ve)</td><td>Emerainville</td><td>2026-12-25</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Assistant.e Adv H/f</td><td>Aix En Provence</td><td>2026-12-25</td></tr>
+<tr><td>Emerald Global Education GmbH</td><td>Coordinateur/ Coordinatrice De Pédagogie Et Programme F/h</td><td>Paris</td><td>2026-12-25</td></tr>
 </table>
