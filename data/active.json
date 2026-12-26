@@ -1,7 +1,19 @@
 {
- "asOf": "2026-12-25",
- "count": 804,
+ "asOf": "2026-12-26",
+ "count": 797,
  "jobs": {
+  "f4c81d4b76656e16331b7b6da63ebb43": {
+   "id": "f4c81d4b76656e16331b7b6da63ebb43",
+   "company": "Danish Crown",
+   "role": "Stagiaire Qualité",
+   "location": "Moreuil"
+  },
+  "cd37c0bb37538184c9a26ec3ee588894": {
+   "id": "cd37c0bb37538184c9a26ec3ee588894",
+   "company": "Centumtns",
+   "role": "Stage Logiciel : Interfaçage De Microphones Mems Sur Stm32 H/f",
+   "location": "Lyon"
+  },
   "b57ed1a4d532bf28315179bd4c57778e": {
    "id": "b57ed1a4d532bf28315179bd4c57778e",
    "company": "Brilliance Canada",
@@ -374,12 +386,6 @@
    "role": "Cvis Finance Intern – Commercial, Product & Strategic Initiatives / Stage En Finance Cvis – Finance Commerciale, Finance Produit Et Projets Stratégiques (h/f)",
    "location": "Paris"
   },
-  "1eff370d9e203b990da688f63d14000a": {
-   "id": "1eff370d9e203b990da688f63d14000a",
-   "company": "Centumtns",
-   "role": "Stage Logiciel : Interfaçage De Microphones Mems Sur Stm32 H/f",
-   "location": "Lyon"
-  },
   "6c50a2f2e0da00878b1a7f62c1aa14aa": {
    "id": "6c50a2f2e0da00878b1a7f62c1aa14aa",
    "company": "Sanofi UK",
@@ -475,12 +481,6 @@
    "company": "CFM",
    "role": "Internship - Data Sourcing",
    "location": "Paris"
-  },
-  "618efddd436b60a8238109a456e25b82": {
-   "id": "618efddd436b60a8238109a456e25b82",
-   "company": "Intermarche",
-   "role": "Stage - Chargé De Communication H/f",
-   "location": "Rennes"
   },
   "9504a85e3538ef1d0ad901fa9cb0bbf2": {
    "id": "9504a85e3538ef1d0ad901fa9cb0bbf2",
@@ -733,42 +733,6 @@
    "company": "Suez Group",
    "role": "ALTERNANCE – BTS CRSA (Automaticien industriel junior H/F)",
    "location": "Toulouse"
-  },
-  "ee309cd11c219682a4e370ce39d704b5": {
-   "id": "ee309cd11c219682a4e370ce39d704b5",
-   "company": "Beyond Yoga",
-   "role": "Social Media Apprentice",
-   "location": "Paris"
-  },
-  "28d8bb6d93a5181dabf9c6b589a7db53": {
-   "id": "28d8bb6d93a5181dabf9c6b589a7db53",
-   "company": "BEAUMARLY",
-   "role": "Apprenti Chargé Rh H/f - Administration Du Personnel &amp; Paie",
-   "location": "Paris"
-  },
-  "48ab67affa6820c3cb93c0e9ab73eee3": {
-   "id": "48ab67affa6820c3cb93c0e9ab73eee3",
-   "company": "Sofitel Sydney Wentworth",
-   "role": "Apprenti(e) Cuisine F/h/x",
-   "location": "Paris"
-  },
-  "0bf168bb1e6335e2c1bd42ba79000f5d": {
-   "id": "0bf168bb1e6335e2c1bd42ba79000f5d",
-   "company": "Accor",
-   "role": "Apprenti(e) cuisine F/H/X",
-   "location": "Paris"
-  },
-  "d3e5424cbd52c27f5ccbc500c12d32a4": {
-   "id": "d3e5424cbd52c27f5ccbc500c12d32a4",
-   "company": "Sofitel Sydney Wentworth",
-   "role": "Apprenti(e) Réception (h/f/x) - Hôtel Managé",
-   "location": "Paris"
-  },
-  "a57b543743e9f90d14d71f54e87e0636": {
-   "id": "a57b543743e9f90d14d71f54e87e0636",
-   "company": "Accor",
-   "role": "Apprenti(e) Réception F/H/X",
-   "location": "Paris"
   },
   "49a68ca35ea6b68a7cbbda4edce5a768": {
    "id": "49a68ca35ea6b68a7cbbda4edce5a768",
@@ -1934,16 +1898,16 @@
    "role": "Stagiaire Data Analyst",
    "location": "Paris"
   },
-  "79e5990d71cb61018c89effb48593498": {
-   "id": "79e5990d71cb61018c89effb48593498",
-   "company": "Allianz Technology SE",
-   "role": "Stagiaire Data Analyst",
-   "location": "Paris"
-  },
   "fb30a177cc82c94f2837c826a4c410b9": {
    "id": "fb30a177cc82c94f2837c826a4c410b9",
    "company": "Mirakl",
    "role": "Data Scientist - Intern",
+   "location": "Paris"
+  },
+  "9ba33d6f18227fe96bca4ebbb48b4c90": {
+   "id": "9ba33d6f18227fe96bca4ebbb48b4c90",
+   "company": "G&F Châtelain",
+   "role": "Alternance - Assistant(e) Chef De Projet Digital Analytics (h/f/x) - Mode – Janvier/février 2027",
    "location": "Paris"
   },
   "3a235c9ee9670634ed6441878ce1ffc6": {
@@ -1999,6 +1963,12 @@
    "company": "Thales Group",
    "role": "Stage – Développeur Ia – H/f",
    "location": "Paris"
+  },
+  "dd1cbf0c1bf2a65f3adc19b996ebcd21": {
+   "id": "dd1cbf0c1bf2a65f3adc19b996ebcd21",
+   "company": "ALSTOM TRANSPORT SA",
+   "role": "Stage Ingénieur Outil De Gestion De Projet Assisté Par Ia (h/f)",
+   "location": "Recherche Par Lieu"
   },
   "6e828894f190e35baf66d6cbaa6735d3": {
    "id": "6e828894f190e35baf66d6cbaa6735d3",
@@ -2466,12 +2436,6 @@
    "id": "5d11c84ed0eccd85dc8937d28899b2f1",
    "company": "Seppic Inc",
    "role": "Data & Business Analyst H/f",
-   "location": "Paris"
-  },
-  "7893daa2330a01cb4ed6136ed679af09": {
-   "id": "7893daa2330a01cb4ed6136ed679af09",
-   "company": "Seppic Inc",
-   "role": "Stage- Genai/agenticai Analyst/scientist (h/f)",
    "location": "Paris"
   },
   "f930541f31cc62a5724611b1fff1bff9": {
@@ -3380,11 +3344,11 @@
    "role": "Registered Nurse",
    "location": "Aurora On France"
   },
-  "c6659f55738f8e15926b0af5b90b43c5": {
-   "id": "c6659f55738f8e15926b0af5b90b43c5",
-   "company": "ICON Broadbean",
-   "role": "Ihcra",
-   "location": "Paris"
+  "fba7622759e9200b2349eb43227e059b": {
+   "id": "fba7622759e9200b2349eb43227e059b",
+   "company": "Liebherr Machines Bulle SA",
+   "role": "Ajusteur(euse) Monteur(euse) F/h",
+   "location": "Toulouse"
   },
   "2bba42f9d6a6f9721ad7fdc498ca829c": {
    "id": "2bba42f9d6a6f9721ad7fdc498ca829c",
@@ -3397,6 +3361,18 @@
    "company": "Eiffage",
    "role": "Technicien De Maintenance Cvc F/h",
    "location": "Espalion"
+  },
+  "a8d6cf031260242286c459e6dcf07f58": {
+   "id": "a8d6cf031260242286c459e6dcf07f58",
+   "company": "Suez Group",
+   "role": "Electromécanicien (H/F)",
+   "location": "Chalon Sur Saone"
+  },
+  "f63303ad9588b20a42411f63365ec51a": {
+   "id": "f63303ad9588b20a42411f63365ec51a",
+   "company": "Verisure S.A.",
+   "role": "Alternance - Technicien Electromécanique & Support Technique (f/h/x)",
+   "location": "Paris"
   },
   "a7ab0e138deee7b8a5516840ca544341": {
    "id": "a7ab0e138deee7b8a5516840ca544341",
@@ -3607,12 +3583,6 @@
    "company": "Eiffage",
    "role": "Electromécanicien F/h",
    "location": "La Possession"
-  },
-  "a8d6cf031260242286c459e6dcf07f58": {
-   "id": "a8d6cf031260242286c459e6dcf07f58",
-   "company": "Suez Group",
-   "role": "Electromécanicien (H/F)",
-   "location": "Chalon Sur Saone"
   },
   "0139d6711a737cfc22f08913d9e855f4": {
    "id": "0139d6711a737cfc22f08913d9e855f4",
@@ -3853,18 +3823,6 @@
    "company": "Schindler Elevator Ltd",
    "role": "Technicien De Réparation Référent (h/f) - Vanves",
    "location": "Paris"
-  },
-  "b93b2baec05f236a658fe492eaae1f5b": {
-   "id": "b93b2baec05f236a658fe492eaae1f5b",
-   "company": "Schindler Elevator Ltd",
-   "role": "Technicien De Réparation (h/f) - Lyon",
-   "location": "Lyon"
-  },
-  "75b0ef6a6de9d67260d6ae1abd3ba675": {
-   "id": "75b0ef6a6de9d67260d6ae1abd3ba675",
-   "company": "Thermo Fisher Scientific",
-   "role": "Alternant Méthode Maintenance Et Fiabilisation",
-   "location": "Bourgoin Jallieu +1"
   },
   "c49b35752a076763197a6bd3aa14a066": {
    "id": "c49b35752a076763197a6bd3aa14a066",

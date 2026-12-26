@@ -12606,4 +12606,17 @@
 <tr><td>santecie</td><td>Assistant(e) Administratif(ve)</td><td>Emerainville</td><td>2026-12-25</td></tr>
 <tr><td>Veolia Environnement SA</td><td>Assistant.e Adv H/f</td><td>Aix En Provence</td><td>2026-12-25</td></tr>
 <tr><td>Emerald Global Education GmbH</td><td>Coordinateur/ Coordinatrice De Pédagogie Et Programme F/h</td><td>Paris</td><td>2026-12-25</td></tr>
+<tr><td>Centumtns</td><td>Stage Logiciel : Interfaçage De Microphones Mems Sur Stm32 H/f</td><td>Lyon</td><td>2026-12-26</td></tr>
+<tr><td>Intermarche</td><td>Stage - Chargé De Communication H/f</td><td>Rennes</td><td>2026-12-26</td></tr>
+<tr><td>Beyond Yoga</td><td>Social Media Apprentice</td><td>Paris</td><td>2026-12-26</td></tr>
+<tr><td>BEAUMARLY</td><td>Apprenti Chargé Rh H/f - Administration Du Personnel &amp; Paie</td><td>Paris</td><td>2026-12-26</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Apprenti(e) Cuisine F/h/x</td><td>Paris</td><td>2026-12-26</td></tr>
+<tr><td>Accor</td><td>Apprenti(e) cuisine F/H/X</td><td>Paris</td><td>2026-12-26</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Apprenti(e) Réception (h/f/x) - Hôtel Managé</td><td>Paris</td><td>2026-12-26</td></tr>
+<tr><td>Accor</td><td>Apprenti(e) Réception F/H/X</td><td>Paris</td><td>2026-12-26</td></tr>
+<tr><td>Allianz Technology SE</td><td>Stagiaire Data Analyst</td><td>Paris</td><td>2026-12-26</td></tr>
+<tr><td>Seppic Inc</td><td>Stage- Genai/agenticai Analyst/scientist (h/f)</td><td>Paris</td><td>2026-12-26</td></tr>
+<tr><td>ICON Broadbean</td><td>Ihcra</td><td>Paris</td><td>2026-12-26</td></tr>
+<tr><td>Schindler Elevator Ltd</td><td>Technicien De Réparation (h/f) - Lyon</td><td>Lyon</td><td>2026-12-26</td></tr>
+<tr><td>Thermo Fisher Scientific</td><td>Alternant Méthode Maintenance Et Fiabilisation</td><td>Bourgoin Jallieu +1</td><td>2026-12-26</td></tr>
 </table>
