@@ -12619,4 +12619,10 @@
 <tr><td>ICON Broadbean</td><td>Ihcra</td><td>Paris</td><td>2026-12-26</td></tr>
 <tr><td>Schindler Elevator Ltd</td><td>Technicien De Réparation (h/f) - Lyon</td><td>Lyon</td><td>2026-12-26</td></tr>
 <tr><td>Thermo Fisher Scientific</td><td>Alternant Méthode Maintenance Et Fiabilisation</td><td>Bourgoin Jallieu +1</td><td>2026-12-26</td></tr>
+<tr><td>Allianz SE</td><td>Stagiaire Data Analyst</td><td>Paris</td><td>2026-12-27</td></tr>
+<tr><td>Sia Partners</td><td>Final Year Internship Consultant - Cybersecurity</td><td>Paris</td><td>2026-12-27</td></tr>
+<tr><td>Forvis Mazars UK</td><td>Stagiaire De Fin D'étude Consultant(e) Transformation De La Fonction Finance - Paris - Janvier 2026 (h/f)</td><td>Paris</td><td>2026-12-27</td></tr>
+<tr><td>Thermo Fisher Scientific</td><td>Assistant Cra (paris, Lyon & Nantes)</td><td>Paris</td><td>2026-12-27</td></tr>
+<tr><td>Ebenezer</td><td>Registered Nurse</td><td>Aurora On France</td><td>2026-12-27</td></tr>
+<tr><td>Boulanger</td><td>Vendeur Conseil - Cdi H/f</td><td>Nantes</td><td>2026-12-27</td></tr>
 </table>
