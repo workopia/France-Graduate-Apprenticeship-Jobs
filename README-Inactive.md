@@ -12625,4 +12625,9 @@
 <tr><td>Thermo Fisher Scientific</td><td>Assistant Cra (paris, Lyon & Nantes)</td><td>Paris</td><td>2026-12-27</td></tr>
 <tr><td>Ebenezer</td><td>Registered Nurse</td><td>Aurora On France</td><td>2026-12-27</td></tr>
 <tr><td>Boulanger</td><td>Vendeur Conseil - Cdi H/f</td><td>Nantes</td><td>2026-12-27</td></tr>
+<tr><td>Suez Group</td><td>ALTERNANCE – BTS CRSA (Automaticien industriel junior H/F)</td><td>Toulouse</td><td>2026-12-28</td></tr>
+<tr><td>L'Oréal S.A.</td><td>4-month Internship - Starting January 2027 – Data Analyst & Visualisation - Hr Tech – Licence 3 - €1300/month paris, France</td><td>Paris</td><td>2026-12-28</td></tr>
+<tr><td>PPD (Thermo Fisher)</td><td>Assistant Cra (paris, Lyon & Nantes)</td><td>Paris</td><td>2026-12-28</td></tr>
+<tr><td>Demant AS</td><td>Assistant Administratif Et Technique Produits Sur-mesure (h/f)</td><td>Gennevilliers +1</td><td>2026-12-28</td></tr>
+<tr><td>Demant AS</td><td>Assistant Administratif Et Commercial / Coordinateur De Centre H/f - Nice (06)</td><td>Nice</td><td>2026-12-28</td></tr>
 </table>

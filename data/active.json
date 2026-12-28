@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-27",
- "count": 792,
+ "asOf": "2026-12-28",
+ "count": 789,
  "jobs": {
   "f4c81d4b76656e16331b7b6da63ebb43": {
    "id": "f4c81d4b76656e16331b7b6da63ebb43",
@@ -727,12 +727,6 @@
    "company": "Valeo Service",
    "role": "R&d Trainee/apprentice",
    "location": "Paris"
-  },
-  "c2147ed6d3676853cf59b0c03ccda3ac": {
-   "id": "c2147ed6d3676853cf59b0c03ccda3ac",
-   "company": "Suez Group",
-   "role": "ALTERNANCE – BTS CRSA (Automaticien industriel junior H/F)",
-   "location": "Toulouse"
   },
   "49a68ca35ea6b68a7cbbda4edce5a768": {
    "id": "49a68ca35ea6b68a7cbbda4edce5a768",
@@ -1884,12 +1878,6 @@
    "id": "299bfe0c657ea0574622f5648c9b35ec",
    "company": "Accenture",
    "role": "Consultant Stagiaire Data Science/ai Engineer (f/h)",
-   "location": "Paris"
-  },
-  "63387a447fccbbb4c3285eaa78ff615c": {
-   "id": "63387a447fccbbb4c3285eaa78ff615c",
-   "company": "L'Oréal S.A.",
-   "role": "4-month Internship - Starting January 2027 – Data Analyst & Visualisation - Hr Tech – Licence 3 - €1300/month paris, France",
    "location": "Paris"
   },
   "fb30a177cc82c94f2837c826a4c410b9": {
@@ -3308,12 +3296,6 @@
    "role": "Infirmier(e) En Entreprise H/f",
    "location": "Saint-PèRe-En-Retz"
   },
-  "c36a420c0f004385ea4f3a10afe2e172": {
-   "id": "c36a420c0f004385ea4f3a10afe2e172",
-   "company": "PPD (Thermo Fisher)",
-   "role": "Assistant Cra (paris, Lyon & Nantes)",
-   "location": "Paris"
-  },
   "fba7622759e9200b2349eb43227e059b": {
    "id": "fba7622759e9200b2349eb43227e059b",
    "company": "Liebherr Machines Bulle SA",
@@ -4274,6 +4256,18 @@
    "role": "Boucheron - Executive Sales Associate - Galeries Lafayette (f/h/x)",
    "location": "Paris"
   },
+  "9e7e637646cf37fb8b943fdda6d5644b": {
+   "id": "9e7e637646cf37fb8b943fdda6d5644b",
+   "company": "Galileo Global Education",
+   "role": "Chargé(e) De Marketing Sportif En Alternance - Paris",
+   "location": "Paris"
+  },
+  "92f533f6ff176d08fc334c08bc065319": {
+   "id": "92f533f6ff176d08fc334c08bc065319",
+   "company": "Galileo Global Education",
+   "role": "Assistant.e Achat En Alternance - Paris",
+   "location": "Paris"
+  },
   "83a975aa0c2c414d79a955b4b5566af5": {
    "id": "83a975aa0c2c414d79a955b4b5566af5",
    "company": "G&F Châtelain",
@@ -4741,18 +4735,6 @@
    "company": "Publicis Sapient",
    "role": "Stage - Assistant(e) Rh (f/h)",
    "location": "Paris"
-  },
-  "7f8e236e534947b21437b5cb0ce26b5f": {
-   "id": "7f8e236e534947b21437b5cb0ce26b5f",
-   "company": "Demant AS",
-   "role": "Assistant Administratif Et Technique Produits Sur-mesure (h/f)",
-   "location": "Gennevilliers +1"
-  },
-  "7f28b83f71e90863c8645d15da319bc4": {
-   "id": "7f28b83f71e90863c8645d15da319bc4",
-   "company": "Demant AS",
-   "role": "Assistant Administratif Et Commercial / Coordinateur De Centre H/f - Nice (06)",
-   "location": "Nice"
   }
  }
 }
