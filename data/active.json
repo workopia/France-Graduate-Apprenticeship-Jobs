@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-28",
- "count": 789,
+ "asOf": "2026-12-29",
+ "count": 786,
  "jobs": {
   "f4c81d4b76656e16331b7b6da63ebb43": {
    "id": "f4c81d4b76656e16331b7b6da63ebb43",
@@ -260,6 +260,12 @@
    "role": "Final Year Internship Consultant - Energy, Utilities & Low Carbon Solutions",
    "location": "Paris"
   },
+  "b50df75595ffecbf12e58f19398c0dae": {
+   "id": "b50df75595ffecbf12e58f19398c0dae",
+   "company": "Greenly",
+   "role": "Marketing Operations Intern",
+   "location": "Paris"
+  },
   "c78a8befc6f080ff8a14c9e362cfadd9": {
    "id": "c78a8befc6f080ff8a14c9e362cfadd9",
    "company": "Eiffage Énergie Systèmes",
@@ -476,10 +482,10 @@
    "role": "EMEA Allocation Internship F/M",
    "location": "Paris"
   },
-  "ae6aa3748e66bd90bdd40373aca4a380": {
-   "id": "ae6aa3748e66bd90bdd40373aca4a380",
-   "company": "CFM",
-   "role": "Internship - Data Sourcing",
+  "ef7fb329d792a0807ef4ae3d22ffe144": {
+   "id": "ef7fb329d792a0807ef4ae3d22ffe144",
+   "company": "Viridien",
+   "role": "Junior Financial Controller - Apprenticeship",
    "location": "Paris"
   },
   "9504a85e3538ef1d0ad901fa9cb0bbf2": {
@@ -714,18 +720,6 @@
    "id": "9bec07dc178d960b2d3eb208409d975c",
    "company": "SCOR",
    "role": "Compensation & Benefits Apprentice",
-   "location": "Paris"
-  },
-  "f9133fdfd39cd4451abf6d800d8bf293": {
-   "id": "f9133fdfd39cd4451abf6d800d8bf293",
-   "company": "Sofitel Sydney Wentworth",
-   "role": "Apprenti(e) F&b",
-   "location": "Paris"
-  },
-  "60782cfe40bb254843e379192c22c28c": {
-   "id": "60782cfe40bb254843e379192c22c28c",
-   "company": "Valeo Service",
-   "role": "R&d Trainee/apprentice",
    "location": "Paris"
   },
   "49a68ca35ea6b68a7cbbda4edce5a768": {
@@ -1238,6 +1232,18 @@
    "role": "Alternance support de proximite IT (H/F)",
    "location": "Paris"
   },
+  "f3163921d1dd8a9c408bd9560ba96829": {
+   "id": "f3163921d1dd8a9c408bd9560ba96829",
+   "company": "Teads",
+   "role": "Join Our Software Engineer Talent Network",
+   "location": "Montpellier +1"
+  },
+  "e8aae74178cdbd515276faec02e3ae07": {
+   "id": "e8aae74178cdbd515276faec02e3ae07",
+   "company": "Intermarche",
+   "role": "Superviseur Help Desk H/f",
+   "location": "Paris"
+  },
   "e55d3bf71db6d8f3aa8656898ab2b0f3": {
    "id": "e55d3bf71db6d8f3aa8656898ab2b0f3",
    "company": "Thales Group",
@@ -1706,18 +1712,6 @@
    "role": "Stage – Ingénieur Fullstack Mobile & Réseau - F/h",
    "location": "Paris"
   },
-  "3a13c41b895681980a7100026621ea1d": {
-   "id": "3a13c41b895681980a7100026621ea1d",
-   "company": "Michelin Group",
-   "role": "Stage - Software Engineer - Mapping Factory (f/h)",
-   "location": "Paris"
-  },
-  "ea60fd62679ad9c2d82676d796ec9bcd": {
-   "id": "ea60fd62679ad9c2d82676d796ec9bcd",
-   "company": "Qube Research And Technology",
-   "role": "Software Engineer – Systems & Infrastructure",
-   "location": "Paris"
-  },
   "9dc53038d8a13e24b3b6df4c3db5017b": {
    "id": "9dc53038d8a13e24b3b6df4c3db5017b",
    "company": "Talan",
@@ -1874,16 +1868,22 @@
    "role": "Off-cycle Internship - Big Data Analyst - Lcm Paris, March 2027 Start",
    "location": "Paris"
   },
-  "299bfe0c657ea0574622f5648c9b35ec": {
-   "id": "299bfe0c657ea0574622f5648c9b35ec",
-   "company": "Accenture",
-   "role": "Consultant Stagiaire Data Science/ai Engineer (f/h)",
-   "location": "Paris"
-  },
   "fb30a177cc82c94f2837c826a4c410b9": {
    "id": "fb30a177cc82c94f2837c826a4c410b9",
    "company": "Mirakl",
    "role": "Data Scientist - Intern",
+   "location": "Paris"
+  },
+  "b43f28be9b412d200a92c77b2a97b5f2": {
+   "id": "b43f28be9b412d200a92c77b2a97b5f2",
+   "company": "Galileo Global Education",
+   "role": "Alternance – Data Analyst Junior (h/f)",
+   "location": "Paris"
+  },
+  "1da81fbfda2ff1ef58615a9a67b1c29a": {
+   "id": "1da81fbfda2ff1ef58615a9a67b1c29a",
+   "company": "Galileo Global Education",
+   "role": "Alternance – Data Analyst (h/f)",
    "location": "Paris"
   },
   "9ba33d6f18227fe96bca4ebbb48b4c90": {
@@ -1938,6 +1938,12 @@
    "id": "afaf722009cef3d154dda77e8d4f52b9",
    "company": "Allianz Technology SE",
    "role": "Alternance - Portfolio &amp; Data Analyst",
+   "location": "Paris"
+  },
+  "0b30d17e6ecf86d5e863ebb1da83ce04": {
+   "id": "0b30d17e6ecf86d5e863ebb1da83ce04",
+   "company": "GE Vernova",
+   "role": "Ai Strategy & Integration – Gsi F/h",
    "location": "Paris"
   },
   "0278f7e5a865151c60df5ddb3f3126dc": {
@@ -2414,12 +2420,6 @@
    "role": "Stage Ai Engineer - Agents Ia & Llm (h/f)",
    "location": "Paris"
   },
-  "5d11c84ed0eccd85dc8937d28899b2f1": {
-   "id": "5d11c84ed0eccd85dc8937d28899b2f1",
-   "company": "Seppic Inc",
-   "role": "Data & Business Analyst H/f",
-   "location": "Paris"
-  },
   "f930541f31cc62a5724611b1fff1bff9": {
    "id": "f930541f31cc62a5724611b1fff1bff9",
    "company": "Orange",
@@ -2642,18 +2642,6 @@
    "role": "Stagiaire Business Analyst Pharma H/f",
    "location": "Paris"
   },
-  "fcdc75c4d9a6c212f6b951d450576d5c": {
-   "id": "fcdc75c4d9a6c212f6b951d450576d5c",
-   "company": "Talan",
-   "role": "Talan - Consultant Stagiaire De Fin D'études - Banque (h/f)",
-   "location": "Paris"
-  },
-  "15236192f0f42775faa3939203a36f4b": {
-   "id": "15236192f0f42775faa3939203a36f4b",
-   "company": "Accenture",
-   "role": "Consultant Stagiaire Strategy - F/h",
-   "location": "Paris"
-  },
   "84023ad1e442646887e01094e766feb4": {
    "id": "84023ad1e442646887e01094e766feb4",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -2731,12 +2719,6 @@
    "company": "Brinks",
    "role": "Alternance - Business Analyst H/f",
    "location": "Paris"
-  },
-  "fe9d616bcc78bebf07de6ab254bda83f": {
-   "id": "fe9d616bcc78bebf07de6ab254bda83f",
-   "company": "Visa",
-   "role": "Consulting & Analytics Graduate",
-   "location": "France"
   },
   "7b273d5563f8e272d3298e2d435c5fdf": {
    "id": "7b273d5563f8e272d3298e2d435c5fdf",
@@ -3296,6 +3278,12 @@
    "role": "Infirmier(e) En Entreprise H/f",
    "location": "Saint-PèRe-En-Retz"
   },
+  "8d541e45d1737243041688207a1135e2": {
+   "id": "8d541e45d1737243041688207a1135e2",
+   "company": "Bonduelle",
+   "role": "Mécanicien De Maintenance (h/f) 1",
+   "location": "Labenne"
+  },
   "fba7622759e9200b2349eb43227e059b": {
    "id": "fba7622759e9200b2349eb43227e059b",
    "company": "Liebherr Machines Bulle SA",
@@ -3770,11 +3758,11 @@
    "role": "Technicien De Maintenance (h/f) - Paris Intramuros",
    "location": "Paris 1"
   },
-  "a3dcacc7f43f40dd828ffba4dd0ad38d": {
-   "id": "a3dcacc7f43f40dd828ffba4dd0ad38d",
-   "company": "Schindler Elevator Ltd",
-   "role": "Technicien De Réparation Référent (h/f) - Vanves",
-   "location": "Paris"
+  "c11534e405a57d25de43347a8cfde500": {
+   "id": "c11534e405a57d25de43347a8cfde500",
+   "company": "laboulangeriedumarche.fr",
+   "role": "Vendeur h/f",
+   "location": "Nice"
   },
   "58f499365037e59bd67557ef4a61093a": {
    "id": "58f499365037e59bd67557ef4a61093a",
@@ -4202,12 +4190,6 @@
    "role": "Conseiller.ère De Vente - Stage",
    "location": "Tommy Hilfiger Troyes"
   },
-  "e8769c3f16adad0c81929cb285074122": {
-   "id": "e8769c3f16adad0c81929cb285074122",
-   "company": "laboulangeriedumarche.fr",
-   "role": "Vendeur h/f",
-   "location": "Annecy"
-  },
   "59f325af7021e754ccbda5f68bc10f7f": {
    "id": "59f325af7021e754ccbda5f68bc10f7f",
    "company": "adidas AG",
@@ -4256,6 +4238,30 @@
    "role": "Boucheron - Executive Sales Associate - Galeries Lafayette (f/h/x)",
    "location": "Paris"
   },
+  "aa3bf1f6943306cd5f8540429b224822": {
+   "id": "aa3bf1f6943306cd5f8540429b224822",
+   "company": "Coty Inc",
+   "role": "Global Influencer Marketing Assistant",
+   "location": "Paris"
+  },
+  "5446f8b6fdbec0c6f2bb32114f453861": {
+   "id": "5446f8b6fdbec0c6f2bb32114f453861",
+   "company": "santecie",
+   "role": "Assistant(e) Administratif(ve)",
+   "location": "ELIVIE MORLAIX"
+  },
+  "368e5cc75b34266de4d5b09414c0cdd7": {
+   "id": "368e5cc75b34266de4d5b09414c0cdd7",
+   "company": "ALSTOM TRANSPORT SA",
+   "role": "Coordinateur Études Travaux (f/h)",
+   "location": "Paris"
+  },
+  "b8dbf7dcbb6ba877abf1f8e5cfd93c77": {
+   "id": "b8dbf7dcbb6ba877abf1f8e5cfd93c77",
+   "company": "MSX International Ltd",
+   "role": "Assistant(e) Juridique - Cdd",
+   "location": "Paris"
+  },
   "9e7e637646cf37fb8b943fdda6d5644b": {
    "id": "9e7e637646cf37fb8b943fdda6d5644b",
    "company": "Galileo Global Education",
@@ -4279,12 +4285,6 @@
    "company": "Chubb Corp",
    "role": "Assistante Région Service",
    "location": "Paris"
-  },
-  "5d31919e08b51fb2904ce3a1dfd11139": {
-   "id": "5d31919e08b51fb2904ce3a1dfd11139",
-   "company": "santecie",
-   "role": "Assistant(e) Administratif(ve)",
-   "location": "Paris +1"
   },
   "1853f3ccfc7af157ac15622fce0f2d73": {
    "id": "1853f3ccfc7af157ac15622fce0f2d73",
@@ -4716,24 +4716,6 @@
    "id": "0fff31d10311ee9ef62d3bc3d1a7a98e",
    "company": "Private Equity Insights",
    "role": "Corporate Finance Event Volunteer",
-   "location": "Paris"
-  },
-  "e91c884529be9503184c678e3c1c98a0": {
-   "id": "e91c884529be9503184c678e3c1c98a0",
-   "company": "Private Equity Insights",
-   "role": "Corporate Finance Conference Volunteer",
-   "location": "Paris"
-  },
-  "f3ee9e91a72df4440180ffecbf4c0fb9": {
-   "id": "f3ee9e91a72df4440180ffecbf4c0fb9",
-   "company": "RENAULT s.a.s.",
-   "role": "Cs27 Bac+4/5 Stage Chargé De Communication H/f",
-   "location": "Paris"
-  },
-  "b4a677c08f9f12cdbc6a8cc11dde014d": {
-   "id": "b4a677c08f9f12cdbc6a8cc11dde014d",
-   "company": "Publicis Sapient",
-   "role": "Stage - Assistant(e) Rh (f/h)",
    "location": "Paris"
   }
  }

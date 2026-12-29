@@ -12630,4 +12630,20 @@
 <tr><td>PPD (Thermo Fisher)</td><td>Assistant Cra (paris, Lyon & Nantes)</td><td>Paris</td><td>2026-12-28</td></tr>
 <tr><td>Demant AS</td><td>Assistant Administratif Et Technique Produits Sur-mesure (h/f)</td><td>Gennevilliers +1</td><td>2026-12-28</td></tr>
 <tr><td>Demant AS</td><td>Assistant Administratif Et Commercial / Coordinateur De Centre H/f - Nice (06)</td><td>Nice</td><td>2026-12-28</td></tr>
+<tr><td>CFM</td><td>Internship - Data Sourcing</td><td>Paris</td><td>2026-12-29</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Apprenti(e) F&b</td><td>Paris</td><td>2026-12-29</td></tr>
+<tr><td>Valeo Service</td><td>R&d Trainee/apprentice</td><td>Paris</td><td>2026-12-29</td></tr>
+<tr><td>Michelin Group</td><td>Stage - Software Engineer - Mapping Factory (f/h)</td><td>Paris</td><td>2026-12-29</td></tr>
+<tr><td>Qube Research And Technology</td><td>Software Engineer – Systems & Infrastructure</td><td>Paris</td><td>2026-12-29</td></tr>
+<tr><td>Accenture</td><td>Consultant Stagiaire Data Science/ai Engineer (f/h)</td><td>Paris</td><td>2026-12-29</td></tr>
+<tr><td>Seppic Inc</td><td>Data & Business Analyst H/f</td><td>Paris</td><td>2026-12-29</td></tr>
+<tr><td>Talan</td><td>Talan - Consultant Stagiaire De Fin D'études - Banque (h/f)</td><td>Paris</td><td>2026-12-29</td></tr>
+<tr><td>Accenture</td><td>Consultant Stagiaire Strategy - F/h</td><td>Paris</td><td>2026-12-29</td></tr>
+<tr><td>Visa</td><td>Consulting & Analytics Graduate</td><td>France</td><td>2026-12-29</td></tr>
+<tr><td>Schindler Elevator Ltd</td><td>Technicien De Réparation Référent (h/f) - Vanves</td><td>Paris</td><td>2026-12-29</td></tr>
+<tr><td>laboulangeriedumarche.fr</td><td>Vendeur h/f</td><td>Annecy</td><td>2026-12-29</td></tr>
+<tr><td>santecie</td><td>Assistant(e) Administratif(ve)</td><td>Paris +1</td><td>2026-12-29</td></tr>
+<tr><td>Private Equity Insights</td><td>Corporate Finance Conference Volunteer</td><td>Paris</td><td>2026-12-29</td></tr>
+<tr><td>RENAULT s.a.s.</td><td>Cs27 Bac+4/5 Stage Chargé De Communication H/f</td><td>Paris</td><td>2026-12-29</td></tr>
+<tr><td>Publicis Sapient</td><td>Stage - Assistant(e) Rh (f/h)</td><td>Paris</td><td>2026-12-29</td></tr>
 </table>
