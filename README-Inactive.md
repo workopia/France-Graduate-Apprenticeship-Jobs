@@ -12646,4 +12646,38 @@
 <tr><td>Private Equity Insights</td><td>Corporate Finance Conference Volunteer</td><td>Paris</td><td>2026-12-29</td></tr>
 <tr><td>RENAULT s.a.s.</td><td>Cs27 Bac+4/5 Stage Chargé De Communication H/f</td><td>Paris</td><td>2026-12-29</td></tr>
 <tr><td>Publicis Sapient</td><td>Stage - Assistant(e) Rh (f/h)</td><td>Paris</td><td>2026-12-29</td></tr>
+<tr><td>Siemens AG</td><td>Stage - Fpga Automation & Flow Optimization F/m - Strategic Student Program</td><td>Paris</td><td>2026-12-30</td></tr>
+<tr><td>THALES</td><td>Stage - Ingénieur Systèmes Embarqués - Digital Twin Spatial -f/h</td><td>Toulouse</td><td>2026-12-30</td></tr>
+<tr><td>THALES</td><td>Stage - Ingénieur Antennes Et Hyperfréquences Pour Applications Spatiales - F/h</td><td>Toulouse</td><td>2026-12-30</td></tr>
+<tr><td>THALES</td><td>Stage - Ingénieur Télécom & Photonique Pour Satellites -f/h</td><td>Toulouse</td><td>2026-12-30</td></tr>
+<tr><td>THALES</td><td>Stage – Ingénieur Industrie 4.0 & Jumeaux Numériques De Production – F/h</td><td>Toulouse</td><td>2026-12-30</td></tr>
+<tr><td>THALES</td><td>Stage – Ingénieur Fullstack Mobile & Réseau - F/h</td><td>Paris</td><td>2026-12-30</td></tr>
+<tr><td>TP ICAP</td><td>Off-cycle Internship - Big Data Analyst - Lcm Paris, March 2027 Start</td><td>Paris</td><td>2026-12-30</td></tr>
+<tr><td>Valeo Service</td><td>Stage Ingénieur Ia – Imitation Learning & Conduite Autonome (f/h)</td><td>Paris</td><td>2026-12-30</td></tr>
+<tr><td>Valeo Service</td><td>Stage Ai Engineer - Agents Ia & Llm (h/f)</td><td>Paris</td><td>2026-12-30</td></tr>
+<tr><td>Amazon Commercial Services Pty Ltd - F47</td><td>Business Analyst Intern (6 months) - 2027</td><td>Paris</td><td>2026-12-30</td></tr>
+<tr><td>Otis</td><td>Technicien De Maintenance (h/f)</td><td>Paris</td><td>2026-12-30</td></tr>
+<tr><td>Schindler Elevator Ltd</td><td>Technicien Spécialiste Montage (h/f) - Idf Nord</td><td>Paris</td><td>2026-12-30</td></tr>
+<tr><td>Schindler Elevator Ltd</td><td>Technicien De Maintenance (h/f) - Paris Intramuros</td><td>Paris 1</td><td>2026-12-30</td></tr>
+<tr><td>Kiabi</td><td>Conseiller De Vente Evolutif (h/f/nb)</td><td>Normandie</td><td>2026-12-30</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate</td><td>Lyon</td><td>2026-12-30</td></tr>
+<tr><td>External Career Site PROSOL</td><td>Vendeur h/f</td><td>Lyon</td><td>2026-12-30</td></tr>
+<tr><td>Maisons du Monde</td><td>Conseiller(e) De Vente</td><td>Nice</td><td>2026-12-30</td></tr>
+<tr><td>Throwbackpacks</td><td>Conseiller.ère De Vente - Stage</td><td>Laurent Du Var +1</td><td>2026-12-30</td></tr>
+<tr><td>Grand Frais</td><td>Vendeur h/f</td><td>Annecy</td><td>2026-12-30</td></tr>
+<tr><td>fresh.</td><td>Vendeur h/f</td><td>Lyon</td><td>2026-12-30</td></tr>
+<tr><td>IKEA</td><td>Vendeur F/h - Cdi - Temps Partiel</td><td>Bordeaux</td><td>2026-12-30</td></tr>
+<tr><td>Calvin Klein</td><td>Conseiller.ère De Vente - Stage</td><td>Tommy Hilfiger Troyes</td><td>2026-12-30</td></tr>
+<tr><td>adidas AG</td><td>Vendeur Polyvalent Adidas (h/f/d) - Cdi 28 Hrs - Flagship Des Champs-elysées</td><td>Paris</td><td>2026-12-30</td></tr>
+<tr><td>Skechers U.S.A.</td><td>Conseiller De Vente H/f</td><td>Lyon</td><td>2026-12-30</td></tr>
+<tr><td>H&M</td><td>Vendeurs (f/h) - Cdd 35h - Sarcelles</td><td>Paris</td><td>2026-12-30</td></tr>
+<tr><td>Kiabi</td><td>Conseiller(e) De Vente Cdd (h/f/nb) St-etienne Steel</td><td>Saint Etienne +1</td><td>2026-12-30</td></tr>
+<tr><td>Deckers</td><td>Ugg Sales Associate Printemps Nation</td><td>Paris</td><td>2026-12-30</td></tr>
+<tr><td>Galeries Lafayette</td><td>Louis Pion Conseiller De Vente - Cdi 35h Gl Cannes F/h</td><td>Nice</td><td>2026-12-30</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Assistant(e) Responsable Hébergement – Sales & Groups</td><td>Paris</td><td>2026-12-30</td></tr>
+<tr><td>Kering</td><td>Boucheron - Executive Sales Associate - Galeries Lafayette (f/h/x)</td><td>Paris</td><td>2026-12-30</td></tr>
+<tr><td>Unilever</td><td>Junior Associate - Communication (interne Et Externe) & Affaires Publiques - Stage 6 Mois À Partir De Janvier 2027</td><td>Paris</td><td>2026-12-30</td></tr>
+<tr><td>IKEA</td><td>Employé Opérations Logistique F/h - Cdd 2 Mois - Temps Partiel Idéal Étudiant</td><td>ÎLe</td><td>2026-12-30</td></tr>
+<tr><td>Provident Label Group</td><td>Assistant Marketing F/h - Stage F/h/nb</td><td>Paris</td><td>2026-12-30</td></tr>
+<tr><td>Private Equity Insights</td><td>Corporate Finance Event Volunteer</td><td>Paris</td><td>2026-12-30</td></tr>
 </table>

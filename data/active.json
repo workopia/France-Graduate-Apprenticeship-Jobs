@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-29",
- "count": 786,
+ "asOf": "2026-12-30",
+ "count": 781,
  "jobs": {
   "f4c81d4b76656e16331b7b6da63ebb43": {
    "id": "f4c81d4b76656e16331b7b6da63ebb43",
@@ -486,6 +486,18 @@
    "id": "ef7fb329d792a0807ef4ae3d22ffe144",
    "company": "Viridien",
    "role": "Junior Financial Controller - Apprenticeship",
+   "location": "Paris"
+  },
+  "20d92acd01e71f14f9fd0d61591ccb8f": {
+   "id": "20d92acd01e71f14f9fd0d61591ccb8f",
+   "company": "Hilton",
+   "role": "Kitchen Trainee",
+   "location": "Paris"
+  },
+  "3f0645adde18fe66675c39718cf376b1": {
+   "id": "3f0645adde18fe66675c39718cf376b1",
+   "company": "Hilton Worldwide",
+   "role": "Kitchen Trainee",
    "location": "Paris"
   },
   "9504a85e3538ef1d0ad901fa9cb0bbf2": {
@@ -1190,36 +1202,6 @@
    "role": "Stage - Ingénieur Systèmes Embarqués - Digital Twin D’un Système Dbfn Pour Antenne Spatiale -f/h",
    "location": "Toulouse"
   },
-  "fc22e2b84cd6fa7114a5055674ed63c9": {
-   "id": "fc22e2b84cd6fa7114a5055674ed63c9",
-   "company": "Siemens AG",
-   "role": "Stage - Fpga Automation & Flow Optimization F/m - Strategic Student Program",
-   "location": "Paris"
-  },
-  "857f06e0e3b56bab61cc4eee61a56ad4": {
-   "id": "857f06e0e3b56bab61cc4eee61a56ad4",
-   "company": "THALES",
-   "role": "Stage - Ingénieur Systèmes Embarqués - Digital Twin Spatial -f/h",
-   "location": "Toulouse"
-  },
-  "8a506f6d04d534970270c84a199b8bd4": {
-   "id": "8a506f6d04d534970270c84a199b8bd4",
-   "company": "THALES",
-   "role": "Stage - Ingénieur Antennes Et Hyperfréquences Pour Applications Spatiales - F/h",
-   "location": "Toulouse"
-  },
-  "e65b1b02dbb4751785f516c12b2ea58c": {
-   "id": "e65b1b02dbb4751785f516c12b2ea58c",
-   "company": "THALES",
-   "role": "Stage - Ingénieur Télécom & Photonique Pour Satellites -f/h",
-   "location": "Toulouse"
-  },
-  "2940ea5f3f84fcb9beb9c6e86d2b82a6": {
-   "id": "2940ea5f3f84fcb9beb9c6e86d2b82a6",
-   "company": "THALES",
-   "role": "Stage – Ingénieur Industrie 4.0 & Jumeaux Numériques De Production – F/h",
-   "location": "Toulouse"
-  },
   "ffc1b411c8bf1a9b5dbe1c874d4c3ec7": {
    "id": "ffc1b411c8bf1a9b5dbe1c874d4c3ec7",
    "company": "Jobgether",
@@ -1231,6 +1213,12 @@
    "company": "ADP",
    "role": "Alternance support de proximite IT (H/F)",
    "location": "Paris"
+  },
+  "ccc6dfa959225ad2faba4276b7ee4dea": {
+   "id": "ccc6dfa959225ad2faba4276b7ee4dea",
+   "company": "Liebherr Machines Bulle SA",
+   "role": "Concepteur(trice) Logiciel Embarqué Applicatif F/h - Experts' Meeting",
+   "location": "Bulle +1"
   },
   "f3163921d1dd8a9c408bd9560ba96829": {
    "id": "f3163921d1dd8a9c408bd9560ba96829",
@@ -1706,12 +1694,6 @@
    "role": "Gtm Software Engineer",
    "location": "France"
   },
-  "d15dc03958e08c3d31057d60f344d71c": {
-   "id": "d15dc03958e08c3d31057d60f344d71c",
-   "company": "THALES",
-   "role": "Stage – Ingénieur Fullstack Mobile & Réseau - F/h",
-   "location": "Paris"
-  },
   "9dc53038d8a13e24b3b6df4c3db5017b": {
    "id": "9dc53038d8a13e24b3b6df4c3db5017b",
    "company": "Talan",
@@ -1862,12 +1844,6 @@
    "role": "Stagiaire Business Intelligence Mass Market H/f",
    "location": "Paris"
   },
-  "d86c6c94820d76459ec4f60b4e660a30": {
-   "id": "d86c6c94820d76459ec4f60b4e660a30",
-   "company": "TP ICAP",
-   "role": "Off-cycle Internship - Big Data Analyst - Lcm Paris, March 2027 Start",
-   "location": "Paris"
-  },
   "fb30a177cc82c94f2837c826a4c410b9": {
    "id": "fb30a177cc82c94f2837c826a4c410b9",
    "company": "Mirakl",
@@ -1939,6 +1915,18 @@
    "company": "Allianz Technology SE",
    "role": "Alternance - Portfolio &amp; Data Analyst",
    "location": "Paris"
+  },
+  "5b8e0c5183286116423d10abcef4ca08": {
+   "id": "5b8e0c5183286116423d10abcef4ca08",
+   "company": "Liebherr-Aerospace Toulouse SAS",
+   "role": "Data Scientist F/h - Experts' Meeting",
+   "location": "Toulouse +1"
+  },
+  "ad37cad628780e6b9141d04dc6920775": {
+   "id": "ad37cad628780e6b9141d04dc6920775",
+   "company": "Liebherr-Aerospace Toulouse SAS",
+   "role": "Référent(e) Intelligence Artificielle F/h - Experts' Meeting",
+   "location": "Toulouse +1"
   },
   "0b30d17e6ecf86d5e863ebb1da83ce04": {
    "id": "0b30d17e6ecf86d5e863ebb1da83ce04",
@@ -2408,18 +2396,6 @@
    "role": "Stage Ingénieur Qualité & Ia – Solutions Agentiques Et Automatisation (f/h)",
    "location": "Paris"
   },
-  "e94fee77bd95a7881a7cc7606cbd4a1e": {
-   "id": "e94fee77bd95a7881a7cc7606cbd4a1e",
-   "company": "Valeo Service",
-   "role": "Stage Ingénieur Ia – Imitation Learning & Conduite Autonome (f/h)",
-   "location": "Paris"
-  },
-  "3839468fe725196f5eaa3e1f33b4d308": {
-   "id": "3839468fe725196f5eaa3e1f33b4d308",
-   "company": "Valeo Service",
-   "role": "Stage Ai Engineer - Agents Ia & Llm (h/f)",
-   "location": "Paris"
-  },
   "f930541f31cc62a5724611b1fff1bff9": {
    "id": "f930541f31cc62a5724611b1fff1bff9",
    "company": "Orange",
@@ -2646,12 +2622,6 @@
    "id": "84023ad1e442646887e01094e766feb4",
    "company": "Amazon Commercial Services Pty Ltd - F47",
    "role": "Financial Analyst Intern 2027",
-   "location": "Paris"
-  },
-  "2a3e76864e5b195d8b9e7af2c958a7b7": {
-   "id": "2a3e76864e5b195d8b9e7af2c958a7b7",
-   "company": "Amazon Commercial Services Pty Ltd - F47",
-   "role": "Business Analyst Intern (6 months) - 2027",
    "location": "Paris"
   },
   "27de66cb96063ef80d2b5d4e75f46c65": {
@@ -3278,6 +3248,24 @@
    "role": "Infirmier(e) En Entreprise H/f",
    "location": "Saint-PèRe-En-Retz"
   },
+  "90f312f8547c5452694d5767ab31e724": {
+   "id": "90f312f8547c5452694d5767ab31e724",
+   "company": "Intermarche",
+   "role": "Technicien De Maintenance Industrielle H/f",
+   "location": "Roullet St Estephe"
+  },
+  "d8450de7e613205e1d04b0624eb45ec1": {
+   "id": "d8450de7e613205e1d04b0624eb45ec1",
+   "company": "Otis",
+   "role": "Technicien De Maintenance (h/f)",
+   "location": "Marseille"
+  },
+  "81af82fdca3b644aa5de1b363aaaae69": {
+   "id": "81af82fdca3b644aa5de1b363aaaae69",
+   "company": "Murfy",
+   "role": "Chef D'équipe Photovoltaïque Ile-de-france F/h",
+   "location": "Paris"
+  },
   "8d541e45d1737243041688207a1135e2": {
    "id": "8d541e45d1737243041688207a1135e2",
    "company": "Bonduelle",
@@ -3397,12 +3385,6 @@
    "company": "NSA",
    "role": "Technicien De Maintenance - Nsa (h/f)",
    "location": "D Irigny"
-  },
-  "7769fe33255fdd216d07d2126b95832c": {
-   "id": "7769fe33255fdd216d07d2126b95832c",
-   "company": "Otis",
-   "role": "Technicien De Maintenance (h/f)",
-   "location": "Paris"
   },
   "a39f735b7f481df9b921a5ffe619bef0": {
    "id": "a39f735b7f481df9b921a5ffe619bef0",
@@ -3746,17 +3728,107 @@
    "role": "Technicien De Montage (h/f) - Rungis",
    "location": "Paris"
   },
-  "a89419181123d11040df47dba8f0c06b": {
-   "id": "a89419181123d11040df47dba8f0c06b",
-   "company": "Schindler Elevator Ltd",
-   "role": "Technicien Spécialiste Montage (h/f) - Idf Nord",
+  "fc69738482a595a0bbc99103b7e79784": {
+   "id": "fc69738482a595a0bbc99103b7e79784",
+   "company": "Gianni Versace",
+   "role": "Cdd 35h (shop Sales Associate) - Galeries Lafayette Accesoires",
    "location": "Paris"
   },
-  "250385a83aa6051bab004b3ef420ac07": {
-   "id": "250385a83aa6051bab004b3ef420ac07",
-   "company": "Schindler Elevator Ltd",
-   "role": "Technicien De Maintenance (h/f) - Paris Intramuros",
-   "location": "Paris 1"
+  "c65eeb7c94bd751c025bed98218d972f": {
+   "id": "c65eeb7c94bd751c025bed98218d972f",
+   "company": "Throwbackpacks",
+   "role": "Conseiller.ère De Vente - Stage",
+   "location": "Tommy Hilfiger Paris +1"
+  },
+  "b2a37ab2ea542a58210351c9fa4ecde6": {
+   "id": "b2a37ab2ea542a58210351c9fa4ecde6",
+   "company": "Cultura / Cultura Group",
+   "role": "Conseiller(e) De Vente Service",
+   "location": "Paris"
+  },
+  "5e62210cf49a4116874a6b44fce3f67c": {
+   "id": "5e62210cf49a4116874a6b44fce3f67c",
+   "company": "Kiabi",
+   "role": "Conseiller De Vente Evolutif (h/f/nb)",
+   "location": "Normandie"
+  },
+  "484339ad3a3e4288132e3f06c97c5cd7": {
+   "id": "484339ad3a3e4288132e3f06c97c5cd7",
+   "company": "GroupE MONDIAL TISSUS - GMT SaS",
+   "role": "Vendeur.euse Annecy",
+   "location": "Annecy"
+  },
+  "9e126dae2d5cf05b6fdd215298fda6d4": {
+   "id": "9e126dae2d5cf05b6fdd215298fda6d4",
+   "company": "Soeur",
+   "role": "Cdd - Vendeur.euse 24h (paris)",
+   "location": "Paris"
+  },
+  "0cff8081d6b4b6de4c979b2680118651": {
+   "id": "0cff8081d6b4b6de4c979b2680118651",
+   "company": "Soeur",
+   "role": "Cdd - Vendeur.euse 35h (paris)",
+   "location": "Paris"
+  },
+  "85ee097347c32ccb6d77a8545c37f393": {
+   "id": "85ee097347c32ccb6d77a8545c37f393",
+   "company": "Grand Frais",
+   "role": "Vendeur h/f",
+   "location": "Paris"
+  },
+  "dfbfb24a5cd0468ca1b46ab1f3f7c21d": {
+   "id": "dfbfb24a5cd0468ca1b46ab1f3f7c21d",
+   "company": "Tapestry, Inc.",
+   "role": "Sales Associate",
+   "location": "Lille"
+  },
+  "2474fd99800fa7061c4a9abb36da7cd9": {
+   "id": "2474fd99800fa7061c4a9abb36da7cd9",
+   "company": "Kiabi",
+   "role": "Conseiller De Vente (h/f/nb) - Cdd 35h",
+   "location": "Saint"
+  },
+  "06257040b495635a9a634bc6121e7203": {
+   "id": "06257040b495635a9a634bc6121e7203",
+   "company": "laboulangeriedumarche.fr",
+   "role": "Vendeur Frais Et Caisse H/f",
+   "location": "Annecy"
+  },
+  "475e248191ee30eb9e0c29ef19aa392b": {
+   "id": "475e248191ee30eb9e0c29ef19aa392b",
+   "company": "Maisons du Monde",
+   "role": "Conseiller(e) De Vente",
+   "location": "Toulouse"
+  },
+  "a134eb7278e3ef27cb7a2dba1fd834e3": {
+   "id": "a134eb7278e3ef27cb7a2dba1fd834e3",
+   "company": "IKEA",
+   "role": "Vendeur F/h - Cdi - Temps Partiel",
+   "location": "Lille"
+  },
+  "3ab173d15f8b6ff4c674f86563981d37": {
+   "id": "3ab173d15f8b6ff4c674f86563981d37",
+   "company": "Mango",
+   "role": "Multifunctional Sales Associate",
+   "location": "Paris"
+  },
+  "a98f07ac29043c34d179d2e5d234b945": {
+   "id": "a98f07ac29043c34d179d2e5d234b945",
+   "company": "Soeur",
+   "role": "Cdi - Vendeur.euse 35h - Paris (la Vallée Village)",
+   "location": "Paris"
+  },
+  "e61b58a7941255e3c2fe4322606d1e24": {
+   "id": "e61b58a7941255e3c2fe4322606d1e24",
+   "company": "fresh.",
+   "role": "Vendeur h/f",
+   "location": "Toulouse"
+  },
+  "c9ec38d7c7b9fd58b3f4c3fe8992f8ae": {
+   "id": "c9ec38d7c7b9fd58b3f4c3fe8992f8ae",
+   "company": "External Career Site PROSOL",
+   "role": "Vendeur h/f",
+   "location": "Paris"
   },
   "c11534e405a57d25de43347a8cfde500": {
    "id": "c11534e405a57d25de43347a8cfde500",
@@ -3788,35 +3860,11 @@
    "role": "Vendeur h/f",
    "location": "Paris"
   },
-  "ea3f2986e6276e572e54c8109acdaf4b": {
-   "id": "ea3f2986e6276e572e54c8109acdaf4b",
-   "company": "Kiabi",
-   "role": "Conseiller De Vente Evolutif (h/f/nb)",
-   "location": "Normandie"
-  },
-  "3a5287834ab33b570f33186aa6858ead": {
-   "id": "3a5287834ab33b570f33186aa6858ead",
-   "company": "Mango",
-   "role": "Multifunctional Sales Associate",
-   "location": "Lyon"
-  },
-  "f8f9c0d8f9df8be7730b7b08ea9c9ada": {
-   "id": "f8f9c0d8f9df8be7730b7b08ea9c9ada",
-   "company": "External Career Site PROSOL",
-   "role": "Vendeur h/f",
-   "location": "Lyon"
-  },
   "0a512bef58d4088d3a0266af2a81c2e7": {
    "id": "0a512bef58d4088d3a0266af2a81c2e7",
    "company": "H&M",
    "role": "Vendeurs (f/h) - Cdi 25h - Chambourcy",
    "location": "Paris"
-  },
-  "843fc8518239ffcf6a2a22ee95bca383": {
-   "id": "843fc8518239ffcf6a2a22ee95bca383",
-   "company": "Maisons du Monde",
-   "role": "Conseiller(e) De Vente",
-   "location": "Nice"
   },
   "26f6fcca87bbd990fa7dab32746485d6": {
    "id": "26f6fcca87bbd990fa7dab32746485d6",
@@ -3860,12 +3908,6 @@
    "role": "Balenciaga - Cdi Sales Associate Cannes",
    "location": "Cannes +1"
   },
-  "915b39054394778fcfe0e36628f2aae3": {
-   "id": "915b39054394778fcfe0e36628f2aae3",
-   "company": "Throwbackpacks",
-   "role": "Conseiller.ère De Vente - Stage",
-   "location": "Laurent Du Var +1"
-  },
   "400132d8762c80df4dedc78b50cb751a": {
    "id": "400132d8762c80df4dedc78b50cb751a",
    "company": "Europcar Inc",
@@ -3907,12 +3949,6 @@
    "company": "H&M",
    "role": "Vendeurs (f/h) - Cdd 25h - Lillenium",
    "location": "Lille"
-  },
-  "1f6531dfed06453ea76865d4c5774c19": {
-   "id": "1f6531dfed06453ea76865d4c5774c19",
-   "company": "Grand Frais",
-   "role": "Vendeur h/f",
-   "location": "Annecy"
   },
   "15a8a85238164c65746b826f33bdb4a3": {
    "id": "15a8a85238164c65746b826f33bdb4a3",
@@ -3967,12 +4003,6 @@
    "company": "LOVISA",
    "role": "Vendeur(euse) En Cdd 20h - Fêtes De Fin D'année",
    "location": "Bordeaux"
-  },
-  "932c86822ec52764322f993cf5273953": {
-   "id": "932c86822ec52764322f993cf5273953",
-   "company": "fresh.",
-   "role": "Vendeur h/f",
-   "location": "Lyon"
   },
   "612587961c12d346ec399c68c646fb1c": {
    "id": "612587961c12d346ec399c68c646fb1c",
@@ -4076,12 +4106,6 @@
    "role": "Conseiller(ère) De Vente / Sales Associate",
    "location": "Paris"
   },
-  "9b84399ce976906ff1b974d0e19ea9e0": {
-   "id": "9b84399ce976906ff1b974d0e19ea9e0",
-   "company": "IKEA",
-   "role": "Vendeur F/h - Cdi - Temps Partiel",
-   "location": "Bordeaux"
-  },
   "0da0425c8b01f662f7c0d513dd32d00a": {
    "id": "0da0425c8b01f662f7c0d513dd32d00a",
    "company": "IKEA",
@@ -4184,58 +4208,28 @@
    "role": "Sales Associate",
    "location": "Lyon"
   },
-  "ec055a504067a8611655b66409fa2613": {
-   "id": "ec055a504067a8611655b66409fa2613",
-   "company": "Calvin Klein",
-   "role": "Conseiller.ère De Vente - Stage",
-   "location": "Tommy Hilfiger Troyes"
-  },
-  "59f325af7021e754ccbda5f68bc10f7f": {
-   "id": "59f325af7021e754ccbda5f68bc10f7f",
-   "company": "adidas AG",
-   "role": "Vendeur Polyvalent Adidas (h/f/d) - Cdi 28 Hrs - Flagship Des Champs-elysées",
+  "ae6782ed98f0010fb8c0902b69cc0859": {
+   "id": "ae6782ed98f0010fb8c0902b69cc0859",
+   "company": "Emerald Global Education GmbH",
+   "role": "Alternance – Assistant(e) Ressources Humaines (h/f)",
    "location": "Paris"
   },
-  "1f64454b7a7d59296c51744e35c76b31": {
-   "id": "1f64454b7a7d59296c51744e35c76b31",
-   "company": "Skechers U.S.A.",
-   "role": "Conseiller De Vente H/f",
-   "location": "Lyon"
-  },
-  "606adef769440b5c2a1638eda8d99d22": {
-   "id": "606adef769440b5c2a1638eda8d99d22",
-   "company": "H&M",
-   "role": "Vendeurs (f/h) - Cdd 35h - Sarcelles",
+  "7da13f657c7dbca791578df6d1b026e8": {
+   "id": "7da13f657c7dbca791578df6d1b026e8",
+   "company": "Emerald Global Education GmbH",
+   "role": "Alternance – Assistant(e) Rh Polyvalent (h/f)",
    "location": "Paris"
   },
-  "ceac7fcb071a84691478c256f9d7c880": {
-   "id": "ceac7fcb071a84691478c256f9d7c880",
-   "company": "Kiabi",
-   "role": "Conseiller(e) De Vente Cdd (h/f/nb) St-etienne Steel",
-   "location": "Saint Etienne +1"
-  },
-  "666aaa175edf22f63dec4e81a757d782": {
-   "id": "666aaa175edf22f63dec4e81a757d782",
-   "company": "Deckers",
-   "role": "Ugg Sales Associate Printemps Nation",
+  "ab3beadab021ade0d3d0b0d4cae153e9": {
+   "id": "ab3beadab021ade0d3d0b0d4cae153e9",
+   "company": "Emerald Global Education GmbH",
+   "role": "Assistant(e) Marketing - Alternance H/f",
    "location": "Paris"
   },
-  "2935068f7c4026314854dbda1edb7307": {
-   "id": "2935068f7c4026314854dbda1edb7307",
-   "company": "Galeries Lafayette",
-   "role": "Louis Pion Conseiller De Vente - Cdi 35h Gl Cannes F/h",
-   "location": "Nice"
-  },
-  "95c8f3f2b4980e930f2f2fbeaedc536e": {
-   "id": "95c8f3f2b4980e930f2f2fbeaedc536e",
-   "company": "Sofitel Sydney Wentworth",
-   "role": "Assistant(e) Responsable Hébergement – Sales & Groups",
-   "location": "Paris"
-  },
-  "d77e29df7bba1d511ec3ef828e11714b": {
-   "id": "d77e29df7bba1d511ec3ef828e11714b",
-   "company": "Kering",
-   "role": "Boucheron - Executive Sales Associate - Galeries Lafayette (f/h/x)",
+  "c35f8774ea2394cb3ead11dd15044c1c": {
+   "id": "c35f8774ea2394cb3ead11dd15044c1c",
+   "company": "International Committee of The Red Cross",
+   "role": "Stage - Assistant Administratif Et Financier (h/f)",
    "location": "Paris"
   },
   "aa3bf1f6943306cd5f8540429b224822": {
@@ -4692,30 +4686,6 @@
    "id": "e1dba6430be25e51a8c92e1dd712ce95",
    "company": "BOUYGUES CONSTRUCTION IT SNC",
    "role": "Conducteur / Conductrice Travaux Corps D'état Techniques À Courbevoie Projet Tour Exaltis",
-   "location": "Paris"
-  },
-  "67507cd10ec86ede2a6adaf918452b9b": {
-   "id": "67507cd10ec86ede2a6adaf918452b9b",
-   "company": "Unilever",
-   "role": "Junior Associate - Communication (interne Et Externe) & Affaires Publiques - Stage 6 Mois À Partir De Janvier 2027",
-   "location": "Paris"
-  },
-  "cb4c57ce0b223a7c9309d4bfda446c5a": {
-   "id": "cb4c57ce0b223a7c9309d4bfda446c5a",
-   "company": "IKEA",
-   "role": "Employé Opérations Logistique F/h - Cdd 2 Mois - Temps Partiel Idéal Étudiant",
-   "location": "ÎLe"
-  },
-  "a5fbbbe39bb87159228d9e87e44f96fd": {
-   "id": "a5fbbbe39bb87159228d9e87e44f96fd",
-   "company": "Provident Label Group",
-   "role": "Assistant Marketing F/h - Stage F/h/nb",
-   "location": "Paris"
-  },
-  "0fff31d10311ee9ef62d3bc3d1a7a98e": {
-   "id": "0fff31d10311ee9ef62d3bc3d1a7a98e",
-   "company": "Private Equity Insights",
-   "role": "Corporate Finance Event Volunteer",
    "location": "Paris"
   }
  }
