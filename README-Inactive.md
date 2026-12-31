@@ -12680,4 +12680,20 @@
 <tr><td>IKEA</td><td>Employé Opérations Logistique F/h - Cdd 2 Mois - Temps Partiel Idéal Étudiant</td><td>ÎLe</td><td>2026-12-30</td></tr>
 <tr><td>Provident Label Group</td><td>Assistant Marketing F/h - Stage F/h/nb</td><td>Paris</td><td>2026-12-30</td></tr>
 <tr><td>Private Equity Insights</td><td>Corporate Finance Event Volunteer</td><td>Paris</td><td>2026-12-30</td></tr>
+<tr><td>Business For Social Responsibility</td><td>Corporate Sustainability Engagement Intern</td><td>Paris</td><td>2026-12-31</td></tr>
+<tr><td>Sia Partners</td><td>Final Year Internship Consultant - Hr & Transformation</td><td>Paris</td><td>2026-12-31</td></tr>
+<tr><td>Moncler</td><td>EMEA Allocation Internship F/M</td><td>Paris</td><td>2026-12-31</td></tr>
+<tr><td>Thales Group</td><td>Stage - Ingénieur Systèmes Embarqués - Digital Twin D’un Système Dbfn Pour Antenne Spatiale -f/h</td><td>Toulouse</td><td>2026-12-31</td></tr>
+<tr><td>Kenvue (Rogaine brand)</td><td>Stagiaire Business Intelligence Mass Market H/f</td><td>Paris</td><td>2026-12-31</td></tr>
+<tr><td>Kenvue (Rogaine brand)</td><td>Stagiaire Business Analyst Pharma H/f</td><td>Paris</td><td>2026-12-31</td></tr>
+<tr><td>Saint Laurent</td><td>Saint Laurent Stage Assitant(e) Business Analyst</td><td>Paris</td><td>2026-12-31</td></tr>
+<tr><td>Schindler Elevator Ltd</td><td>Technicien De Montage (h/f) - Rungis</td><td>Paris</td><td>2026-12-31</td></tr>
+<tr><td>Grand Frais</td><td>Vendeur h/f</td><td>Paris</td><td>2026-12-31</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate</td><td>Paris</td><td>2026-12-31</td></tr>
+<tr><td>H&M</td><td>Conseiller(ère) De Vente - 35h Cdi H/f/x</td><td>Nice +1</td><td>2026-12-31</td></tr>
+<tr><td>SKECHERS USA Inc</td><td>Conseiller De Vente H/f</td><td>Lyon</td><td>2026-12-31</td></tr>
+<tr><td>TECNOMAT</td><td>Employé Logistique - Étudiant Samedi H/f</td><td>Toulouse +1</td><td>2026-12-31</td></tr>
+<tr><td>DP World</td><td>Agent De Transit Aérien/maritime & Import/export H/f</td><td>Bordeaux +1</td><td>2026-12-31</td></tr>
+<tr><td>Hermès International</td><td>Stage - Assistant Ressources Humaines (h/f)</td><td>Paris</td><td>2026-12-31</td></tr>
+<tr><td>BOUYGUES CONSTRUCTION IT SNC</td><td>Conducteur / Conductrice Travaux Corps D'état Techniques À Courbevoie Projet Tour Exaltis</td><td>Paris</td><td>2026-12-31</td></tr>
 </table>
