@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-31",
- "count": 778,
+ "asOf": "2027-01-01",
+ "count": 776,
  "jobs": {
   "81fde27210c6b32bad469796f722f74d": {
    "id": "81fde27210c6b32bad469796f722f74d",
@@ -1208,6 +1208,12 @@
    "role": "Alternance support de proximite IT (H/F)",
    "location": "Paris"
   },
+  "d97dc1f243b25b8db6cfbd34e081531c": {
+   "id": "d97dc1f243b25b8db6cfbd34e081531c",
+   "company": "GE Healthcare",
+   "role": "Software Engineering Specialist - Application Integration Engineer",
+   "location": "Paris"
+  },
   "ccc6dfa959225ad2faba4276b7ee4dea": {
    "id": "ccc6dfa959225ad2faba4276b7ee4dea",
    "company": "Liebherr Machines Bulle SA",
@@ -1682,12 +1688,6 @@
    "role": "Stage De Fin D’études En Ingénierie Logicielle Et Ia Appliquée Aux Tests Automobiles",
    "location": "Toulouse"
   },
-  "4aad73d2f422f6dae78e91c9eec309f6": {
-   "id": "4aad73d2f422f6dae78e91c9eec309f6",
-   "company": "Jobgether",
-   "role": "Gtm Software Engineer",
-   "location": "France"
-  },
   "9dc53038d8a13e24b3b6df4c3db5017b": {
    "id": "9dc53038d8a13e24b3b6df4c3db5017b",
    "company": "Talan",
@@ -1902,6 +1902,12 @@
    "id": "afaf722009cef3d154dda77e8d4f52b9",
    "company": "Allianz Technology SE",
    "role": "Alternance - Portfolio &amp; Data Analyst",
+   "location": "Paris"
+  },
+  "633207b6177817d5380c50d4ce2caeaa": {
+   "id": "633207b6177817d5380c50d4ce2caeaa",
+   "company": "Orange",
+   "role": "Ingénieur Logiciels Et Ia Des Apis F/h",
    "location": "Paris"
   },
   "5b8e0c5183286116423d10abcef4ca08": {
@@ -2378,12 +2384,6 @@
    "role": "Stage Fin D'études Ia Engineer F/h (dsi/fab)",
    "location": "Paris"
   },
-  "c2121367dd1dad960941a80ffbd901ab": {
-   "id": "c2121367dd1dad960941a80ffbd901ab",
-   "company": "Valeo Service",
-   "role": "Stage Ingénieur Qualité & Ia – Solutions Agentiques Et Automatisation (f/h)",
-   "location": "Paris"
-  },
   "f930541f31cc62a5724611b1fff1bff9": {
    "id": "f930541f31cc62a5724611b1fff1bff9",
    "company": "Orange",
@@ -2594,12 +2594,6 @@
    "role": "Group Finance Solvency Ii Financial Analyst Intern",
    "location": "Paris"
   },
-  "70942fba81bd27d9caba0129a0d9e627": {
-   "id": "70942fba81bd27d9caba0129a0d9e627",
-   "company": "FTI Consulting",
-   "role": "2027 Intern, Forensic Accounting, Investigation & Compliance",
-   "location": "Paris"
-  },
   "84023ad1e442646887e01094e766feb4": {
    "id": "84023ad1e442646887e01094e766feb4",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -2664,12 +2658,6 @@
    "id": "9311b5607d3a293eb8d824840f31f69d",
    "company": "Dayuse",
    "role": "Alternant·e Comptable - 12 Mois - (f/h)",
-   "location": "Paris"
-  },
-  "89817247207cf96f9d1335fdfe5a2ae3": {
-   "id": "89817247207cf96f9d1335fdfe5a2ae3",
-   "company": "Brinks",
-   "role": "Alternance - Business Analyst H/f",
    "location": "Paris"
   },
   "7b273d5563f8e272d3298e2d435c5fdf": {
@@ -3230,6 +3218,18 @@
    "role": "Infirmier(e) En Entreprise H/f",
    "location": "Saint-PèRe-En-Retz"
   },
+  "61a1434da58df4d176ca7fd8e9876f90": {
+   "id": "61a1434da58df4d176ca7fd8e9876f90",
+   "company": "Valeo",
+   "role": "Maintenance Technician",
+   "location": "Enfidha +1"
+  },
+  "9754057c5a7b7197daf77fbfdbada7dc": {
+   "id": "9754057c5a7b7197daf77fbfdbada7dc",
+   "company": "Eurofeu - SAcuritA Incendie",
+   "role": "Technicien De Maintenance Extincteurs H/f",
+   "location": "Rouvroy +1"
+  },
   "a8d6cf031260242286c459e6dcf07f58": {
    "id": "a8d6cf031260242286c459e6dcf07f58",
    "company": "Suez Group",
@@ -3698,17 +3698,41 @@
    "role": "Technicien De Montage Référent (h/f) - Rungis",
    "location": "Paris"
   },
-  "a706ed608feffada64d261b2d65c36c4": {
-   "id": "a706ed608feffada64d261b2d65c36c4",
-   "company": "Schindler Elevator Ltd",
-   "role": "Technicien Spécialiste Réparation (h/f) - Vanves",
+  "d82538c462a63e788d9ddd44f66ac3e5": {
+   "id": "d82538c462a63e788d9ddd44f66ac3e5",
+   "company": "Cultura / Cultura Group",
+   "role": "Conseiller De Vente Multimédia (f/h)",
+   "location": "Nice"
+  },
+  "11f10839c964bcbde678dfe516581925": {
+   "id": "11f10839c964bcbde678dfe516581925",
+   "company": "Maisons du Monde",
+   "role": "Conseiller(e) De Vente",
+   "location": "Nantes"
+  },
+  "42a5700ea7f690150072dba862706f5f": {
+   "id": "42a5700ea7f690150072dba862706f5f",
+   "company": "Mango",
+   "role": "Multifunctional Sales Associate",
    "location": "Paris"
   },
-  "446669984f30a86ef4d28b05c489ca08": {
-   "id": "446669984f30a86ef4d28b05c489ca08",
-   "company": "Schindler Elevator Ltd",
-   "role": "Technicien De Réparation (h/f) - Idf Nord",
+  "d28807f853d6631d3a08443f42b5b27f": {
+   "id": "d28807f853d6631d3a08443f42b5b27f",
+   "company": "H&M",
+   "role": "Conseiller(ère) De Vente - 25h Cdi H/f/x",
    "location": "Paris"
+  },
+  "1099225ef45d20f0cff1f7b06cd583e3": {
+   "id": "1099225ef45d20f0cff1f7b06cd583e3",
+   "company": "Boulanger",
+   "role": "Vendeur Conseil - Cdi H/f",
+   "location": "Paris"
+  },
+  "1df9613b32598fb71937a417f6d5408c": {
+   "id": "1df9613b32598fb71937a417f6d5408c",
+   "company": "Grand Frais",
+   "role": "Vendeur h/f",
+   "location": "Annecy"
   },
   "db49648f6d5ce31040ca491355771bec": {
    "id": "db49648f6d5ce31040ca491355771bec",
@@ -3716,16 +3740,10 @@
    "role": "Conseiller De Vente H/f",
    "location": "Paris"
   },
-  "83346a6404f59731edf10f8fb48c450e": {
-   "id": "83346a6404f59731edf10f8fb48c450e",
-   "company": "Grand Frais",
-   "role": "Vendeur h/f",
-   "location": "Toulouse"
-  },
-  "969a978c1b2738ff8c29b5d63bbc7073": {
-   "id": "969a978c1b2738ff8c29b5d63bbc7073",
-   "company": "Mango",
-   "role": "Multifunctional Sales Associate",
+  "3e16e22eadbdff23e1ef9ca70b208cd0": {
+   "id": "3e16e22eadbdff23e1ef9ca70b208cd0",
+   "company": "Skechers U.S.A.",
+   "role": "Conseiller De Vente H/f",
    "location": "Paris"
   },
   "fc69738482a595a0bbc99103b7e79784": {
@@ -3794,12 +3812,6 @@
    "role": "Vendeur Frais Et Caisse H/f",
    "location": "Annecy"
   },
-  "475e248191ee30eb9e0c29ef19aa392b": {
-   "id": "475e248191ee30eb9e0c29ef19aa392b",
-   "company": "Maisons du Monde",
-   "role": "Conseiller(e) De Vente",
-   "location": "Toulouse"
-  },
   "a134eb7278e3ef27cb7a2dba1fd834e3": {
    "id": "a134eb7278e3ef27cb7a2dba1fd834e3",
    "company": "IKEA",
@@ -3828,12 +3840,6 @@
    "id": "c11534e405a57d25de43347a8cfde500",
    "company": "laboulangeriedumarche.fr",
    "role": "Vendeur h/f",
-   "location": "Nice"
-  },
-  "58f499365037e59bd67557ef4a61093a": {
-   "id": "58f499365037e59bd67557ef4a61093a",
-   "company": "Boulanger",
-   "role": "Vendeur Conseil - Cdi H/f",
    "location": "Nice"
   },
   "4b35a2f495d4881d581031bcf3c9ef20": {
@@ -4046,12 +4052,6 @@
    "role": "Conseiller De Vente Livre (h/f)",
    "location": "Paris"
   },
-  "be29f43343ed8d1bcdfbc68bbac69b29": {
-   "id": "be29f43343ed8d1bcdfbc68bbac69b29",
-   "company": "H&M",
-   "role": "Conseiller(ère) De Vente - 25h Cdi H/f/x",
-   "location": "Nice"
-  },
   "1d7ff5c236fad556dd7b730ef338fd6a": {
    "id": "1d7ff5c236fad556dd7b730ef338fd6a",
    "company": "Biofrais",
@@ -4178,17 +4178,11 @@
    "role": "Vendeur",
    "location": "Lyon"
   },
-  "a9ca0ac867badbf8bfaee4dd0cbd905b": {
-   "id": "a9ca0ac867badbf8bfaee4dd0cbd905b",
-   "company": "GroupE MONDIAL TISSUS - GMT SaS",
-   "role": "Vendeur.euse Bourg En Bresse",
-   "location": "Lyon"
-  },
-  "921948e94750991aed0afb116028d787": {
-   "id": "921948e94750991aed0afb116028d787",
-   "company": "SKECHERS USA Inc",
-   "role": "Sales Associate",
-   "location": "Lyon"
+  "4b88919ffea3b230dbd5b7b855d25e1a": {
+   "id": "4b88919ffea3b230dbd5b7b855d25e1a",
+   "company": "Sofitel Sydney Wentworth",
+   "role": "Stage Ressources Humaines (à Partir De Février 2027 - 6 Mois) (h/f)",
+   "location": "Paris"
   },
   "033e378a0475fcf4c0d3dfebdcdffb6b": {
    "id": "033e378a0475fcf4c0d3dfebdcdffb6b",
@@ -4663,12 +4657,6 @@
    "company": "Sogelink",
    "role": "Delivery Coordinator H/f",
    "location": "Caluire-Et-Cuire +1"
-  },
-  "d7f1ef6e21b88b31423d8f2c10e6fd6a": {
-   "id": "d7f1ef6e21b88b31423d8f2c10e6fd6a",
-   "company": "Thales Group",
-   "role": "Assistant D'équipe F/h",
-   "location": "Toulouse"
   }
  }
 }

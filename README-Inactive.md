@@ -12696,4 +12696,18 @@
 <tr><td>DP World</td><td>Agent De Transit Aérien/maritime & Import/export H/f</td><td>Bordeaux +1</td><td>2026-12-31</td></tr>
 <tr><td>Hermès International</td><td>Stage - Assistant Ressources Humaines (h/f)</td><td>Paris</td><td>2026-12-31</td></tr>
 <tr><td>BOUYGUES CONSTRUCTION IT SNC</td><td>Conducteur / Conductrice Travaux Corps D'état Techniques À Courbevoie Projet Tour Exaltis</td><td>Paris</td><td>2026-12-31</td></tr>
+<tr><td>Jobgether</td><td>Gtm Software Engineer</td><td>France</td><td>2027-01-01</td></tr>
+<tr><td>Valeo Service</td><td>Stage Ingénieur Qualité & Ia – Solutions Agentiques Et Automatisation (f/h)</td><td>Paris</td><td>2027-01-01</td></tr>
+<tr><td>FTI Consulting</td><td>2027 Intern, Forensic Accounting, Investigation & Compliance</td><td>Paris</td><td>2027-01-01</td></tr>
+<tr><td>Brinks</td><td>Alternance - Business Analyst H/f</td><td>Paris</td><td>2027-01-01</td></tr>
+<tr><td>Schindler Elevator Ltd</td><td>Technicien Spécialiste Réparation (h/f) - Vanves</td><td>Paris</td><td>2027-01-01</td></tr>
+<tr><td>Schindler Elevator Ltd</td><td>Technicien De Réparation (h/f) - Idf Nord</td><td>Paris</td><td>2027-01-01</td></tr>
+<tr><td>Grand Frais</td><td>Vendeur h/f</td><td>Toulouse</td><td>2027-01-01</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate</td><td>Paris</td><td>2027-01-01</td></tr>
+<tr><td>Maisons du Monde</td><td>Conseiller(e) De Vente</td><td>Toulouse</td><td>2027-01-01</td></tr>
+<tr><td>Boulanger</td><td>Vendeur Conseil - Cdi H/f</td><td>Nice</td><td>2027-01-01</td></tr>
+<tr><td>H&M</td><td>Conseiller(ère) De Vente - 25h Cdi H/f/x</td><td>Nice</td><td>2027-01-01</td></tr>
+<tr><td>GroupE MONDIAL TISSUS - GMT SaS</td><td>Vendeur.euse Bourg En Bresse</td><td>Lyon</td><td>2027-01-01</td></tr>
+<tr><td>SKECHERS USA Inc</td><td>Sales Associate</td><td>Lyon</td><td>2027-01-01</td></tr>
+<tr><td>Thales Group</td><td>Assistant D'équipe F/h</td><td>Toulouse</td><td>2027-01-01</td></tr>
 </table>
