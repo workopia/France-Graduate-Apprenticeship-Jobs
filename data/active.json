@@ -1,6 +1,6 @@
 {
- "asOf": "2027-01-01",
- "count": 776,
+ "asOf": "2027-01-02",
+ "count": 760,
  "jobs": {
   "81fde27210c6b32bad469796f722f74d": {
    "id": "81fde27210c6b32bad469796f722f74d",
@@ -482,6 +482,18 @@
    "role": "Ai Engineering & Business Transformation (6-month Internship)",
    "location": "Paris"
   },
+  "54ffab369e792e57e731bee7c0568463": {
+   "id": "54ffab369e792e57e731bee7c0568463",
+   "company": "Novo Nordisk",
+   "role": "Business Finance Partner Apprenticeship",
+   "location": "Paris"
+  },
+  "9d2e94941247355f0f6899486e502fc7": {
+   "id": "9d2e94941247355f0f6899486e502fc7",
+   "company": "Sofitel Sydney Wentworth",
+   "role": "Apprenti Réservation F/h/x",
+   "location": "Paris"
+  },
   "ef7fb329d792a0807ef4ae3d22ffe144": {
    "id": "ef7fb329d792a0807ef4ae3d22ffe144",
    "company": "Viridien",
@@ -534,12 +546,6 @@
    "id": "9e829a759d4d006403450c7b73eca258",
    "company": "Melia",
    "role": "Apprenti(e) Restauration H/f - Villa Marquis, Member Of Melia Collection",
-   "location": "Paris"
-  },
-  "63698e67830e49e724c2c979d02cfda3": {
-   "id": "63698e67830e49e724c2c979d02cfda3",
-   "company": "Sofitel Sydney Wentworth",
-   "role": "Apprenti Réservation F/h/x",
    "location": "Paris"
   },
   "4fa593001d0c2f6affc2993d45c89a7a": {
@@ -720,18 +726,6 @@
    "id": "8b4134ffa4fb9bc2dd53ef02050731e9",
    "company": "SCOR",
    "role": "Finance Compliance Apprentice",
-   "location": "Paris"
-  },
-  "ef5af97b9ca57bf24178b6b1c91ffaea": {
-   "id": "ef5af97b9ca57bf24178b6b1c91ffaea",
-   "company": "Harmattan AI",
-   "role": "It Support Apprentice",
-   "location": "Paris"
-  },
-  "9bec07dc178d960b2d3eb208409d975c": {
-   "id": "9bec07dc178d960b2d3eb208409d975c",
-   "company": "SCOR",
-   "role": "Compensation & Benefits Apprentice",
    "location": "Paris"
   },
   "49a68ca35ea6b68a7cbbda4edce5a768": {
@@ -1153,48 +1147,6 @@
    "company": "Qualcomm",
    "role": "Fy27 Intern - Wireless R&d, Engineering Internship - 6 Month, France",
    "location": "Paris"
-  },
-  "a8a8528be1db5d61912085a250f00338": {
-   "id": "a8a8528be1db5d61912085a250f00338",
-   "company": "Sopra Steria",
-   "role": "Stage Ingénieur - Innovation Du Pôle Dmu (maquette Numérique) - Colomiers",
-   "location": "Toulouse"
-  },
-  "68dfa11778f1c63f348ae1bae9993250": {
-   "id": "68dfa11778f1c63f348ae1bae9993250",
-   "company": "Airbus SE",
-   "role": "Stage 2027 - Ingénieur Digitalisation & Ia En Production (all Gender)",
-   "location": "Nantes"
-  },
-  "4b76c7d674b8f4c6ca42c0ead8f48071": {
-   "id": "4b76c7d674b8f4c6ca42c0ead8f48071",
-   "company": "Airbus Defence and Space SAS",
-   "role": "Stage 2027 - Dimensionnement De Satellite De Télécommunication Par Intelligence Artificielle (ia) (h/f)",
-   "location": "Toulouse"
-  },
-  "c2fba21cadc1da56e4cecbca3af597e8": {
-   "id": "c2fba21cadc1da56e4cecbca3af597e8",
-   "company": "European Space Agency",
-   "role": "Intern In The Future Space Transportation Preparation Department - Reusability Section",
-   "location": "Paris"
-  },
-  "95884dc6a27ecdbde72c15120d4eddfe": {
-   "id": "95884dc6a27ecdbde72c15120d4eddfe",
-   "company": "European Space Agency",
-   "role": "Intern In The Ariane 6 Department - Ariane Mission And System Engineering Division",
-   "location": "Paris"
-  },
-  "dc069eaf4892836d603bf71f8a5cd6d3": {
-   "id": "dc069eaf4892836d603bf71f8a5cd6d3",
-   "company": "European Space Agency",
-   "role": "Intern In The Future Space Transportation Preparation Department - Project Support",
-   "location": "Paris"
-  },
-  "54912a6d268713b80319f0549c03ab05": {
-   "id": "54912a6d268713b80319f0549c03ab05",
-   "company": "European Space Agency",
-   "role": "Intern In The Galileo And Egnos Programme Department - System Engineering Section",
-   "location": "Toulouse"
   },
   "ffc1b411c8bf1a9b5dbe1c874d4c3ec7": {
    "id": "ffc1b411c8bf1a9b5dbe1c874d4c3ec7",
@@ -2558,42 +2510,6 @@
    "role": "Stagiaire Business Analysis & Sales Force Effectiveness",
    "location": "Paris"
   },
-  "a262526318d506510d8a18181ea963d0": {
-   "id": "a262526318d506510d8a18181ea963d0",
-   "company": "Talan",
-   "role": "Talan – Consultant Stagiaire De Fin D’études – Energie & Industrie (h/f)",
-   "location": "Paris"
-  },
-  "ef4e2905221a94b824bd7d131bfd19be": {
-   "id": "ef4e2905221a94b824bd7d131bfd19be",
-   "company": "Forvis Mazars UK",
-   "role": "Stagiaire - Auditeur Financier - Lille – Septembre 2027 (h/f)",
-   "location": "Paris"
-  },
-  "77d7280f7b8220dcc5cb4c2d8fe46a03": {
-   "id": "77d7280f7b8220dcc5cb4c2d8fe46a03",
-   "company": "Forvis Mazars UK",
-   "role": "Stagiaire - Auditeur Financier - Lille – Janvier 2028 (h/f)",
-   "location": "Paris"
-  },
-  "1ea2d1b76e263998b2e099707faa90f2": {
-   "id": "1ea2d1b76e263998b2e099707faa90f2",
-   "company": "Dayuse",
-   "role": "Stagiaire / Alternant·e Comptable (f/h)",
-   "location": "Paris"
-  },
-  "347f094daef16667fd7f7241af1b8e44": {
-   "id": "347f094daef16667fd7f7241af1b8e44",
-   "company": "SCOR",
-   "role": "Business Analyst Intern",
-   "location": "Paris"
-  },
-  "b1cc1b5612ff7b09cdfbae41ba1e9dc5": {
-   "id": "b1cc1b5612ff7b09cdfbae41ba1e9dc5",
-   "company": "SCOR",
-   "role": "Group Finance Solvency Ii Financial Analyst Intern",
-   "location": "Paris"
-  },
   "84023ad1e442646887e01094e766feb4": {
    "id": "84023ad1e442646887e01094e766feb4",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -2646,18 +2562,6 @@
    "id": "9ba3974c86de90c60450fe467a9013f5",
    "company": "KEDGE Business School",
    "role": "Gestionnaire De Suivi Des Stages Et De L'alternance F/h - Paris",
-   "location": "Paris"
-  },
-  "8c941b9ab9269df8d5f0cd8906a5ac80": {
-   "id": "8c941b9ab9269df8d5f0cd8906a5ac80",
-   "company": "Forvis Mazars UK",
-   "role": "Alternant Auditeur Financier - Lille - Septembre 2027 (h/f)",
-   "location": "Paris"
-  },
-  "9311b5607d3a293eb8d824840f31f69d": {
-   "id": "9311b5607d3a293eb8d824840f31f69d",
-   "company": "Dayuse",
-   "role": "Alternant·e Comptable - 12 Mois - (f/h)",
    "location": "Paris"
   },
   "7b273d5563f8e272d3298e2d435c5fdf": {
@@ -3698,6 +3602,12 @@
    "role": "Technicien De Montage Référent (h/f) - Rungis",
    "location": "Paris"
   },
+  "72ab2a8a5ca3fd2bd54f739e2e8b8a2d": {
+   "id": "72ab2a8a5ca3fd2bd54f739e2e8b8a2d",
+   "company": "Mango",
+   "role": "Multifunctional Sales Associate",
+   "location": "Paris"
+  },
   "d82538c462a63e788d9ddd44f66ac3e5": {
    "id": "d82538c462a63e788d9ddd44f66ac3e5",
    "company": "Cultura / Cultura Group",
@@ -3709,12 +3619,6 @@
    "company": "Maisons du Monde",
    "role": "Conseiller(e) De Vente",
    "location": "Nantes"
-  },
-  "42a5700ea7f690150072dba862706f5f": {
-   "id": "42a5700ea7f690150072dba862706f5f",
-   "company": "Mango",
-   "role": "Multifunctional Sales Associate",
-   "location": "Paris"
   },
   "d28807f853d6631d3a08443f42b5b27f": {
    "id": "d28807f853d6631d3a08443f42b5b27f",

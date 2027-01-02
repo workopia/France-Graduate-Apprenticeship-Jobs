@@ -12710,4 +12710,23 @@
 <tr><td>GroupE MONDIAL TISSUS - GMT SaS</td><td>Vendeur.euse Bourg En Bresse</td><td>Lyon</td><td>2027-01-01</td></tr>
 <tr><td>SKECHERS USA Inc</td><td>Sales Associate</td><td>Lyon</td><td>2027-01-01</td></tr>
 <tr><td>Thales Group</td><td>Assistant D'équipe F/h</td><td>Toulouse</td><td>2027-01-01</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Apprenti Réservation F/h/x</td><td>Paris</td><td>2027-01-02</td></tr>
+<tr><td>Harmattan AI</td><td>It Support Apprentice</td><td>Paris</td><td>2027-01-02</td></tr>
+<tr><td>SCOR</td><td>Compensation & Benefits Apprentice</td><td>Paris</td><td>2027-01-02</td></tr>
+<tr><td>Sopra Steria</td><td>Stage Ingénieur - Innovation Du Pôle Dmu (maquette Numérique) - Colomiers</td><td>Toulouse</td><td>2027-01-02</td></tr>
+<tr><td>Airbus SE</td><td>Stage 2027 - Ingénieur Digitalisation & Ia En Production (all Gender)</td><td>Nantes</td><td>2027-01-02</td></tr>
+<tr><td>Airbus Defence and Space SAS</td><td>Stage 2027 - Dimensionnement De Satellite De Télécommunication Par Intelligence Artificielle (ia) (h/f)</td><td>Toulouse</td><td>2027-01-02</td></tr>
+<tr><td>European Space Agency</td><td>Intern In The Future Space Transportation Preparation Department - Reusability Section</td><td>Paris</td><td>2027-01-02</td></tr>
+<tr><td>European Space Agency</td><td>Intern In The Ariane 6 Department - Ariane Mission And System Engineering Division</td><td>Paris</td><td>2027-01-02</td></tr>
+<tr><td>European Space Agency</td><td>Intern In The Future Space Transportation Preparation Department - Project Support</td><td>Paris</td><td>2027-01-02</td></tr>
+<tr><td>European Space Agency</td><td>Intern In The Galileo And Egnos Programme Department - System Engineering Section</td><td>Toulouse</td><td>2027-01-02</td></tr>
+<tr><td>Talan</td><td>Talan – Consultant Stagiaire De Fin D’études – Energie & Industrie (h/f)</td><td>Paris</td><td>2027-01-02</td></tr>
+<tr><td>Forvis Mazars UK</td><td>Stagiaire - Auditeur Financier - Lille – Septembre 2027 (h/f)</td><td>Paris</td><td>2027-01-02</td></tr>
+<tr><td>Forvis Mazars UK</td><td>Stagiaire - Auditeur Financier - Lille – Janvier 2028 (h/f)</td><td>Paris</td><td>2027-01-02</td></tr>
+<tr><td>Dayuse</td><td>Stagiaire / Alternant·e Comptable (f/h)</td><td>Paris</td><td>2027-01-02</td></tr>
+<tr><td>SCOR</td><td>Business Analyst Intern</td><td>Paris</td><td>2027-01-02</td></tr>
+<tr><td>SCOR</td><td>Group Finance Solvency Ii Financial Analyst Intern</td><td>Paris</td><td>2027-01-02</td></tr>
+<tr><td>Forvis Mazars UK</td><td>Alternant Auditeur Financier - Lille - Septembre 2027 (h/f)</td><td>Paris</td><td>2027-01-02</td></tr>
+<tr><td>Dayuse</td><td>Alternant·e Comptable - 12 Mois - (f/h)</td><td>Paris</td><td>2027-01-02</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate</td><td>Paris</td><td>2027-01-02</td></tr>
 </table>
